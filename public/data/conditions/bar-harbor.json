@@ -2,12 +2,12 @@
   "schema_version": 1,
   "location": "bar-harbor",
   "timezone": "America/New_York",
-  "generated_at_utc": "2026-11-29T18:01:20+00:00",
+  "generated_at_utc": "2026-11-29T20:50:35+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-11-29T18:01:20+00:00"
+      "fetched_at_utc": "2026-11-29T20:50:35+00:00"
     },
     "forecast": {
       "source": "NWS",
@@ -1908,18 +1908,18 @@
     "status": "ok",
     "items": [
       {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6b4a4fa04b5201d7fdbca0e548c5e30717e4620b.001.2",
-        "event": "Gale Watch",
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0ec45fdf8d184fc4a31bf34c527f21b9a86c3749.001.2",
+        "event": "Gale Warning",
         "severity": "Moderate",
-        "certainty": "Possible",
-        "urgency": "Future",
-        "effective": "2026-11-29T02:09:00-05:00",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "effective": "2026-11-29T13:21:00-05:00",
         "onset": "2026-11-30T10:00:00-05:00",
-        "expires": "2026-11-29T14:15:00-05:00",
+        "expires": "2026-11-30T02:00:00-05:00",
         "ends": "2026-12-01T13:00:00-05:00",
-        "headline": "Gale Watch issued November 29 at 2:09AM EST until December 1 at 1:00PM EST by NWS Caribou ME",
-        "description": "* WHAT...West winds 25 to 35 kt with gusts up to 45 kt and seas 6\nto 11 ft possible.\n\n* WHERE...Coastal Waters from Eastport, ME to Schoodic Point, ME\nout 25 NM, Coastal Waters from Schoodic Point, ME to\nStonington, ME out 25 NM and Intra Coastal Waters from\nSchoodic Point, ME to Stonington, ME.\n\n* WHEN...From Monday morning through Tuesday afternoon.\n\n* IMPACTS...Strong winds can cause hazardous seas which could\ncapsize or damage vessels and reduce visibility.",
-        "instruction": "Mariners should consider altering plans to avoid possible\nhazardous conditions.  Remain in port, seek safe harbor, alter\ncourse, and/or secure the vessel for severe wind and seas.",
+        "headline": "Gale Warning issued November 29 at 1:21PM EST until December 1 at 1:00PM EST by NWS Caribou ME",
+        "description": "* WHAT...West winds 25 to 35 kt with gusts up to 45 kt and seas 7\nto 12 ft expected.\n\n* WHERE...Coastal Waters from Eastport, ME to Schoodic Point, ME\nout 25 NM, Coastal Waters from Schoodic Point, ME to\nStonington, ME out 25 NM, Intra Coastal Waters from Schoodic\nPoint, ME to Stonington, ME, Waters from Eastport ME to\nSchoodic Point ME from 25 to 60 NM or the Hague Line and\nWaters from Schoodic Point ME to Stonington ME from 25 to 60\nNM.\n\n* WHEN...From 10 AM Monday to 1 PM EST Tuesday.\n\n* IMPACTS...Strong winds will cause hazardous seas which could\ncapsize or damage vessels and reduce visibility.",
+        "instruction": "Mariners should alter plans to avoid these hazardous conditions.\nRemain in port, seek safe harbor, alter course, and/or secure the\nvessel for hazardous conditions.",
         "sender_name": "NWS Caribou ME"
       }
     ]
@@ -2552,5 +2552,5 @@
       "grid_y": 58
     }
   },
-  "refresh_state": "live"
+  "refresh_state": "alerts-only"
 }

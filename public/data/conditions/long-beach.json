@@ -2,12 +2,12 @@
   "schema_version": 1,
   "location": "long-beach",
   "timezone": "America/Los_Angeles",
-  "generated_at_utc": "2026-11-29T18:02:50+00:00",
+  "generated_at_utc": "2026-11-29T20:50:44+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-11-29T18:02:50+00:00"
+      "fetched_at_utc": "2026-11-29T20:50:44+00:00"
     },
     "forecast": {
       "source": "NWS",
@@ -1906,7 +1906,23 @@
   ],
   "alerts": {
     "status": "ok",
-    "items": []
+    "items": [
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7d856d64c1d57ef98980a59d33395769b7688b6a.001.1",
+        "event": "Flood Watch",
+        "severity": "Severe",
+        "certainty": "Possible",
+        "urgency": "Future",
+        "effective": "2026-11-29T10:56:00-08:00",
+        "onset": "2026-12-01T01:00:00-08:00",
+        "expires": "2026-11-30T14:00:00-08:00",
+        "ends": "2026-12-01T22:00:00-08:00",
+        "headline": "Flood Watch issued November 29 at 10:56AM PST until December 1 at 10:00PM PST by NWS Los Angeles/Oxnard CA",
+        "description": "* WHAT...LIFE THREATENING FLOODING caused by excessive rainfall is\npossible.\n\n* WHERE...A portion of southwest California, including Los Angeles,\nVentura, and Santa Barbara counties as well as the Channel Islands\nand Catalina Island.\n\n* WHEN...From late Monday night through Tuesday evening.\n\n* IMPACTS...Excessive rainfall may result in significant and LIFE\nTHREATENING flooding of roads and other low-lying areas. In\naddition, there will be the risk for flooding of creeks and small\nstreams, as well as rapid rises in rivers, causing swift water\nrescues. There is also a significant threat of rockslides and\nmudslides, especially in the mountains and canyon roadways. For\nrecent burn areas, there is the potential for dangerous debris\nflows in and around recent burn scars.\n\n* ADDITIONAL DETAILS...\n- Rain rates of 0.50 to 1.00 inch per hour will be likely, with\nlocal rates up to 1.50 inch per hour near thunderstorms and\ncoastal slopes. Due to the convective nature of this system there\nwill also be the risk for intense sub-hourly rain rates that\ncould contribute to the dangerous flash flooding and debris\nflows, especially in recent burn scar areas. Storm totals in the\nWatch Area are expected to range between 2.0 and 4.0 inches,\nexcept for 4.0 to 8.0 inches across south and southwest facing\nfoothills and coastal slopes.\n- http://www.weather.gov/safety/flood",
+        "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings and have multiple ways to receive alerts. Those living in\nareas prone to flooding or near recent burn scars should be prepared\nto take action should flooding develop. People are urged to check the\nlatest road conditions as this significant storm will likely bring\nnumerous road closures and travel delays.",
+        "sender_name": "NWS Los Angeles/Oxnard CA"
+      }
+    ]
   },
   "provenance": {
     "wind_mph": "NWS hourly forecast",
@@ -2536,5 +2552,5 @@
       "grid_y": 31
     }
   },
-  "refresh_state": "live"
+  "refresh_state": "alerts-only"
 }

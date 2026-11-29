@@ -2,12 +2,12 @@
   "schema_version": 1,
   "location": "folly-beach",
   "timezone": "America/New_York",
-  "generated_at_utc": "2026-11-29T18:00:25+00:00",
+  "generated_at_utc": "2026-11-29T20:50:33+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-11-29T18:00:25+00:00"
+      "fetched_at_utc": "2026-11-29T20:50:33+00:00"
     },
     "forecast": {
       "source": "NWS",
@@ -1908,18 +1908,33 @@
     "status": "ok",
     "items": [
       {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d5359b375a8535201740516583b333084bce55f0.003.1",
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.839fa83931573cc95bc5f47fc530e4db006ed78e.002.2",
+        "event": "Gale Warning",
+        "severity": "Moderate",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "effective": "2026-11-29T13:09:00-05:00",
+        "onset": "2026-11-30T01:00:00-05:00",
+        "expires": "2026-11-29T21:15:00-05:00",
+        "ends": "2026-11-30T06:00:00-05:00",
+        "headline": "Gale Warning issued November 29 at 1:09PM EST until November 30 at 6:00AM EST by NWS Charleston SC",
+        "description": "* WHAT...For the Small Craft Advisory, south winds 15 to 25 kt\nwith gusts up to 30 kt and seas 3 to 6 ft expected. For the\nGale Warning, southwest winds 25 to 30 kt with gusts up to 35\nkt and seas 6 to 9 ft expected.\n\n* WHERE...South Santee River to Edisto Beach out 20 NM.\n\n* WHEN...For the Small Craft Advisory, from 9 PM this evening to\n1 AM EST Monday. For the Gale Warning, from 1 AM to 6 AM EST\nMonday.\n\n* IMPACTS...Strong winds will cause hazardous seas which could\ncapsize or damage vessels and reduce visibility.",
+        "instruction": "Mariners should alter plans to avoid these hazardous conditions.\nRemain in port, seek safe harbor, alter course, and/or secure the\nvessel for hazardous conditions.",
+        "sender_name": "NWS Charleston SC"
+      },
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.839fa83931573cc95bc5f47fc530e4db006ed78e.002.1",
         "event": "Small Craft Advisory",
         "severity": "Minor",
         "certainty": "Likely",
         "urgency": "Expected",
-        "effective": "2026-11-29T07:24:00-05:00",
+        "effective": "2026-11-29T13:09:00-05:00",
         "onset": "2026-11-29T21:00:00-05:00",
-        "expires": "2026-11-29T15:30:00-05:00",
-        "ends": "2026-11-30T13:00:00-05:00",
-        "headline": "Small Craft Advisory issued November 29 at 7:24AM EST until November 30 at 1:00PM EST by NWS Charleston SC",
-        "description": "* WHAT...Southwest winds 20 to 30 kt and seas 6 to 9 ft expected.\n\n* WHERE...South Santee River to Edisto Beach out 20 NM.\n\n* WHEN...From 9 PM this evening to 1 PM EST Monday.\n\n* IMPACTS...Conditions will be hazardous to small craft.",
-        "instruction": "Inexperienced mariners, especially those operating smaller\nvessels, should avoid navigating in hazardous conditions.",
+        "expires": "2026-11-29T21:15:00-05:00",
+        "ends": "2026-11-30T01:00:00-05:00",
+        "headline": "Small Craft Advisory issued November 29 at 1:09PM EST until November 30 at 1:00AM EST by NWS Charleston SC",
+        "description": "* WHAT...For the Small Craft Advisory, south winds 15 to 25 kt\nwith gusts up to 30 kt and seas 3 to 6 ft expected. For the\nGale Warning, southwest winds 25 to 30 kt with gusts up to 35\nkt and seas 6 to 9 ft expected.\n\n* WHERE...South Santee River to Edisto Beach out 20 NM.\n\n* WHEN...For the Small Craft Advisory, from 9 PM this evening to\n1 AM EST Monday. For the Gale Warning, from 1 AM to 6 AM EST\nMonday.\n\n* IMPACTS...Strong winds will cause hazardous seas which could\ncapsize or damage vessels and reduce visibility.",
+        "instruction": "Mariners should alter plans to avoid these hazardous conditions.\nRemain in port, seek safe harbor, alter course, and/or secure the\nvessel for hazardous conditions.",
         "sender_name": "NWS Charleston SC"
       }
     ]
@@ -2567,5 +2582,5 @@
       "grid_y": 70
     }
   },
-  "refresh_state": "live"
+  "refresh_state": "alerts-only"
 }

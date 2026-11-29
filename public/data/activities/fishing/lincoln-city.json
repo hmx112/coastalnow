@@ -3,8 +3,8 @@
   "activity": "fishing",
   "location": "lincoln-city",
   "scorer_version": "fishing-v1",
-  "generated_at_utc": "2026-11-29T18:02:10+00:00",
-  "input_snapshot_generated_at_utc": "2026-11-29T18:02:10+00:00",
+  "generated_at_utc": "2026-11-29T20:50:41+00:00",
+  "input_snapshot_generated_at_utc": "2026-11-29T20:50:41+00:00",
   "freshness": {
     "alerts": "fresh",
     "forecast": "fresh",
@@ -12,22 +12,14 @@
     "high_medium_eligible": true
   },
   "today": {
-    "status": "Unavailable",
+    "status": "NOT RECOMMENDED",
     "score": null,
     "rating": null,
     "confidence": "Unavailable",
     "best_window": null,
     "ranking_eligible": false,
     "reasons": [
-      "light-wind",
-      "wet-weather",
-      "long-period-swell",
-      "wave-exposure-cap-69",
-      "favorable-tide-movement",
-      "small-craft-advisory",
-      "wave-exposure-cap-39",
-      "wave-exposure-hard-stop",
-      "gale-watch"
+      "small-craft-advisory"
     ]
   },
   "tomorrow": {
@@ -40,11 +32,12 @@
     "reasons": [
       "light-wind",
       "wet-weather",
-      "gale-watch",
+      "gale-warning",
       "wind-cap-59",
       "wave-exposure-hard-stop",
       "favorable-tide-movement",
       "worsening-wind",
+      "high-wind-warning",
       "high-wind-watch",
       "wind-cap-39",
       "wind-hard-stop"
@@ -52,60 +45,6 @@
   },
   "hourly": {
     "today": [
-      {
-        "time": "2026-11-29T10:00:00-08:00",
-        "components": {
-          "tide": 6.6,
-          "wind": 100,
-          "wave": 60,
-          "weather": 30,
-          "time_of_day": 85,
-          "solunar": 60.4,
-          "water_temperature": null
-        },
-        "raw_quality_score": 49.5,
-        "final_score": 49.5,
-        "hard_stop": false,
-        "safety_status": "normal",
-        "safety_cap": 69.0,
-        "safety_penalty": 0,
-        "confidence": "Medium",
-        "available": true,
-        "ranking_eligible": true,
-        "reasons": [
-          "light-wind",
-          "wet-weather",
-          "long-period-swell",
-          "wave-exposure-cap-69"
-        ]
-      },
-      {
-        "time": "2026-11-29T11:00:00-08:00",
-        "components": {
-          "tide": 50.4,
-          "wind": 100,
-          "wave": 60,
-          "weather": 30,
-          "time_of_day": 85,
-          "solunar": 60.4,
-          "water_temperature": null
-        },
-        "raw_quality_score": 62.6,
-        "final_score": 62.6,
-        "hard_stop": false,
-        "safety_status": "normal",
-        "safety_cap": 69.0,
-        "safety_penalty": 0,
-        "confidence": "Medium",
-        "available": true,
-        "ranking_eligible": true,
-        "reasons": [
-          "light-wind",
-          "wet-weather",
-          "long-period-swell",
-          "wave-exposure-cap-69"
-        ]
-      },
       {
         "time": "2026-11-29T12:00:00-08:00",
         "components": {
@@ -118,20 +57,19 @@
           "water_temperature": null
         },
         "raw_quality_score": 70.6,
-        "final_score": null,
-        "hard_stop": true,
-        "safety_status": "NOT RECOMMENDED",
+        "final_score": 69.0,
+        "hard_stop": false,
+        "safety_status": "normal",
         "safety_cap": 69.0,
         "safety_penalty": 0,
         "confidence": "Medium",
         "available": true,
-        "ranking_eligible": false,
+        "ranking_eligible": true,
         "reasons": [
           "favorable-tide-movement",
           "light-wind",
           "wet-weather",
           "long-period-swell",
-          "small-craft-advisory",
           "wave-exposure-cap-69"
         ]
       },
@@ -414,8 +352,8 @@
         "reasons": [
           "light-wind",
           "wet-weather",
-          "gale-watch",
           "small-craft-advisory",
+          "gale-warning",
           "wave-exposure-hard-stop"
         ]
       },
@@ -442,7 +380,7 @@
         "reasons": [
           "light-wind",
           "wet-weather",
-          "gale-watch",
+          "gale-warning",
           "wave-exposure-hard-stop"
         ]
       }
@@ -471,7 +409,7 @@
         "reasons": [
           "light-wind",
           "wet-weather",
-          "gale-watch",
+          "gale-warning",
           "wind-cap-59",
           "wave-exposure-hard-stop"
         ]
@@ -500,8 +438,9 @@
           "favorable-tide-movement",
           "worsening-wind",
           "wet-weather",
+          "high-wind-warning",
           "high-wind-watch",
-          "gale-watch",
+          "gale-warning",
           "wind-cap-39",
           "wave-exposure-hard-stop"
         ]
@@ -530,8 +469,9 @@
           "favorable-tide-movement",
           "worsening-wind",
           "wet-weather",
+          "high-wind-warning",
           "high-wind-watch",
-          "gale-watch",
+          "gale-warning",
           "wind-cap-39",
           "wave-exposure-hard-stop"
         ]
@@ -560,8 +500,9 @@
           "favorable-tide-movement",
           "worsening-wind",
           "wet-weather",
+          "high-wind-warning",
           "high-wind-watch",
-          "gale-watch",
+          "gale-warning",
           "wind-cap-39",
           "wave-exposure-hard-stop"
         ]
@@ -589,8 +530,9 @@
         "reasons": [
           "worsening-wind",
           "wet-weather",
+          "high-wind-warning",
           "high-wind-watch",
-          "gale-watch",
+          "gale-warning",
           "wind-hard-stop",
           "wave-exposure-hard-stop"
         ]
@@ -618,8 +560,9 @@
         "reasons": [
           "worsening-wind",
           "wet-weather",
+          "high-wind-warning",
           "high-wind-watch",
-          "gale-watch",
+          "gale-warning",
           "wind-hard-stop",
           "wave-exposure-hard-stop"
         ]
@@ -647,8 +590,9 @@
         "reasons": [
           "worsening-wind",
           "wet-weather",
+          "high-wind-warning",
           "high-wind-watch",
-          "gale-watch",
+          "gale-warning",
           "wind-hard-stop",
           "wave-exposure-hard-stop"
         ]
@@ -676,8 +620,9 @@
         "reasons": [
           "worsening-wind",
           "wet-weather",
+          "high-wind-warning",
           "high-wind-watch",
-          "gale-watch",
+          "gale-warning",
           "wind-hard-stop",
           "wave-exposure-hard-stop"
         ]
@@ -706,8 +651,9 @@
           "favorable-tide-movement",
           "worsening-wind",
           "wet-weather",
+          "high-wind-warning",
           "high-wind-watch",
-          "gale-watch",
+          "gale-warning",
           "wind-hard-stop",
           "wave-exposure-hard-stop"
         ]
@@ -736,8 +682,9 @@
           "favorable-tide-movement",
           "worsening-wind",
           "wet-weather",
+          "high-wind-warning",
           "high-wind-watch",
-          "gale-watch",
+          "gale-warning",
           "wind-hard-stop",
           "wave-exposure-hard-stop"
         ]
@@ -765,8 +712,9 @@
         "reasons": [
           "worsening-wind",
           "wet-weather",
+          "high-wind-warning",
           "high-wind-watch",
-          "gale-watch",
+          "gale-warning",
           "wind-hard-stop",
           "wave-exposure-hard-stop"
         ]
@@ -794,8 +742,9 @@
         "reasons": [
           "worsening-wind",
           "wet-weather",
+          "high-wind-warning",
           "high-wind-watch",
-          "gale-watch",
+          "gale-warning",
           "wind-hard-stop",
           "wave-exposure-hard-stop"
         ]
@@ -823,8 +772,9 @@
         "reasons": [
           "worsening-wind",
           "wet-weather",
+          "high-wind-warning",
           "high-wind-watch",
-          "gale-watch",
+          "gale-warning",
           "wind-hard-stop",
           "wave-exposure-hard-stop"
         ]
@@ -853,8 +803,9 @@
           "favorable-tide-movement",
           "worsening-wind",
           "wet-weather",
+          "high-wind-warning",
           "high-wind-watch",
-          "gale-watch",
+          "gale-warning",
           "wind-cap-39",
           "wave-exposure-hard-stop"
         ]
@@ -884,7 +835,7 @@
           "worsening-wind",
           "wet-weather",
           "high-wind-watch",
-          "gale-watch",
+          "gale-warning",
           "wind-cap-39",
           "wave-exposure-hard-stop"
         ]
@@ -914,7 +865,7 @@
           "worsening-wind",
           "wet-weather",
           "high-wind-watch",
-          "gale-watch",
+          "gale-warning",
           "wind-cap-39",
           "wave-exposure-hard-stop"
         ]
@@ -943,7 +894,7 @@
           "worsening-wind",
           "wet-weather",
           "high-wind-watch",
-          "gale-watch",
+          "gale-warning",
           "wind-cap-59",
           "wave-exposure-hard-stop"
         ]
@@ -971,7 +922,6 @@
         "reasons": [
           "worsening-wind",
           "wet-weather",
-          "gale-watch",
           "wind-cap-59",
           "wave-exposure-hard-stop"
         ]
@@ -999,7 +949,6 @@
         "reasons": [
           "worsening-wind",
           "wet-weather",
-          "gale-watch",
           "wind-cap-59",
           "wave-exposure-hard-stop"
         ]
@@ -1028,7 +977,6 @@
           "favorable-tide-movement",
           "light-wind",
           "wet-weather",
-          "gale-watch",
           "wave-exposure-hard-stop"
         ]
       },
@@ -1056,7 +1004,6 @@
           "favorable-tide-movement",
           "light-wind",
           "wet-weather",
-          "gale-watch",
           "wave-exposure-hard-stop"
         ]
       },
@@ -1084,7 +1031,6 @@
           "favorable-tide-movement",
           "light-wind",
           "wet-weather",
-          "gale-watch",
           "wave-exposure-hard-stop"
         ]
       },
@@ -1111,7 +1057,6 @@
         "reasons": [
           "light-wind",
           "wet-weather",
-          "gale-watch",
           "wave-exposure-hard-stop"
         ]
       },
