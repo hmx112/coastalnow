@@ -2,22 +2,22 @@
   "schema_version": 1,
   "location": "kiawah-island",
   "timezone": "America/New_York",
-  "generated_at_utc": "2026-12-01T04:59:50+00:00",
+  "generated_at_utc": "2026-12-01T05:54:58+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-01T04:59:50+00:00"
+      "fetched_at_utc": "2026-12-01T05:54:58+00:00"
     },
     "forecast": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-01T04:59:50+00:00"
+      "fetched_at_utc": "2026-12-01T05:54:58+00:00"
     },
     "marine": {
       "source": "NWS forecastGridData",
       "status": "ok",
-      "fetched_at_utc": "2026-12-01T04:59:50+00:00"
+      "fetched_at_utc": "2026-12-01T05:54:58+00:00"
     },
     "tide": {
       "source": "NOAA/NOS/CO-OPS",
@@ -27,22 +27,10 @@
     "water_temperature": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "unavailable",
-      "fetched_at_utc": "2026-12-01T04:59:50+00:00"
+      "fetched_at_utc": "2026-12-01T05:54:58+00:00"
     }
   },
   "hourly": [
-    {
-      "time": "2026-11-30T23:00:00-05:00",
-      "wind_mph": 7.0,
-      "gust_mph": 16.111,
-      "wind_direction_deg": 45.0,
-      "precip_probability_pct": 0.0,
-      "air_temperature_f": 54.0,
-      "wave_height_ft": 2.0,
-      "wave_period_s": 6.0,
-      "water_temperature_f": null,
-      "condition_text": "Mostly Cloudy"
-    },
     {
       "time": "2026-12-01T00:00:00-05:00",
       "wind_mph": 7.0,
@@ -1902,6 +1890,18 @@
       "wave_period_s": null,
       "water_temperature_f": null,
       "condition_text": "Chance Rain Showers"
+    },
+    {
+      "time": "2026-12-07T11:00:00-05:00",
+      "wind_mph": 13.0,
+      "gust_mph": 24.166,
+      "wind_direction_deg": 225.0,
+      "precip_probability_pct": 35.0,
+      "air_temperature_f": 66.0,
+      "wave_height_ft": null,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Chance Rain Showers"
     }
   ],
   "alerts": {
@@ -2503,15 +2503,6 @@
   },
   "astronomy": {
     "today": {
-      "dawn": "2026-11-30T06:36:38.761882-05:00",
-      "civil_dawn": "2026-11-30T06:36:38.761882-05:00",
-      "sunrise": "2026-11-30T07:03:25.396653-05:00",
-      "sunset": "2026-11-30T17:14:36.868409-05:00",
-      "dusk": "2026-11-30T17:41:24.700123-05:00",
-      "civil_dusk": "2026-11-30T17:41:24.700123-05:00",
-      "moon_phase_fraction": 0.697068
-    },
-    "tomorrow": {
       "dawn": "2026-12-01T06:37:27.243189-05:00",
       "civil_dawn": "2026-12-01T06:37:27.243189-05:00",
       "sunrise": "2026-12-01T07:04:16.252658-05:00",
@@ -2519,6 +2510,15 @@
       "dusk": "2026-12-01T17:41:21.002765-05:00",
       "civil_dusk": "2026-12-01T17:41:21.002765-05:00",
       "moon_phase_fraction": 0.730932
+    },
+    "tomorrow": {
+      "dawn": "2026-12-02T06:38:15.262940-05:00",
+      "civil_dawn": "2026-12-02T06:38:15.262940-05:00",
+      "sunrise": "2026-12-02T07:05:06.568188-05:00",
+      "sunset": "2026-12-02T17:14:26.635482-05:00",
+      "dusk": "2026-12-02T17:41:19.057682-05:00",
+      "civil_dusk": "2026-12-02T17:41:19.057682-05:00",
+      "moon_phase_fraction": 0.764795
     }
   },
   "points": {
@@ -2551,5 +2551,5 @@
       "grid_y": 66
     }
   },
-  "refresh_state": "alerts-only-full-refresh"
+  "refresh_state": "live"
 }

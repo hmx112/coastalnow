@@ -2,22 +2,22 @@
   "schema_version": 1,
   "location": "sanibel-island",
   "timezone": "America/New_York",
-  "generated_at_utc": "2026-12-01T04:59:58+00:00",
+  "generated_at_utc": "2026-12-01T05:55:07+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-01T04:59:58+00:00"
+      "fetched_at_utc": "2026-12-01T05:55:07+00:00"
     },
     "forecast": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-01T04:59:58+00:00"
+      "fetched_at_utc": "2026-12-01T05:55:07+00:00"
     },
     "marine": {
       "source": "NWS forecastGridData",
       "status": "ok",
-      "fetched_at_utc": "2026-12-01T04:59:58+00:00"
+      "fetched_at_utc": "2026-12-01T05:55:07+00:00"
     },
     "tide": {
       "source": "NOAA/NOS/CO-OPS",
@@ -27,22 +27,10 @@
     "water_temperature": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "unavailable",
-      "fetched_at_utc": "2026-12-01T04:59:58+00:00"
+      "fetched_at_utc": "2026-12-01T05:55:07+00:00"
     }
   },
   "hourly": [
-    {
-      "time": "2026-11-30T23:00:00-05:00",
-      "wind_mph": 6.0,
-      "gust_mph": 6.905,
-      "wind_direction_deg": 45.0,
-      "precip_probability_pct": 16.0,
-      "air_temperature_f": 73.0,
-      "wave_height_ft": 0.0,
-      "wave_period_s": 4.0,
-      "water_temperature_f": null,
-      "condition_text": "Slight Chance Rain Showers"
-    },
     {
       "time": "2026-12-01T00:00:00-05:00",
       "wind_mph": 6.0,
@@ -1902,6 +1890,18 @@
       "wave_period_s": null,
       "water_temperature_f": null,
       "condition_text": "Mostly Sunny"
+    },
+    {
+      "time": "2026-12-07T11:00:00-05:00",
+      "wind_mph": 7.0,
+      "gust_mph": 10.357,
+      "wind_direction_deg": 157.5,
+      "precip_probability_pct": 1.0,
+      "air_temperature_f": 77.0,
+      "wave_height_ft": null,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Mostly Sunny"
     }
   ],
   "alerts": {
@@ -2488,15 +2488,6 @@
   },
   "astronomy": {
     "today": {
-      "dawn": "2026-11-30T06:33:08.192109-05:00",
-      "civil_dawn": "2026-11-30T06:33:08.192109-05:00",
-      "sunrise": "2026-11-30T06:58:07.705978-05:00",
-      "sunset": "2026-11-30T17:35:14.994022-05:00",
-      "dusk": "2026-11-30T18:00:15.496329-05:00",
-      "civil_dusk": "2026-11-30T18:00:15.496329-05:00",
-      "moon_phase_fraction": 0.697068
-    },
-    "tomorrow": {
       "dawn": "2026-12-01T06:33:50.350601-05:00",
       "civil_dawn": "2026-12-01T06:33:50.350601-05:00",
       "sunrise": "2026-12-01T06:58:51.825185-05:00",
@@ -2504,6 +2495,15 @@
       "dusk": "2026-12-01T18:00:17.999803-05:00",
       "civil_dusk": "2026-12-01T18:00:17.999803-05:00",
       "moon_phase_fraction": 0.730932
+    },
+    "tomorrow": {
+      "dawn": "2026-12-02T06:34:32.306493-05:00",
+      "civil_dawn": "2026-12-02T06:34:32.306493-05:00",
+      "sunrise": "2026-12-02T06:59:35.675415-05:00",
+      "sunset": "2026-12-02T17:35:17.703690-05:00",
+      "dusk": "2026-12-02T18:00:21.993822-05:00",
+      "civil_dusk": "2026-12-02T18:00:21.993822-05:00",
+      "moon_phase_fraction": 0.764795
     }
   },
   "points": {
@@ -2536,5 +2536,5 @@
       "grid_y": 32
     }
   },
-  "refresh_state": "alerts-only-full-refresh"
+  "refresh_state": "live"
 }
