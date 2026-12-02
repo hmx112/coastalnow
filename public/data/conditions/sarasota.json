@@ -2,22 +2,22 @@
   "schema_version": 1,
   "location": "sarasota",
   "timezone": "America/New_York",
-  "generated_at_utc": "2026-12-02T00:17:45+00:00",
+  "generated_at_utc": "2026-12-02T03:08:28+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-02T00:17:45+00:00"
+      "fetched_at_utc": "2026-12-02T03:08:28+00:00"
     },
     "forecast": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-02T00:17:45+00:00"
+      "fetched_at_utc": "2026-12-02T03:08:28+00:00"
     },
     "marine": {
       "source": "NWS forecastGridData",
       "status": "ok",
-      "fetched_at_utc": "2026-12-02T00:17:45+00:00"
+      "fetched_at_utc": "2026-12-02T03:08:28+00:00"
     },
     "tide": {
       "source": "NOAA/NOS/CO-OPS",
@@ -27,46 +27,10 @@
     "water_temperature": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "unavailable",
-      "fetched_at_utc": "2026-12-02T00:17:45+00:00"
+      "fetched_at_utc": "2026-12-02T03:08:28+00:00"
     }
   },
   "hourly": [
-    {
-      "time": "2026-12-01T19:00:00-05:00",
-      "wind_mph": 6.0,
-      "gust_mph": 9.206,
-      "wind_direction_deg": 22.5,
-      "precip_probability_pct": 5.0,
-      "air_temperature_f": 72.0,
-      "wave_height_ft": 1.0,
-      "wave_period_s": 7.0,
-      "water_temperature_f": null,
-      "condition_text": "Cloudy"
-    },
-    {
-      "time": "2026-12-01T20:00:00-05:00",
-      "wind_mph": 6.0,
-      "gust_mph": 11.508,
-      "wind_direction_deg": 0.0,
-      "precip_probability_pct": 4.0,
-      "air_temperature_f": 72.0,
-      "wave_height_ft": 1.0,
-      "wave_period_s": 7.0,
-      "water_temperature_f": null,
-      "condition_text": "Cloudy"
-    },
-    {
-      "time": "2026-12-01T21:00:00-05:00",
-      "wind_mph": 7.0,
-      "gust_mph": 11.508,
-      "wind_direction_deg": 0.0,
-      "precip_probability_pct": 3.0,
-      "air_temperature_f": 71.0,
-      "wave_height_ft": 1.0,
-      "wave_period_s": 7.0,
-      "water_temperature_f": null,
-      "condition_text": "Mostly Cloudy"
-    },
     {
       "time": "2026-12-01T22:00:00-05:00",
       "wind_mph": 8.0,
@@ -1902,11 +1866,63 @@
       "wave_period_s": null,
       "water_temperature_f": null,
       "condition_text": "Mostly Sunny"
+    },
+    {
+      "time": "2026-12-08T07:00:00-05:00",
+      "wind_mph": 7.0,
+      "gust_mph": 10.357,
+      "wind_direction_deg": 45.0,
+      "precip_probability_pct": 7.0,
+      "air_temperature_f": 71.0,
+      "wave_height_ft": null,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Partly Sunny"
+    },
+    {
+      "time": "2026-12-08T08:00:00-05:00",
+      "wind_mph": 7.0,
+      "gust_mph": 10.357,
+      "wind_direction_deg": 45.0,
+      "precip_probability_pct": 7.0,
+      "air_temperature_f": 72.0,
+      "wave_height_ft": null,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Partly Sunny"
+    },
+    {
+      "time": "2026-12-08T09:00:00-05:00",
+      "wind_mph": 7.0,
+      "gust_mph": 11.508,
+      "wind_direction_deg": 67.5,
+      "precip_probability_pct": 7.0,
+      "air_temperature_f": 73.0,
+      "wave_height_ft": null,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Partly Sunny"
     }
   ],
   "alerts": {
     "status": "ok",
-    "items": []
+    "items": [
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d21f52b832f08399f3757d5004e8eec1ea97060e.001.1",
+        "event": "Marine Weather Statement",
+        "severity": "Minor",
+        "certainty": "Observed",
+        "urgency": "Expected",
+        "effective": "2026-12-01T21:47:00-05:00",
+        "onset": "2026-12-01T21:47:00-05:00",
+        "expires": "2026-12-01T23:45:00-05:00",
+        "ends": null,
+        "headline": "Marine Weather Statement issued December 1 at 9:47PM EST by NWS Tampa Bay Ruskin FL",
+        "description": "The areas affected include...\nCoastal waters from Englewood to Tarpon Springs FL out 20 NM...\nTampa Bay waters...\nWaters from Englewood to Tarpon Springs FL out 20 to 60 NM...\n\nAt 946 PM EST, satellite imagery and marine observations indicated\nlow clouds and a few patches of dense fog, capable of reducing\nvisibilities to below 1 mile.",
+        "instruction": "Dense fog was reducing visibilities to below 1 mile. Reduce your\nspeed, and keep a lookout for other vessels, buoys, and breakwaters.\nKeep your navigation lights on. If not equipped with radar, you\nshould consider seeking safe harbor.",
+        "sender_name": "NWS Tampa Bay Ruskin FL"
+      }
+    ]
   },
   "provenance": {
     "wind_mph": "NWS hourly forecast",
@@ -2546,5 +2562,5 @@
       "grid_y": 69
     }
   },
-  "refresh_state": "alerts-only-full-refresh"
+  "refresh_state": "live"
 }
