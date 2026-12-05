@@ -2,22 +2,22 @@
   "schema_version": 1,
   "location": "destin",
   "timezone": "America/Chicago",
-  "generated_at_utc": "2026-12-05T14:27:29+00:00",
+  "generated_at_utc": "2026-12-05T18:13:06+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-05T14:27:29+00:00"
+      "fetched_at_utc": "2026-12-05T18:13:06+00:00"
     },
     "forecast": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-05T14:27:29+00:00"
+      "fetched_at_utc": "2026-12-05T18:13:06+00:00"
     },
     "marine": {
       "source": "NWS forecastGridData",
       "status": "ok",
-      "fetched_at_utc": "2026-12-05T14:27:29+00:00"
+      "fetched_at_utc": "2026-12-05T18:13:06+00:00"
     },
     "tide": {
       "source": "NOAA/NOS/CO-OPS",
@@ -27,58 +27,10 @@
     "water_temperature": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "unavailable",
-      "fetched_at_utc": "2026-12-05T14:27:29+00:00"
+      "fetched_at_utc": "2026-12-05T18:13:06+00:00"
     }
   },
   "hourly": [
-    {
-      "time": "2026-12-05T08:00:00-06:00",
-      "wind_mph": 5.0,
-      "gust_mph": 5.754,
-      "wind_direction_deg": 90.0,
-      "precip_probability_pct": 5.0,
-      "air_temperature_f": 71.0,
-      "wave_height_ft": 2.0,
-      "wave_period_s": 6.0,
-      "water_temperature_f": null,
-      "condition_text": "Widespread Fog"
-    },
-    {
-      "time": "2026-12-05T09:00:00-06:00",
-      "wind_mph": 5.0,
-      "gust_mph": 6.905,
-      "wind_direction_deg": 90.0,
-      "precip_probability_pct": 5.0,
-      "air_temperature_f": 71.0,
-      "wave_height_ft": 2.0,
-      "wave_period_s": 6.0,
-      "water_temperature_f": null,
-      "condition_text": "Patchy Fog"
-    },
-    {
-      "time": "2026-12-05T10:00:00-06:00",
-      "wind_mph": 5.0,
-      "gust_mph": 8.055,
-      "wind_direction_deg": 135.0,
-      "precip_probability_pct": 5.0,
-      "air_temperature_f": 73.0,
-      "wave_height_ft": 2.0,
-      "wave_period_s": 6.0,
-      "water_temperature_f": null,
-      "condition_text": "Patchy Fog"
-    },
-    {
-      "time": "2026-12-05T11:00:00-06:00",
-      "wind_mph": 5.0,
-      "gust_mph": 9.206,
-      "wind_direction_deg": 135.0,
-      "precip_probability_pct": 5.0,
-      "air_temperature_f": 74.0,
-      "wave_height_ft": 2.0,
-      "wave_period_s": 6.0,
-      "water_temperature_f": null,
-      "condition_text": "Patchy Fog"
-    },
     {
       "time": "2026-12-05T12:00:00-06:00",
       "wind_mph": 5.0,
@@ -1902,42 +1854,59 @@
       "wave_period_s": 4.0,
       "water_temperature_f": null,
       "condition_text": "Mostly Clear"
+    },
+    {
+      "time": "2026-12-11T20:00:00-06:00",
+      "wind_mph": 5.0,
+      "gust_mph": 8.055,
+      "wind_direction_deg": 45.0,
+      "precip_probability_pct": 3.0,
+      "air_temperature_f": 52.0,
+      "wave_height_ft": 1.0,
+      "wave_period_s": 5.0,
+      "water_temperature_f": null,
+      "condition_text": "Mostly Clear"
+    },
+    {
+      "time": "2026-12-11T21:00:00-06:00",
+      "wind_mph": 5.0,
+      "gust_mph": 8.055,
+      "wind_direction_deg": 45.0,
+      "precip_probability_pct": 3.0,
+      "air_temperature_f": 52.0,
+      "wave_height_ft": 1.0,
+      "wave_period_s": 5.0,
+      "water_temperature_f": null,
+      "condition_text": "Mostly Clear"
+    },
+    {
+      "time": "2026-12-11T22:00:00-06:00",
+      "wind_mph": 5.0,
+      "gust_mph": 9.206,
+      "wind_direction_deg": 45.0,
+      "precip_probability_pct": 3.0,
+      "air_temperature_f": 52.0,
+      "wave_height_ft": 1.0,
+      "wave_period_s": 6.0,
+      "water_temperature_f": null,
+      "condition_text": "Mostly Clear"
+    },
+    {
+      "time": "2026-12-11T23:00:00-06:00",
+      "wind_mph": 5.0,
+      "gust_mph": 9.206,
+      "wind_direction_deg": 45.0,
+      "precip_probability_pct": 3.0,
+      "air_temperature_f": 52.0,
+      "wave_height_ft": 1.0,
+      "wave_period_s": 6.0,
+      "water_temperature_f": null,
+      "condition_text": "Mostly Clear"
     }
   ],
   "alerts": {
     "status": "ok",
-    "items": [
-      {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.438993397e506b0145012901ccca662ad95144d0.001.1",
-        "event": "Dense Fog Advisory",
-        "severity": "Moderate",
-        "certainty": "Likely",
-        "urgency": "Expected",
-        "effective": "2026-12-05T00:48:00-06:00",
-        "onset": "2026-12-05T00:48:00-06:00",
-        "expires": "2026-12-05T10:00:00-06:00",
-        "ends": "2026-12-05T10:00:00-06:00",
-        "headline": "Dense Fog Advisory issued December 5 at 12:48AM CST until December 5 at 10:00AM CST by NWS Mobile AL",
-        "description": "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Portions of south central and southwest Alabama, northwest\nFlorida, and southeast Mississippi.\n\n* WHEN...Until 10 AM CST this morning.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.",
-        "instruction": "If driving, slow down, use your headlights, and leave plenty of\ndistance ahead of you.",
-        "sender_name": "NWS Mobile AL"
-      },
-      {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e865e5ba492f5748d7e964a331a274a2ce4a2010.001.1",
-        "event": "Dense Fog Advisory",
-        "severity": "Minor",
-        "certainty": "Likely",
-        "urgency": "Expected",
-        "effective": "2026-12-04T22:57:00-06:00",
-        "onset": "2026-12-04T22:57:00-06:00",
-        "expires": "2026-12-05T07:00:00-06:00",
-        "ends": "2026-12-05T12:00:00-06:00",
-        "headline": "Dense Fog Advisory issued December 4 at 10:57PM CST until December 5 at 12:00PM CST by NWS Mobile AL",
-        "description": "* WHAT...Dense fog will reduce visibility to 1 NM or less.\n\n* WHERE...Portions of Gulf of America.\n\n* WHEN...Until noon CST Saturday.\n\n* IMPACTS...Low visibility will make navigation difficult.",
-        "instruction": "If you must navigate, proceed with caution. Use proper fog\nsignals. Make sure all running lights are on. Remember to use\nyour radar and compass.",
-        "sender_name": "NWS Mobile AL"
-      }
-    ]
+    "items": []
   },
   "provenance": {
     "wind_mph": "NWS hourly forecast",
