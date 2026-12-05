@@ -2,12 +2,12 @@
   "schema_version": 1,
   "location": "cape-hatteras",
   "timezone": "America/New_York",
-  "generated_at_utc": "2026-12-05T08:04:56+00:00",
+  "generated_at_utc": "2026-12-05T11:07:30+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-05T08:04:56+00:00"
+      "fetched_at_utc": "2026-12-05T11:07:30+00:00"
     },
     "forecast": {
       "source": "NWS",
@@ -1906,7 +1906,23 @@
   ],
   "alerts": {
     "status": "ok",
-    "items": []
+    "items": [
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.877f7968608630b658ccb1e1c10301fbae12ba74.001.1",
+        "event": "Marine Weather Statement",
+        "severity": "Minor",
+        "certainty": "Observed",
+        "urgency": "Expected",
+        "effective": "2026-12-05T06:01:00-05:00",
+        "onset": "2026-12-05T06:01:00-05:00",
+        "expires": "2026-12-05T08:00:00-05:00",
+        "ends": null,
+        "headline": "Marine Weather Statement issued December 5 at 6:01AM EST by NWS Newport/Morehead City NC",
+        "description": "Patchy dense sea fog has developed across portions of the Pamlico\nSound and the coastal waters stretching from Cape Lookout to\nsouth of Oregon Inlet. While this threat is patchy in nature it is\nlikely to continue over the next few hours before fog dissipates.\nWhere fog develops, visibility may be reduced to less than one\nhalf of a mile at times.\n\nDense sea fog has reduced the visibility to less than one half mile.\nReduce your speed and keep a look out for other vessels, buoys\nand breakwaters. Keep your navigation lights on. If not equipped\nwith radar you should consider returning to port or remain at the\ndocks until the fog lifts. Make sure your crew is wearing properly\nfitted life jackets.",
+        "instruction": "",
+        "sender_name": "NWS Newport/Morehead City NC"
+      }
+    ]
   },
   "provenance": {
     "wind_mph": "NWS hourly forecast",
@@ -2536,5 +2552,5 @@
       "grid_y": 85
     }
   },
-  "refresh_state": "live"
+  "refresh_state": "alerts-only"
 }
