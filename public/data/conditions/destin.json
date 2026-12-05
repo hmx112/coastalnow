@@ -2,12 +2,12 @@
   "schema_version": 1,
   "location": "destin",
   "timezone": "America/Chicago",
-  "generated_at_utc": "2026-12-05T18:13:06+00:00",
+  "generated_at_utc": "2026-12-05T19:28:42+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-05T18:13:06+00:00"
+      "fetched_at_utc": "2026-12-05T19:28:42+00:00"
     },
     "forecast": {
       "source": "NWS",
@@ -1906,7 +1906,23 @@
   ],
   "alerts": {
     "status": "ok",
-    "items": []
+    "items": [
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d443128b23ae1bb783fd00cc4c8a1f51ee4297f3.001.1",
+        "event": "Dense Fog Advisory",
+        "severity": "Moderate",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "effective": "2026-12-05T13:28:00-06:00",
+        "onset": "2026-12-05T18:00:00-06:00",
+        "expires": "2026-12-06T00:00:00-06:00",
+        "ends": "2026-12-06T07:00:00-06:00",
+        "headline": "Dense Fog Advisory issued December 5 at 1:28PM CST until December 6 at 7:00AM CST by NWS Mobile AL",
+        "description": "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...In Alabama, Baldwin Coastal and Mobile Coastal Counties. In\nFlorida, Escambia Coastal, Okaloosa Coastal, and Santa Rosa Coastal\nCounties.\n\n* WHEN...From 6 PM this evening to 7 AM CST Sunday.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.",
+        "instruction": "If driving, slow down, use your headlights, and leave plenty of\ndistance ahead of you.",
+        "sender_name": "NWS Mobile AL"
+      }
+    ]
   },
   "provenance": {
     "wind_mph": "NWS hourly forecast",
@@ -2466,5 +2482,5 @@
       "grid_y": 55
     }
   },
-  "refresh_state": "live"
+  "refresh_state": "alerts-only"
 }
