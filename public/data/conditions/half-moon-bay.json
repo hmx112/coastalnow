@@ -2,12 +2,12 @@
   "schema_version": 1,
   "location": "half-moon-bay",
   "timezone": "America/Los_Angeles",
-  "generated_at_utc": "2026-12-06T07:50:58+00:00",
+  "generated_at_utc": "2026-12-06T09:25:19+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-06T07:50:58+00:00"
+      "fetched_at_utc": "2026-12-06T09:25:19+00:00"
     },
     "forecast": {
       "source": "NWS",
@@ -1908,18 +1908,33 @@
     "status": "ok",
     "items": [
       {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b24cd165e81c8ca46c20883dd6acd95b0a2576b2.003.1",
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f8c80549f4b02e50b8c97509a9c1abefb57dd5d1.002.2",
         "event": "Beach Hazards Statement",
         "severity": "Moderate",
         "certainty": "Likely",
         "urgency": "Expected",
-        "effective": "2026-12-05T09:47:00-08:00",
-        "onset": "2026-12-05T09:47:00-08:00",
-        "expires": "2026-12-06T11:00:00-08:00",
+        "effective": "2026-12-06T00:08:00-08:00",
+        "onset": "2026-12-06T00:08:00-08:00",
+        "expires": "2026-12-06T12:00:00-08:00",
         "ends": "2026-12-07T00:00:00-08:00",
-        "headline": "Beach Hazards Statement issued December 5 at 9:47AM PST until December 7 at 12:00AM PST by NWS San Francisco CA",
-        "description": "* WHAT...An increased risk for sneaker waves and strong rip\ncurrents with breaking waves of 15 to 20 ft.\n\n* WHERE...Pacific Coast Beaches.\n\n* WHEN...Through Sunday.\n\n* IMPACTS...Waves can sweep across the shoreline without\nwarning, pulling people into the sea from beaches, jetties,\nand rocks.",
-        "instruction": "Stay off of jetties, piers, rocks, and other waterside\ninfrastructure. Remain out of the water to avoid hazardous surf\nand NEVER turn your back on the ocean. Monitor local weather,\nsurf and tide forecasts at www.weather.gov/mtr.",
+        "headline": "Beach Hazards Statement issued December 6 at 12:08AM PST until December 7 at 12:00AM PST by NWS San Francisco CA",
+        "description": "* WHAT...For the Beach Hazards Statement, an increased risk for\nsneaker waves and strong rip currents with breaking waves of 15\nto 20 ft. For the High Surf Advisory, Large breaking waves of 20\nto 25 ft.\n\n* WHERE...Coastal North Bay Including Point Reyes National\nSeashore, San Francisco Peninsula Coast and Northern Monterey\nBay Counties.\n\n* WHEN...For the Beach Hazards Statement, through this evening.\nFor the High Surf Advisory, from midnight tonight to 10 PM PST\nMonday.\n\n* IMPACTS...Large breaking waves can overpower swimmers, pulling\npeople into the sea from beaches, jetties, and rocks resulting\nin significant physical injury and increasing the risk of\ndrowning. Waves can sweep across the shoreline without warning,\npulling people into the sea from beaches, jetties, and rocks.",
+        "instruction": "Swimmers should remain out of the water due to dangerous surf\nconditions.\n\nStay off of jetties, piers, rocks, and other waterside\ninfrastructure. Remain out of the water to avoid hazardous surf\nand NEVER turn your back on the ocean. Monitor local weather,\nsurf and tide forecasts at www.weather.gov/mtr.",
+        "sender_name": "NWS San Francisco CA"
+      },
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f8c80549f4b02e50b8c97509a9c1abefb57dd5d1.002.1",
+        "event": "High Surf Advisory",
+        "severity": "Minor",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "effective": "2026-12-06T00:08:00-08:00",
+        "onset": "2026-12-07T00:00:00-08:00",
+        "expires": "2026-12-06T12:00:00-08:00",
+        "ends": "2026-12-07T22:00:00-08:00",
+        "headline": "High Surf Advisory issued December 6 at 12:08AM PST until December 7 at 10:00PM PST by NWS San Francisco CA",
+        "description": "* WHAT...For the Beach Hazards Statement, an increased risk for\nsneaker waves and strong rip currents with breaking waves of 15\nto 20 ft. For the High Surf Advisory, Large breaking waves of 20\nto 25 ft.\n\n* WHERE...Coastal North Bay Including Point Reyes National\nSeashore, San Francisco Peninsula Coast and Northern Monterey\nBay Counties.\n\n* WHEN...For the Beach Hazards Statement, through this evening.\nFor the High Surf Advisory, from midnight tonight to 10 PM PST\nMonday.\n\n* IMPACTS...Large breaking waves can overpower swimmers, pulling\npeople into the sea from beaches, jetties, and rocks resulting\nin significant physical injury and increasing the risk of\ndrowning. Waves can sweep across the shoreline without warning,\npulling people into the sea from beaches, jetties, and rocks.",
+        "instruction": "Swimmers should remain out of the water due to dangerous surf\nconditions.\n\nStay off of jetties, piers, rocks, and other waterside\ninfrastructure. Remain out of the water to avoid hazardous surf\nand NEVER turn your back on the ocean. Monitor local weather,\nsurf and tide forecasts at www.weather.gov/mtr.",
         "sender_name": "NWS San Francisco CA"
       }
     ]
@@ -2552,5 +2567,5 @@
       "grid_y": 94
     }
   },
-  "refresh_state": "live"
+  "refresh_state": "alerts-only"
 }
