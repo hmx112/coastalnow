@@ -2,47 +2,35 @@
   "schema_version": 1,
   "location": "daytona-beach",
   "timezone": "America/New_York",
-  "generated_at_utc": "2026-12-06T01:11:34+00:00",
+  "generated_at_utc": "2026-12-06T01:45:18+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-06T01:11:34+00:00"
+      "fetched_at_utc": "2026-12-06T01:45:18+00:00"
     },
     "forecast": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-06T00:19:05+00:00"
+      "fetched_at_utc": "2026-12-06T01:45:18+00:00"
     },
     "marine": {
       "source": "NWS forecastGridData",
       "status": "ok",
-      "fetched_at_utc": "2026-12-06T00:19:05+00:00"
+      "fetched_at_utc": "2026-12-06T01:45:18+00:00"
     },
     "tide": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-05T14:25:32+00:00"
+      "fetched_at_utc": "2026-12-06T01:43:28+00:00"
     },
     "water_temperature": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "unavailable",
-      "fetched_at_utc": "2026-12-06T00:19:05+00:00"
+      "fetched_at_utc": "2026-12-06T01:45:18+00:00"
     }
   },
   "hourly": [
-    {
-      "time": "2026-12-05T19:00:00-05:00",
-      "wind_mph": 5.0,
-      "gust_mph": 9.206,
-      "wind_direction_deg": 112.5,
-      "precip_probability_pct": 6.0,
-      "air_temperature_f": 72.0,
-      "wave_height_ft": 2.0,
-      "wave_period_s": 7.0,
-      "water_temperature_f": null,
-      "condition_text": "Mostly Cloudy"
-    },
     {
       "time": "2026-12-05T20:00:00-05:00",
       "wind_mph": 5.0,
@@ -1902,11 +1890,39 @@
       "wave_period_s": null,
       "water_temperature_f": null,
       "condition_text": "Mostly Sunny"
+    },
+    {
+      "time": "2026-12-12T07:00:00-05:00",
+      "wind_mph": 10.0,
+      "gust_mph": 14.96,
+      "wind_direction_deg": 45.0,
+      "precip_probability_pct": 7.0,
+      "air_temperature_f": 60.0,
+      "wave_height_ft": null,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Mostly Sunny"
     }
   ],
   "alerts": {
     "status": "ok",
-    "items": []
+    "items": [
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.01f5c7d2ebb91027ac0c1afe2b364acc40279cd8.001.1",
+        "event": "Marine Weather Statement",
+        "severity": "Minor",
+        "certainty": "Observed",
+        "urgency": "Expected",
+        "effective": "2026-12-05T20:29:00-05:00",
+        "onset": "2026-12-05T20:29:00-05:00",
+        "expires": "2026-12-05T22:00:00-05:00",
+        "ends": null,
+        "headline": "Marine Weather Statement issued December 5 at 8:29PM EST by NWS Melbourne FL",
+        "description": "A Marine Weather Statement has been issued for the following areas...\nFlagler Beach to Volusia-Brevard County Line 0-20 nm...\n\nAt around 830 PM, satellite imagery, surface observations, and\ncameras showed patchy dense marine fog had developed in the Atlantic\nwaters and intracoastal waterways from near Ormond By The Sea to\nDaytona Beach and Ponce Inlet. Coverage of this fog is forecast to\nincrease across more of the Volusia nearshore Atlantic waters and\nintracoastal through the night.",
+        "instruction": "Dense fog was reducing visibilities to below 1 NM. Reduce your speed\nand keep a lookout for other vessels, buoys, and breakwaters. Keep\nyour navigation lights on. If not equipped with radar, you should\nconsider seeking safe harbor.",
+        "sender_name": "NWS Melbourne FL"
+      }
+    ]
   },
   "provenance": {
     "wind_mph": "NWS hourly forecast",
@@ -1940,8 +1956,8 @@
       "start": "2026-12-05",
       "end": "2026-12-11"
     },
-    "generated_at_utc": "2026-12-05T14:25:32+00:00",
-    "generated_at_local": "2026-12-05T09:25:32-05:00",
+    "generated_at_utc": "2026-12-06T01:43:28+00:00",
+    "generated_at_local": "2026-12-05T20:43:27-05:00",
     "hilo": [
       {
         "t": "2026-12-04 04:13",
@@ -2556,5 +2572,5 @@
       "grid_y": 100
     }
   },
-  "refresh_state": "alerts-only"
+  "refresh_state": "live"
 }
