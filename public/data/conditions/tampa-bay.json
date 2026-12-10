@@ -2,12 +2,12 @@
   "schema_version": 1,
   "location": "tampa-bay",
   "timezone": "America/New_York",
-  "generated_at_utc": "2026-12-10T08:52:42+00:00",
+  "generated_at_utc": "2026-12-10T09:56:03+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-10T08:52:42+00:00"
+      "fetched_at_utc": "2026-12-10T09:56:03+00:00"
     },
     "forecast": {
       "source": "NWS",
@@ -1908,6 +1908,21 @@
     "status": "ok",
     "items": [
       {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.575ec411c1663dda78de35a1f3e3a79234d336c1.001.1",
+        "event": "Special Marine Warning",
+        "severity": "Severe",
+        "certainty": "Likely",
+        "urgency": "Immediate",
+        "effective": "2026-12-10T04:41:00-05:00",
+        "onset": "2026-12-10T04:41:00-05:00",
+        "expires": "2026-12-10T05:45:00-05:00",
+        "ends": "2026-12-10T05:45:00-05:00",
+        "headline": "Special Marine Warning issued December 10 at 4:41AM EST until December 10 at 5:45AM EST by NWS Tampa Bay Ruskin FL",
+        "description": "SMWTBW\n\nThe National Weather Service in Tampa Bay Ruskin has issued a\n\n* Special Marine Warning for...\nTampa Bay waters...\nCoastal waters from Englewood to Tarpon Springs FL out 20 NM...\nWaters from Englewood to Tarpon Springs FL out 20 to 60 NM...\n\n* Until 545 AM EST.\n\n* At 441 AM EST, severe thunderstorms capable of producing\nwaterspouts were located along a line from over Dunedin to 23 NM\nwest of Egmont Key, moving east at 25 knots.\n\nHAZARD...Waterspouts and wind gusts to 34 knots.\n\nSOURCE...Radar indicated.\n\nIMPACT...Waterspouts can easily overturn boats and create locally\nhazardous seas. Small craft could be damaged in briefly\nhigher winds and suddenly higher waves.\n\n* Locations impacted include...\nSaint Pete Beach Reef, Manatee 7 Mile North Reef, Egmont Key,\nTreasure Island Reef, Southwest Channel, Pass-A-Grille Channel,\nPassage Key Inlet, Fort Desoto Park, Manatee 3 Mile North Reef,\nPass-A-Grille Beach, Tierra Verde, Pass-A-Grille Reef, Madeira\nBeach Reef, Anna Maria, St. Pete Beach, Anna Maria Island, Manatee\n7 Mile South Reef, Johns Pass, Treasure Island and Manatee 1 Mile\nReef.",
+        "instruction": "Move to safe harbor until hazardous weather passes.\n\nMove to safe harbor immediately as gusty winds and high waves are\nexpected.",
+        "sender_name": "NWS Tampa Bay Ruskin FL"
+      },
+      {
         "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b5cfb7b013fb6e5bcd8e2509c36a4d1981f0cbe0.001.1",
         "event": "Small Craft Advisory",
         "severity": "Minor",
@@ -2532,5 +2547,5 @@
       "grid_y": 88
     }
   },
-  "refresh_state": "live"
+  "refresh_state": "alerts-only"
 }
