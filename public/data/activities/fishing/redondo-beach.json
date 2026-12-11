@@ -3,8 +3,8 @@
   "activity": "fishing",
   "location": "redondo-beach",
   "scorer_version": "fishing-v1",
-  "generated_at_utc": "2026-12-11T03:49:12+00:00",
-  "input_snapshot_generated_at_utc": "2026-12-11T03:49:12+00:00",
+  "generated_at_utc": "2026-12-11T07:11:09+00:00",
+  "input_snapshot_generated_at_utc": "2026-12-11T07:11:09+00:00",
   "freshness": {
     "alerts": "fresh",
     "forecast": "fresh",
@@ -12,17 +12,13 @@
     "high_medium_eligible": true
   },
   "today": {
-    "status": "normal",
-    "score": 87.2,
-    "rating": "Good",
+    "status": "No 3-hour window remaining",
+    "score": null,
+    "rating": null,
     "confidence": "Medium",
-    "best_window": {
-      "start": "2026-12-10T19:00:00-08:00",
-      "end": "2026-12-10T22:00:00-08:00"
-    },
-    "ranking_eligible": true,
+    "best_window": null,
+    "ranking_eligible": false,
     "reasons": [
-      "favorable-tide-movement",
       "light-wind",
       "manageable-sea-state",
       "long-period-swell"
@@ -30,7 +26,7 @@
   },
   "tomorrow": {
     "status": "normal",
-    "score": 82.6,
+    "score": 80.4,
     "rating": "Good",
     "confidence": "Medium",
     "best_window": {
@@ -41,130 +37,25 @@
     "reasons": [
       "light-wind",
       "manageable-sea-state",
+      "long-period-swell",
       "favorable-tide-movement"
     ]
   },
   "hourly": {
     "today": [
       {
-        "time": "2026-12-10T19:00:00-08:00",
-        "components": {
-          "tide": 90.5,
-          "wind": 100,
-          "wave": 85,
-          "weather": 100,
-          "time_of_day": 60,
-          "solunar": 69.5,
-          "water_temperature": null
-        },
-        "raw_quality_score": 86.9,
-        "final_score": 86.9,
-        "hard_stop": false,
-        "safety_status": "normal",
-        "safety_cap": 100.0,
-        "safety_penalty": 0,
-        "confidence": "Medium",
-        "available": true,
-        "ranking_eligible": true,
-        "reasons": [
-          "favorable-tide-movement",
-          "light-wind",
-          "manageable-sea-state",
-          "long-period-swell"
-        ]
-      },
-      {
-        "time": "2026-12-10T20:00:00-08:00",
-        "components": {
-          "tide": 100.0,
-          "wind": 100,
-          "wave": 85,
-          "weather": 100,
-          "time_of_day": 60,
-          "solunar": 69.5,
-          "water_temperature": null
-        },
-        "raw_quality_score": 89.7,
-        "final_score": 89.7,
-        "hard_stop": false,
-        "safety_status": "normal",
-        "safety_cap": 100.0,
-        "safety_penalty": 0,
-        "confidence": "Medium",
-        "available": true,
-        "ranking_eligible": true,
-        "reasons": [
-          "favorable-tide-movement",
-          "light-wind",
-          "manageable-sea-state",
-          "long-period-swell"
-        ]
-      },
-      {
-        "time": "2026-12-10T21:00:00-08:00",
-        "components": {
-          "tide": 88.5,
-          "wind": 100,
-          "wave": 85,
-          "weather": 100,
-          "time_of_day": 60,
-          "solunar": 69.5,
-          "water_temperature": null
-        },
-        "raw_quality_score": 86.3,
-        "final_score": 86.3,
-        "hard_stop": false,
-        "safety_status": "normal",
-        "safety_cap": 100.0,
-        "safety_penalty": 0,
-        "confidence": "Medium",
-        "available": true,
-        "ranking_eligible": true,
-        "reasons": [
-          "favorable-tide-movement",
-          "light-wind",
-          "manageable-sea-state",
-          "long-period-swell"
-        ]
-      },
-      {
-        "time": "2026-12-10T22:00:00-08:00",
-        "components": {
-          "tide": 58.4,
-          "wind": 100,
-          "wave": 100,
-          "weather": 100,
-          "time_of_day": 60,
-          "solunar": 69.5,
-          "water_temperature": null
-        },
-        "raw_quality_score": 79.5,
-        "final_score": 79.5,
-        "hard_stop": false,
-        "safety_status": "normal",
-        "safety_cap": 100.0,
-        "safety_penalty": 0,
-        "confidence": "Medium",
-        "available": true,
-        "ranking_eligible": true,
-        "reasons": [
-          "light-wind",
-          "manageable-sea-state"
-        ]
-      },
-      {
         "time": "2026-12-10T23:00:00-08:00",
         "components": {
           "tide": 16.1,
           "wind": 100,
-          "wave": 100,
+          "wave": 85,
           "weather": 100,
           "time_of_day": 60,
           "solunar": 69.5,
           "water_temperature": null
         },
-        "raw_quality_score": 66.8,
-        "final_score": 66.8,
+        "raw_quality_score": 64.6,
+        "final_score": 64.6,
         "hard_stop": false,
         "safety_status": "normal",
         "safety_cap": 100.0,
@@ -174,7 +65,8 @@
         "ranking_eligible": true,
         "reasons": [
           "light-wind",
-          "manageable-sea-state"
+          "manageable-sea-state",
+          "long-period-swell"
         ]
       }
     ],
@@ -184,14 +76,14 @@
         "components": {
           "tide": 50.8,
           "wind": 100,
-          "wave": 100,
+          "wave": 85,
           "weather": 100,
           "time_of_day": 60,
           "solunar": 68.1,
           "water_temperature": null
         },
-        "raw_quality_score": 77.1,
-        "final_score": 77.1,
+        "raw_quality_score": 74.9,
+        "final_score": 74.9,
         "hard_stop": false,
         "safety_status": "normal",
         "safety_cap": 100.0,
@@ -201,7 +93,8 @@
         "ranking_eligible": true,
         "reasons": [
           "light-wind",
-          "manageable-sea-state"
+          "manageable-sea-state",
+          "long-period-swell"
         ]
       },
       {
@@ -209,14 +102,14 @@
         "components": {
           "tide": 97.6,
           "wind": 100,
-          "wave": 100,
+          "wave": 85,
           "weather": 100,
           "time_of_day": 60,
           "solunar": 68.1,
           "water_temperature": null
         },
-        "raw_quality_score": 91.2,
-        "final_score": 91.2,
+        "raw_quality_score": 88.9,
+        "final_score": 88.9,
         "hard_stop": false,
         "safety_status": "normal",
         "safety_cap": 100.0,
@@ -227,7 +120,8 @@
         "reasons": [
           "favorable-tide-movement",
           "light-wind",
-          "manageable-sea-state"
+          "manageable-sea-state",
+          "long-period-swell"
         ]
       },
       {
@@ -235,14 +129,14 @@
         "components": {
           "tide": 82.5,
           "wind": 100,
-          "wave": 100,
+          "wave": 85,
           "weather": 100,
           "time_of_day": 60,
           "solunar": 68.1,
           "water_temperature": null
         },
-        "raw_quality_score": 86.7,
-        "final_score": 86.7,
+        "raw_quality_score": 84.4,
+        "final_score": 84.4,
         "hard_stop": false,
         "safety_status": "normal",
         "safety_cap": 100.0,
@@ -253,7 +147,8 @@
         "reasons": [
           "favorable-tide-movement",
           "light-wind",
-          "manageable-sea-state"
+          "manageable-sea-state",
+          "long-period-swell"
         ]
       },
       {
@@ -261,13 +156,40 @@
         "components": {
           "tide": 15.0,
           "wind": 100,
+          "wave": 85,
+          "weather": 100,
+          "time_of_day": 60,
+          "solunar": 68.1,
+          "water_temperature": null
+        },
+        "raw_quality_score": 64.2,
+        "final_score": null,
+        "hard_stop": true,
+        "safety_status": "NOT RECOMMENDED",
+        "safety_cap": 100.0,
+        "safety_penalty": 0,
+        "confidence": "Medium",
+        "available": true,
+        "ranking_eligible": false,
+        "reasons": [
+          "light-wind",
+          "manageable-sea-state",
+          "long-period-swell",
+          "small-craft-advisory"
+        ]
+      },
+      {
+        "time": "2026-12-11T04:00:00-08:00",
+        "components": {
+          "tide": 39.2,
+          "wind": 100,
           "wave": 100,
           "weather": 100,
           "time_of_day": 60,
           "solunar": 68.1,
           "water_temperature": null
         },
-        "raw_quality_score": 66.4,
+        "raw_quality_score": 73.7,
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
@@ -283,57 +205,29 @@
         ]
       },
       {
-        "time": "2026-12-11T04:00:00-08:00",
-        "components": {
-          "tide": 39.2,
-          "wind": 100,
-          "wave": 75,
-          "weather": 100,
-          "time_of_day": 60,
-          "solunar": 68.1,
-          "water_temperature": null
-        },
-        "raw_quality_score": 69.9,
-        "final_score": null,
-        "hard_stop": true,
-        "safety_status": "NOT RECOMMENDED",
-        "safety_cap": 100.0,
-        "safety_penalty": 8.0,
-        "confidence": "Medium",
-        "available": true,
-        "ranking_eligible": false,
-        "reasons": [
-          "light-wind",
-          "manageable-sea-state",
-          "small-craft-advisory",
-          "wave-exposure-caution"
-        ]
-      },
-      {
         "time": "2026-12-11T05:00:00-08:00",
         "components": {
           "tide": 78.1,
           "wind": 100,
-          "wave": 75,
+          "wave": 100,
           "weather": 100,
           "time_of_day": 60,
           "solunar": 68.1,
           "water_temperature": null
         },
-        "raw_quality_score": 81.6,
+        "raw_quality_score": 85.3,
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
         "safety_cap": 100.0,
-        "safety_penalty": 8.0,
+        "safety_penalty": 0,
         "confidence": "Medium",
         "available": true,
         "ranking_eligible": false,
         "reasons": [
           "light-wind",
           "manageable-sea-state",
-          "small-craft-advisory",
-          "wave-exposure-caution"
+          "small-craft-advisory"
         ]
       },
       {
@@ -341,18 +235,18 @@
         "components": {
           "tide": 98.4,
           "wind": 100,
-          "wave": 75,
+          "wave": 100,
           "weather": 100,
           "time_of_day": 100,
           "solunar": 68.1,
           "water_temperature": null
         },
-        "raw_quality_score": 91.7,
+        "raw_quality_score": 95.4,
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
         "safety_cap": 100.0,
-        "safety_penalty": 8.0,
+        "safety_penalty": 0,
         "confidence": "Medium",
         "available": true,
         "ranking_eligible": false,
@@ -360,8 +254,7 @@
           "favorable-tide-movement",
           "light-wind",
           "manageable-sea-state",
-          "small-craft-advisory",
-          "wave-exposure-caution"
+          "small-craft-advisory"
         ]
       },
       {
@@ -369,18 +262,18 @@
         "components": {
           "tide": 95.2,
           "wind": 100,
-          "wave": 75,
+          "wave": 100,
           "weather": 100,
           "time_of_day": 100,
           "solunar": 68.1,
           "water_temperature": null
         },
-        "raw_quality_score": 90.7,
+        "raw_quality_score": 94.5,
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
         "safety_cap": 100.0,
-        "safety_penalty": 8.0,
+        "safety_penalty": 0,
         "confidence": "Medium",
         "available": true,
         "ranking_eligible": false,
@@ -388,8 +281,7 @@
           "favorable-tide-movement",
           "light-wind",
           "manageable-sea-state",
-          "small-craft-advisory",
-          "wave-exposure-caution"
+          "small-craft-advisory"
         ]
       },
       {
@@ -397,26 +289,25 @@
         "components": {
           "tide": 69.2,
           "wind": 100,
-          "wave": 75,
+          "wave": 100,
           "weather": 100,
           "time_of_day": 100,
           "solunar": 68.1,
           "water_temperature": null
         },
-        "raw_quality_score": 82.9,
+        "raw_quality_score": 86.7,
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
         "safety_cap": 100.0,
-        "safety_penalty": 8.0,
+        "safety_penalty": 0,
         "confidence": "Medium",
         "available": true,
         "ranking_eligible": false,
         "reasons": [
           "light-wind",
           "manageable-sea-state",
-          "small-craft-advisory",
-          "wave-exposure-caution"
+          "small-craft-advisory"
         ]
       },
       {
@@ -424,26 +315,25 @@
         "components": {
           "tide": 26.8,
           "wind": 100,
-          "wave": 75,
+          "wave": 100,
           "weather": 100,
           "time_of_day": 85,
           "solunar": 68.1,
           "water_temperature": null
         },
-        "raw_quality_score": 68.7,
+        "raw_quality_score": 72.4,
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
         "safety_cap": 100.0,
-        "safety_penalty": 8.0,
+        "safety_penalty": 0,
         "confidence": "Medium",
         "available": true,
         "ranking_eligible": false,
         "reasons": [
           "light-wind",
           "manageable-sea-state",
-          "small-craft-advisory",
-          "wave-exposure-caution"
+          "small-craft-advisory"
         ]
       },
       {
@@ -451,13 +341,13 @@
         "components": {
           "tide": 18.5,
           "wind": 100,
-          "wave": 75,
+          "wave": 100,
           "weather": 100,
           "time_of_day": 85,
           "solunar": 68.1,
           "water_temperature": null
         },
-        "raw_quality_score": 66.2,
+        "raw_quality_score": 70.0,
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
@@ -478,13 +368,13 @@
         "components": {
           "tide": 56.3,
           "wind": 100,
-          "wave": 75,
+          "wave": 100,
           "weather": 100,
           "time_of_day": 85,
           "solunar": 68.1,
           "water_temperature": null
         },
-        "raw_quality_score": 77.5,
+        "raw_quality_score": 81.3,
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
@@ -505,13 +395,13 @@
         "components": {
           "tide": 84.7,
           "wind": 100,
-          "wave": 75,
+          "wave": 100,
           "weather": 100,
           "time_of_day": 85,
           "solunar": 68.1,
           "water_temperature": null
         },
-        "raw_quality_score": 86.1,
+        "raw_quality_score": 89.8,
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
@@ -533,13 +423,13 @@
         "components": {
           "tide": 98.9,
           "wind": 100,
-          "wave": 75,
+          "wave": 100,
           "weather": 100,
           "time_of_day": 85,
           "solunar": 68.1,
           "water_temperature": null
         },
-        "raw_quality_score": 90.3,
+        "raw_quality_score": 94.1,
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
@@ -561,13 +451,13 @@
         "components": {
           "tide": 96.5,
           "wind": 100,
-          "wave": 75,
+          "wave": 100,
           "weather": 100,
           "time_of_day": 85,
           "solunar": 68.1,
           "water_temperature": null
         },
-        "raw_quality_score": 89.6,
+        "raw_quality_score": 93.4,
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
@@ -589,13 +479,13 @@
         "components": {
           "tide": 77.9,
           "wind": 100,
-          "wave": 75,
+          "wave": 100,
           "weather": 100,
           "time_of_day": 85,
           "solunar": 68.1,
           "water_temperature": null
         },
-        "raw_quality_score": 84.0,
+        "raw_quality_score": 87.8,
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
@@ -626,8 +516,8 @@
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
-        "safety_cap": 69.0,
-        "safety_penalty": 0,
+        "safety_cap": 100.0,
+        "safety_penalty": 8.0,
         "confidence": "Medium",
         "available": true,
         "ranking_eligible": false,
@@ -635,7 +525,7 @@
           "light-wind",
           "manageable-sea-state",
           "small-craft-advisory",
-          "wave-exposure-cap-69"
+          "wave-exposure-caution"
         ]
       },
       {
@@ -653,8 +543,8 @@
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
-        "safety_cap": 69.0,
-        "safety_penalty": 0,
+        "safety_cap": 100.0,
+        "safety_penalty": 8.0,
         "confidence": "Medium",
         "available": true,
         "ranking_eligible": false,
@@ -662,7 +552,7 @@
           "light-wind",
           "manageable-sea-state",
           "small-craft-advisory",
-          "wave-exposure-cap-69"
+          "wave-exposure-caution"
         ]
       },
       {
@@ -680,8 +570,8 @@
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
-        "safety_cap": 69.0,
-        "safety_penalty": 0,
+        "safety_cap": 100.0,
+        "safety_penalty": 8.0,
         "confidence": "Medium",
         "available": true,
         "ranking_eligible": false,
@@ -689,7 +579,7 @@
           "light-wind",
           "manageable-sea-state",
           "small-craft-advisory",
-          "wave-exposure-cap-69"
+          "wave-exposure-caution"
         ]
       },
       {
@@ -707,8 +597,8 @@
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
-        "safety_cap": 69.0,
-        "safety_penalty": 0,
+        "safety_cap": 100.0,
+        "safety_penalty": 8.0,
         "confidence": "Medium",
         "available": true,
         "ranking_eligible": false,
@@ -716,7 +606,7 @@
           "light-wind",
           "manageable-sea-state",
           "small-craft-advisory",
-          "wave-exposure-cap-69"
+          "wave-exposure-caution"
         ]
       },
       {
@@ -734,8 +624,8 @@
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
-        "safety_cap": 69.0,
-        "safety_penalty": 0,
+        "safety_cap": 100.0,
+        "safety_penalty": 8.0,
         "confidence": "Medium",
         "available": true,
         "ranking_eligible": false,
@@ -744,7 +634,7 @@
           "light-wind",
           "manageable-sea-state",
           "small-craft-advisory",
-          "wave-exposure-cap-69"
+          "wave-exposure-caution"
         ]
       },
       {
@@ -762,8 +652,8 @@
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
-        "safety_cap": 69.0,
-        "safety_penalty": 0,
+        "safety_cap": 100.0,
+        "safety_penalty": 8.0,
         "confidence": "Medium",
         "available": true,
         "ranking_eligible": false,
@@ -772,7 +662,7 @@
           "light-wind",
           "manageable-sea-state",
           "small-craft-advisory",
-          "wave-exposure-cap-69"
+          "wave-exposure-caution"
         ]
       },
       {
@@ -790,8 +680,8 @@
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
-        "safety_cap": 69.0,
-        "safety_penalty": 0,
+        "safety_cap": 100.0,
+        "safety_penalty": 8.0,
         "confidence": "Medium",
         "available": true,
         "ranking_eligible": false,
@@ -800,7 +690,7 @@
           "light-wind",
           "manageable-sea-state",
           "small-craft-advisory",
-          "wave-exposure-cap-69"
+          "wave-exposure-caution"
         ]
       },
       {
@@ -818,8 +708,8 @@
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
-        "safety_cap": 69.0,
-        "safety_penalty": 0,
+        "safety_cap": 100.0,
+        "safety_penalty": 8.0,
         "confidence": "Medium",
         "available": true,
         "ranking_eligible": false,
@@ -827,7 +717,7 @@
           "light-wind",
           "manageable-sea-state",
           "small-craft-advisory",
-          "wave-exposure-cap-69"
+          "wave-exposure-caution"
         ]
       }
     ]
