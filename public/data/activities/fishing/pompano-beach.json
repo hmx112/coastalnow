@@ -3,8 +3,8 @@
   "activity": "fishing",
   "location": "pompano-beach",
   "scorer_version": "fishing-v1",
-  "generated_at_utc": "2026-12-11T07:11:18+00:00",
-  "input_snapshot_generated_at_utc": "2026-12-11T07:11:18+00:00",
+  "generated_at_utc": "2026-12-11T07:42:14+00:00",
+  "input_snapshot_generated_at_utc": "2026-12-11T07:42:14+00:00",
   "freshness": {
     "alerts": "fresh",
     "forecast": "fresh",
@@ -24,19 +24,19 @@
   },
   "tomorrow": {
     "status": "normal",
-    "score": 71.4,
+    "score": 69.5,
     "rating": "Fair",
     "confidence": "Medium",
     "best_window": {
-      "start": "2026-12-12T13:00:00-05:00",
-      "end": "2026-12-12T16:00:00-05:00"
+      "start": "2026-12-12T12:00:00-05:00",
+      "end": "2026-12-12T15:00:00-05:00"
     },
     "ranking_eligible": true,
     "reasons": [
-      "favorable-tide-movement",
       "manageable-sea-state",
       "worsening-wind",
-      "wave-exposure-caution"
+      "wave-exposure-caution",
+      "favorable-tide-movement"
     ]
   },
   "hourly": {
@@ -46,13 +46,13 @@
         "components": {
           "tide": 57.1,
           "wind": 25,
-          "wave": 90,
+          "wave": 100,
           "weather": 100,
           "time_of_day": 60,
           "solunar": 68.1,
           "water_temperature": null
         },
-        "raw_quality_score": 62.5,
+        "raw_quality_score": 64.0,
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
@@ -1061,17 +1061,18 @@
           "water_temperature": null
         },
         "raw_quality_score": 70.5,
-        "final_score": 70.5,
+        "final_score": 62.5,
         "hard_stop": false,
         "safety_status": "normal",
         "safety_cap": 100.0,
-        "safety_penalty": 0,
+        "safety_penalty": 8.0,
         "confidence": "Medium",
         "available": true,
         "ranking_eligible": true,
         "reasons": [
           "manageable-sea-state",
-          "worsening-wind"
+          "worsening-wind",
+          "wave-exposure-caution"
         ]
       },
       {
@@ -1086,17 +1087,18 @@
           "water_temperature": null
         },
         "raw_quality_score": 58.0,
-        "final_score": 58.0,
+        "final_score": 50.0,
         "hard_stop": false,
         "safety_status": "normal",
         "safety_cap": 100.0,
-        "safety_penalty": 0,
+        "safety_penalty": 8.0,
         "confidence": "Medium",
         "available": true,
         "ranking_eligible": true,
         "reasons": [
           "manageable-sea-state",
-          "worsening-wind"
+          "worsening-wind",
+          "wave-exposure-caution"
         ]
       },
       {
@@ -1111,17 +1113,18 @@
           "water_temperature": null
         },
         "raw_quality_score": 63.5,
-        "final_score": 63.5,
+        "final_score": 55.5,
         "hard_stop": false,
         "safety_status": "normal",
         "safety_cap": 100.0,
-        "safety_penalty": 0,
+        "safety_penalty": 8.0,
         "confidence": "Medium",
         "available": true,
         "ranking_eligible": true,
         "reasons": [
           "manageable-sea-state",
-          "worsening-wind"
+          "worsening-wind",
+          "wave-exposure-caution"
         ]
       },
       {
@@ -1136,17 +1139,18 @@
           "water_temperature": null
         },
         "raw_quality_score": 76.1,
-        "final_score": 76.1,
+        "final_score": 68.1,
         "hard_stop": false,
         "safety_status": "normal",
         "safety_cap": 100.0,
-        "safety_penalty": 0,
+        "safety_penalty": 8.0,
         "confidence": "Medium",
         "available": true,
         "ranking_eligible": true,
         "reasons": [
           "manageable-sea-state",
-          "worsening-wind"
+          "worsening-wind",
+          "wave-exposure-caution"
         ]
       },
       {
@@ -1236,14 +1240,14 @@
         "components": {
           "tide": 17.3,
           "wind": 25,
-          "wave": 75,
+          "wave": 45,
           "weather": 100,
           "time_of_day": 60,
           "solunar": 65.9,
           "water_temperature": null
         },
-        "raw_quality_score": 48.2,
-        "final_score": 48.2,
+        "raw_quality_score": 43.7,
+        "final_score": 43.7,
         "hard_stop": false,
         "safety_status": "normal",
         "safety_cap": 59.0,
@@ -1252,7 +1256,6 @@
         "available": true,
         "ranking_eligible": true,
         "reasons": [
-          "manageable-sea-state",
           "worsening-wind",
           "wind-cap-59",
           "wave-exposure-cap-69"
