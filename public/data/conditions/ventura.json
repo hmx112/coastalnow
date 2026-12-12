@@ -2,22 +2,22 @@
   "schema_version": 1,
   "location": "ventura",
   "timezone": "America/Los_Angeles",
-  "generated_at_utc": "2026-12-12T01:35:25+00:00",
+  "generated_at_utc": "2026-12-12T02:39:05+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-12T01:35:25+00:00"
+      "fetched_at_utc": "2026-12-12T02:39:05+00:00"
     },
     "forecast": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-12T01:35:25+00:00"
+      "fetched_at_utc": "2026-12-12T02:39:05+00:00"
     },
     "marine": {
       "source": "NWS forecastGridData",
       "status": "ok",
-      "fetched_at_utc": "2026-12-12T01:35:25+00:00"
+      "fetched_at_utc": "2026-12-12T02:39:05+00:00"
     },
     "tide": {
       "source": "NOAA/NOS/CO-OPS",
@@ -27,22 +27,10 @@
     "water_temperature": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "unavailable",
-      "fetched_at_utc": "2026-12-12T01:35:25+00:00"
+      "fetched_at_utc": "2026-12-12T02:39:05+00:00"
     }
   },
   "hourly": [
-    {
-      "time": "2026-12-11T17:00:00-08:00",
-      "wind_mph": 15.0,
-      "gust_mph": 20.714,
-      "wind_direction_deg": 337.5,
-      "precip_probability_pct": 0.0,
-      "air_temperature_f": 68.0,
-      "wave_height_ft": 5.0,
-      "wave_period_s": 10.0,
-      "water_temperature_f": null,
-      "condition_text": "Sunny"
-    },
     {
       "time": "2026-12-11T18:00:00-08:00",
       "wind_mph": 15.0,
@@ -1902,22 +1890,34 @@
       "wave_period_s": null,
       "water_temperature_f": null,
       "condition_text": "Mostly Clear"
+    },
+    {
+      "time": "2026-12-18T05:00:00-08:00",
+      "wind_mph": 5.0,
+      "gust_mph": 8.055,
+      "wind_direction_deg": 22.5,
+      "precip_probability_pct": 1.0,
+      "air_temperature_f": 58.0,
+      "wave_height_ft": 4.0,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Mostly Clear"
     }
   ],
   "alerts": {
     "status": "ok",
     "items": [
       {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5d3198634fc6dff4f68c1fdfa1a968833d1b0598.002.1",
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.425536e7de80cc87aa16d730a0b139a9dda41faf.004.1",
         "event": "Wind Advisory",
         "severity": "Moderate",
         "certainty": "Likely",
         "urgency": "Expected",
-        "effective": "2026-12-11T12:15:00-08:00",
+        "effective": "2026-12-11T17:40:00-08:00",
         "onset": "2026-12-12T19:00:00-08:00",
-        "expires": "2026-12-11T18:00:00-08:00",
+        "expires": "2026-12-12T09:00:00-08:00",
         "ends": "2026-12-13T09:00:00-08:00",
-        "headline": "Wind Advisory issued December 11 at 12:15PM PST until December 13 at 9:00AM PST by NWS Los Angeles/Oxnard CA",
+        "headline": "Wind Advisory issued December 11 at 5:40PM PST until December 13 at 9:00AM PST by NWS Los Angeles/Oxnard CA",
         "description": "* WHAT...Northeast winds 25 to 35 mph with gusts up to 50 mph\nexpected.\n\n* WHERE...Calabasas and Agoura Hills, Central Ventura County Valleys,\nMalibu Coast, Santa Clarita Valley, Southeastern Ventura County\nValleys, Ventura County Beaches, Ventura County Inland Coast, and\nWestern San Fernando Valley.\n\n* WHEN...From 7 PM Saturday to 9 AM PST Sunday.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.",
         "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.",
         "sender_name": "NWS Los Angeles/Oxnard CA"
