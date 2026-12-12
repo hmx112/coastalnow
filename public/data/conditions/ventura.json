@@ -2,59 +2,35 @@
   "schema_version": 1,
   "location": "ventura",
   "timezone": "America/Los_Angeles",
-  "generated_at_utc": "2026-12-12T18:44:01+00:00",
+  "generated_at_utc": "2026-12-12T20:50:10+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-12T18:44:01+00:00"
+      "fetched_at_utc": "2026-12-12T20:50:10+00:00"
     },
     "forecast": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-12T18:44:01+00:00"
+      "fetched_at_utc": "2026-12-12T20:50:10+00:00"
     },
     "marine": {
       "source": "NWS forecastGridData",
       "status": "ok",
-      "fetched_at_utc": "2026-12-12T18:44:01+00:00"
+      "fetched_at_utc": "2026-12-12T20:50:10+00:00"
     },
     "tide": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-12T01:33:42+00:00"
+      "fetched_at_utc": "2026-12-12T20:47:05+00:00"
     },
     "water_temperature": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "unavailable",
-      "fetched_at_utc": "2026-12-12T18:44:01+00:00"
+      "fetched_at_utc": "2026-12-12T20:50:10+00:00"
     }
   },
   "hourly": [
-    {
-      "time": "2026-12-12T10:00:00-08:00",
-      "wind_mph": 5.0,
-      "gust_mph": 8.055,
-      "wind_direction_deg": 292.5,
-      "precip_probability_pct": 0.0,
-      "air_temperature_f": 64.0,
-      "wave_height_ft": 5.0,
-      "wave_period_s": 10.0,
-      "water_temperature_f": null,
-      "condition_text": "Sunny"
-    },
-    {
-      "time": "2026-12-12T11:00:00-08:00",
-      "wind_mph": 5.0,
-      "gust_mph": 8.055,
-      "wind_direction_deg": 292.5,
-      "precip_probability_pct": 0.0,
-      "air_temperature_f": 64.0,
-      "wave_height_ft": 5.0,
-      "wave_period_s": 10.0,
-      "water_temperature_f": null,
-      "condition_text": "Sunny"
-    },
     {
       "time": "2026-12-12T12:00:00-08:00",
       "wind_mph": 5.0,
@@ -1902,11 +1878,50 @@
       "wave_period_s": null,
       "water_temperature_f": null,
       "condition_text": "Mostly Clear"
+    },
+    {
+      "time": "2026-12-18T22:00:00-08:00",
+      "wind_mph": 5.0,
+      "gust_mph": 9.206,
+      "wind_direction_deg": 45.0,
+      "precip_probability_pct": 0.0,
+      "air_temperature_f": 61.0,
+      "wave_height_ft": 5.0,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Mostly Clear"
+    },
+    {
+      "time": "2026-12-18T23:00:00-08:00",
+      "wind_mph": 5.0,
+      "gust_mph": 9.206,
+      "wind_direction_deg": 45.0,
+      "precip_probability_pct": 0.0,
+      "air_temperature_f": 60.0,
+      "wave_height_ft": 5.0,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Mostly Clear"
     }
   ],
   "alerts": {
     "status": "ok",
     "items": [
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d8e6ec5ba2d6db8ae0da92fbfada2e7553c3cc60.005.1",
+        "event": "Wind Advisory",
+        "severity": "Moderate",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "effective": "2026-12-12T11:50:00-08:00",
+        "onset": "2026-12-12T18:00:00-08:00",
+        "expires": "2026-12-13T10:15:00-08:00",
+        "ends": "2026-12-13T14:00:00-08:00",
+        "headline": "Wind Advisory issued December 12 at 11:50AM PST until December 13 at 2:00PM PST by NWS Los Angeles/Oxnard CA",
+        "description": "* WHAT...Northeast winds 25 to 35 mph with gusts up to 50 mph\nexpected, except isolated gusts up to 55 mph in the hills.\n\n* WHERE...Calabasas and Agoura Hills, Central Ventura County Valleys,\nMalibu Coast, Santa Clarita Valley, Southeastern Ventura County\nValleys, Ventura County Beaches, Ventura County Inland Coast, and\nWestern San Fernando Valley.\n\n* WHEN...From 6 PM this evening to 2 PM PST Sunday.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Trees\ncould be blown down and a few power outages may result.",
+        "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.",
+        "sender_name": "NWS Los Angeles/Oxnard CA"
+      },
       {
         "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.30ffbea9fde801a7d78699ad3e59e4cf042234e2.002.1",
         "event": "Beach Hazards Statement",
@@ -1920,21 +1935,6 @@
         "headline": "Beach Hazards Statement issued December 12 at 10:03AM PST until December 13 at 9:00AM PST by NWS Los Angeles/Oxnard CA",
         "description": "* WHAT...Dangerous rip currents and breaking waves due to elevated\nsurf of 5 to 6 feet, highest on west-facing beaches.\n\n* WHERE...Ventura County Beaches.\n\n* WHEN...Through Sunday morning.\n\n* IMPACTS...There is an increased risk of ocean drowning. Rip\ncurrents can pull swimmers and surfers out to sea. Waves can\nwash people off beaches and rocks, and capsize small boats\nnearshore.",
         "instruction": "Remain out of the water due to hazardous swimming conditions, or\nstay near occupied lifeguard towers. Rock jetties can be deadly\nin such conditions, stay off the rocks.",
-        "sender_name": "NWS Los Angeles/Oxnard CA"
-      },
-      {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1128ea266df5321c3366989d57bd7be765f439a7.005.1",
-        "event": "Wind Advisory",
-        "severity": "Moderate",
-        "certainty": "Likely",
-        "urgency": "Expected",
-        "effective": "2026-12-12T07:37:00-08:00",
-        "onset": "2026-12-12T19:00:00-08:00",
-        "expires": "2026-12-12T20:00:00-08:00",
-        "ends": "2026-12-13T09:00:00-08:00",
-        "headline": "Wind Advisory issued December 12 at 7:37AM PST until December 13 at 9:00AM PST by NWS Los Angeles/Oxnard CA",
-        "description": "* WHAT...Northeast winds 25 to 35 mph with gusts up to 50 mph\nexpected.\n\n* WHERE...Calabasas and Agoura Hills, Central Ventura County Valleys,\nMalibu Coast, Santa Clarita Valley, Southeastern Ventura County\nValleys, Ventura County Beaches, Ventura County Inland Coast, and\nWestern San Fernando Valley.\n\n* WHEN...From 7 PM this evening to 9 AM PST Sunday.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.",
-        "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.",
         "sender_name": "NWS Los Angeles/Oxnard CA"
       }
     ]
@@ -1968,32 +1968,12 @@
     "prediction_mode": "hilo-derived",
     "curve_source": "derived_from_noaa_hilo",
     "range": {
-      "start": "2026-12-11",
-      "end": "2026-12-17"
+      "start": "2026-12-12",
+      "end": "2026-12-18"
     },
-    "generated_at_utc": "2026-12-12T01:33:42+00:00",
-    "generated_at_local": "2026-12-11T17:33:42-08:00",
+    "generated_at_utc": "2026-12-12T20:47:05+00:00",
+    "generated_at_local": "2026-12-12T12:47:04-08:00",
     "hilo": [
-      {
-        "t": "2026-12-10 02:48",
-        "v": 2.674,
-        "type": "L"
-      },
-      {
-        "t": "2026-12-10 09:01",
-        "v": 5.866,
-        "type": "H"
-      },
-      {
-        "t": "2026-12-10 16:42",
-        "v": -0.485,
-        "type": "L"
-      },
-      {
-        "t": "2026-12-10 23:22",
-        "v": 3.413,
-        "type": "H"
-      },
       {
         "t": "2026-12-11 03:20",
         "v": 2.756,
@@ -2148,201 +2128,29 @@
         "t": "2026-12-18 22:13",
         "v": 1.73,
         "type": "L"
+      },
+      {
+        "t": "2026-12-19 04:58",
+        "v": 5.35,
+        "type": "H"
+      },
+      {
+        "t": "2026-12-19 12:22",
+        "v": 0.582,
+        "type": "L"
+      },
+      {
+        "t": "2026-12-19 18:20",
+        "v": 3.097,
+        "type": "H"
+      },
+      {
+        "t": "2026-12-19 23:02",
+        "v": 1.973,
+        "type": "L"
       }
     ],
     "curve": [
-      {
-        "t": "2026-12-11 00:00",
-        "v": 3.373
-      },
-      {
-        "t": "2026-12-11 00:30",
-        "v": 3.289
-      },
-      {
-        "t": "2026-12-11 01:00",
-        "v": 3.174
-      },
-      {
-        "t": "2026-12-11 01:30",
-        "v": 3.046
-      },
-      {
-        "t": "2026-12-11 02:00",
-        "v": 2.923
-      },
-      {
-        "t": "2026-12-11 02:30",
-        "v": 2.825
-      },
-      {
-        "t": "2026-12-11 03:00",
-        "v": 2.767
-      },
-      {
-        "t": "2026-12-11 03:30",
-        "v": 2.761
-      },
-      {
-        "t": "2026-12-11 04:00",
-        "v": 2.838
-      },
-      {
-        "t": "2026-12-11 04:30",
-        "v": 3.001
-      },
-      {
-        "t": "2026-12-11 05:00",
-        "v": 3.241
-      },
-      {
-        "t": "2026-12-11 05:30",
-        "v": 3.543
-      },
-      {
-        "t": "2026-12-11 06:00",
-        "v": 3.887
-      },
-      {
-        "t": "2026-12-11 06:30",
-        "v": 4.252
-      },
-      {
-        "t": "2026-12-11 07:00",
-        "v": 4.615
-      },
-      {
-        "t": "2026-12-11 07:30",
-        "v": 4.952
-      },
-      {
-        "t": "2026-12-11 08:00",
-        "v": 5.243
-      },
-      {
-        "t": "2026-12-11 08:30",
-        "v": 5.469
-      },
-      {
-        "t": "2026-12-11 09:00",
-        "v": 5.616
-      },
-      {
-        "t": "2026-12-11 09:30",
-        "v": 5.674
-      },
-      {
-        "t": "2026-12-11 10:00",
-        "v": 5.629
-      },
-      {
-        "t": "2026-12-11 10:30",
-        "v": 5.463
-      },
-      {
-        "t": "2026-12-11 11:00",
-        "v": 5.184
-      },
-      {
-        "t": "2026-12-11 11:30",
-        "v": 4.802
-      },
-      {
-        "t": "2026-12-11 12:00",
-        "v": 4.333
-      },
-      {
-        "t": "2026-12-11 12:30",
-        "v": 3.797
-      },
-      {
-        "t": "2026-12-11 13:00",
-        "v": 3.215
-      },
-      {
-        "t": "2026-12-11 13:30",
-        "v": 2.611
-      },
-      {
-        "t": "2026-12-11 14:00",
-        "v": 2.01
-      },
-      {
-        "t": "2026-12-11 14:30",
-        "v": 1.436
-      },
-      {
-        "t": "2026-12-11 15:00",
-        "v": 0.914
-      },
-      {
-        "t": "2026-12-11 15:30",
-        "v": 0.464
-      },
-      {
-        "t": "2026-12-11 16:00",
-        "v": 0.104
-      },
-      {
-        "t": "2026-12-11 16:30",
-        "v": -0.149
-      },
-      {
-        "t": "2026-12-11 17:00",
-        "v": -0.287
-      },
-      {
-        "t": "2026-12-11 17:30",
-        "v": -0.305
-      },
-      {
-        "t": "2026-12-11 18:00",
-        "v": -0.22
-      },
-      {
-        "t": "2026-12-11 18:30",
-        "v": -0.041
-      },
-      {
-        "t": "2026-12-11 19:00",
-        "v": 0.222
-      },
-      {
-        "t": "2026-12-11 19:30",
-        "v": 0.555
-      },
-      {
-        "t": "2026-12-11 20:00",
-        "v": 0.94
-      },
-      {
-        "t": "2026-12-11 20:30",
-        "v": 1.358
-      },
-      {
-        "t": "2026-12-11 21:00",
-        "v": 1.784
-      },
-      {
-        "t": "2026-12-11 21:30",
-        "v": 2.198
-      },
-      {
-        "t": "2026-12-11 22:00",
-        "v": 2.576
-      },
-      {
-        "t": "2026-12-11 22:30",
-        "v": 2.899
-      },
-      {
-        "t": "2026-12-11 23:00",
-        "v": 3.148
-      },
-      {
-        "t": "2026-12-11 23:30",
-        "v": 3.312
-      },
       {
         "t": "2026-12-12 00:00",
         "v": 3.381
@@ -2534,6 +2342,198 @@
       {
         "t": "2026-12-12 23:30",
         "v": 3.073
+      },
+      {
+        "t": "2026-12-13 00:00",
+        "v": 3.267
+      },
+      {
+        "t": "2026-12-13 00:30",
+        "v": 3.38
+      },
+      {
+        "t": "2026-12-13 01:00",
+        "v": 3.405
+      },
+      {
+        "t": "2026-12-13 01:30",
+        "v": 3.379
+      },
+      {
+        "t": "2026-12-13 02:00",
+        "v": 3.321
+      },
+      {
+        "t": "2026-12-13 02:30",
+        "v": 3.242
+      },
+      {
+        "t": "2026-12-13 03:00",
+        "v": 3.155
+      },
+      {
+        "t": "2026-12-13 03:30",
+        "v": 3.074
+      },
+      {
+        "t": "2026-12-13 04:00",
+        "v": 3.014
+      },
+      {
+        "t": "2026-12-13 04:30",
+        "v": 2.984
+      },
+      {
+        "t": "2026-12-13 05:00",
+        "v": 2.997
+      },
+      {
+        "t": "2026-12-13 05:30",
+        "v": 3.077
+      },
+      {
+        "t": "2026-12-13 06:00",
+        "v": 3.219
+      },
+      {
+        "t": "2026-12-13 06:30",
+        "v": 3.415
+      },
+      {
+        "t": "2026-12-13 07:00",
+        "v": 3.65
+      },
+      {
+        "t": "2026-12-13 07:30",
+        "v": 3.91
+      },
+      {
+        "t": "2026-12-13 08:00",
+        "v": 4.178
+      },
+      {
+        "t": "2026-12-13 08:30",
+        "v": 4.434
+      },
+      {
+        "t": "2026-12-13 09:00",
+        "v": 4.663
+      },
+      {
+        "t": "2026-12-13 09:30",
+        "v": 4.849
+      },
+      {
+        "t": "2026-12-13 10:00",
+        "v": 4.979
+      },
+      {
+        "t": "2026-12-13 10:30",
+        "v": 5.045
+      },
+      {
+        "t": "2026-12-13 11:00",
+        "v": 5.039
+      },
+      {
+        "t": "2026-12-13 11:30",
+        "v": 4.939
+      },
+      {
+        "t": "2026-12-13 12:00",
+        "v": 4.746
+      },
+      {
+        "t": "2026-12-13 12:30",
+        "v": 4.468
+      },
+      {
+        "t": "2026-12-13 13:00",
+        "v": 4.115
+      },
+      {
+        "t": "2026-12-13 13:30",
+        "v": 3.703
+      },
+      {
+        "t": "2026-12-13 14:00",
+        "v": 3.246
+      },
+      {
+        "t": "2026-12-13 14:30",
+        "v": 2.764
+      },
+      {
+        "t": "2026-12-13 15:00",
+        "v": 2.276
+      },
+      {
+        "t": "2026-12-13 15:30",
+        "v": 1.8
+      },
+      {
+        "t": "2026-12-13 16:00",
+        "v": 1.356
+      },
+      {
+        "t": "2026-12-13 16:30",
+        "v": 0.962
+      },
+      {
+        "t": "2026-12-13 17:00",
+        "v": 0.633
+      },
+      {
+        "t": "2026-12-13 17:30",
+        "v": 0.382
+      },
+      {
+        "t": "2026-12-13 18:00",
+        "v": 0.219
+      },
+      {
+        "t": "2026-12-13 18:30",
+        "v": 0.151
+      },
+      {
+        "t": "2026-12-13 19:00",
+        "v": 0.175
+      },
+      {
+        "t": "2026-12-13 19:30",
+        "v": 0.28
+      },
+      {
+        "t": "2026-12-13 20:00",
+        "v": 0.46
+      },
+      {
+        "t": "2026-12-13 20:30",
+        "v": 0.706
+      },
+      {
+        "t": "2026-12-13 21:00",
+        "v": 1.007
+      },
+      {
+        "t": "2026-12-13 21:30",
+        "v": 1.347
+      },
+      {
+        "t": "2026-12-13 22:00",
+        "v": 1.711
+      },
+      {
+        "t": "2026-12-13 22:30",
+        "v": 2.081
+      },
+      {
+        "t": "2026-12-13 23:00",
+        "v": 2.438
+      },
+      {
+        "t": "2026-12-13 23:30",
+        "v": 2.766
       }
     ]
   },
