@@ -2,59 +2,35 @@
   "schema_version": 1,
   "location": "galveston",
   "timezone": "America/Chicago",
-  "generated_at_utc": "2026-12-13T18:23:50+00:00",
+  "generated_at_utc": "2026-12-13T20:02:18+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-13T18:23:50+00:00"
+      "fetched_at_utc": "2026-12-13T20:02:18+00:00"
     },
     "forecast": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-13T18:23:50+00:00"
+      "fetched_at_utc": "2026-12-13T20:02:18+00:00"
     },
     "marine": {
       "source": "NWS forecastGridData",
       "status": "ok",
-      "fetched_at_utc": "2026-12-13T18:23:50+00:00"
+      "fetched_at_utc": "2026-12-13T20:02:18+00:00"
     },
     "tide": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-12T20:47:06+00:00"
+      "fetched_at_utc": "2026-12-13T19:58:24+00:00"
     },
     "water_temperature": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "unavailable",
-      "fetched_at_utc": "2026-12-13T18:23:50+00:00"
+      "fetched_at_utc": "2026-12-13T20:02:18+00:00"
     }
   },
   "hourly": [
-    {
-      "time": "2026-12-13T12:00:00-06:00",
-      "wind_mph": 10.0,
-      "gust_mph": 11.508,
-      "wind_direction_deg": 135.0,
-      "precip_probability_pct": 70.0,
-      "air_temperature_f": 67.0,
-      "wave_height_ft": 3.0,
-      "wave_period_s": null,
-      "water_temperature_f": null,
-      "condition_text": "Patchy Fog"
-    },
-    {
-      "time": "2026-12-13T13:00:00-06:00",
-      "wind_mph": 5.0,
-      "gust_mph": 11.508,
-      "wind_direction_deg": 135.0,
-      "precip_probability_pct": 81.0,
-      "air_temperature_f": 67.0,
-      "wave_height_ft": 3.0,
-      "wave_period_s": null,
-      "water_temperature_f": null,
-      "condition_text": "Patchy Fog"
-    },
     {
       "time": "2026-12-13T14:00:00-06:00",
       "wind_mph": 5.0,
@@ -1902,22 +1878,76 @@
       "wave_period_s": null,
       "water_temperature_f": null,
       "condition_text": "Slight Chance Rain Showers"
+    },
+    {
+      "time": "2026-12-20T00:00:00-06:00",
+      "wind_mph": 10.0,
+      "gust_mph": 13.809,
+      "wind_direction_deg": 0.0,
+      "precip_probability_pct": 12.0,
+      "air_temperature_f": 51.0,
+      "wave_height_ft": null,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Partly Cloudy"
+    },
+    {
+      "time": "2026-12-20T01:00:00-06:00",
+      "wind_mph": 10.0,
+      "gust_mph": 13.809,
+      "wind_direction_deg": 0.0,
+      "precip_probability_pct": 12.0,
+      "air_temperature_f": 50.0,
+      "wave_height_ft": null,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Partly Cloudy"
     }
   ],
   "alerts": {
     "status": "ok",
     "items": [
       {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d85e7111e072efcb2fe939a4fd112b02962f798c.001.2",
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5694730c350a0fa03e3b30853e203dc69368d8a5.001.1",
+        "event": "Severe Thunderstorm Watch",
+        "severity": "Severe",
+        "certainty": "Possible",
+        "urgency": "Future",
+        "effective": "2026-12-13T14:00:00-06:00",
+        "onset": "2026-12-13T14:00:00-06:00",
+        "expires": "2026-12-13T21:00:00-06:00",
+        "ends": "2026-12-13T21:00:00-06:00",
+        "headline": "Severe Thunderstorm Watch issued December 13 at 2:00PM CST until December 13 at 9:00PM CST by NWS Houston/Galveston TX",
+        "description": "The National Weather Service has issued Severe Thunderstorm Watch\n725 in effect until 9 PM CST this evening for the following areas\n\nIn Texas this watch includes 23 counties\n\nIn south central Texas\n\nJackson\n\nIn southeast Texas\n\nAustin                Brazoria              Brazos\nBurleson              Chambers              Colorado\nFort Bend             Galveston             Grimes\nHarris                Houston               Liberty\nMadison               Matagorda             Montgomery\nPolk                  San Jacinto           Trinity\nWalker                Waller                Washington\nWharton\n\nThis includes the cities of Alvin, Anahuac, Angleton, Bay City,\nBellville, Brenham, Brookshire, Bryan, Caldwell, Cleveland,\nClute, Coldspring, College Station, Columbus, Conroe, Corrigan,\nCrockett, Dayton, Dickinson, Eagle Lake, Edna, El Campo,\nFirst Colony, Freeport, Friendswood, Galveston, Ganado, Groveton,\nHempstead, Houston, Huntsville, Lake Jackson, League City,\nLiberty, Livingston, Madisonville, Mission Bend, Missouri City,\nMont Belvieu, Navasota, Old River-Winfree, Palacios, Pearland,\nPecan Grove, Prairie View, Rosenberg, Sealy, Shepherd,\nSomerville, Stowell, Sugar Land, Texas City, The Woodlands,\nTrinity, Waller, Weimar, Wharton, and Winnie.",
+        "instruction": "",
+        "sender_name": "NWS Houston/Galveston TX"
+      },
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5694730c350a0fa03e3b30853e203dc69368d8a5.002.1",
+        "event": "Severe Thunderstorm Watch",
+        "severity": "Severe",
+        "certainty": "Possible",
+        "urgency": "Future",
+        "effective": "2026-12-13T14:00:00-06:00",
+        "onset": "2026-12-13T14:00:00-06:00",
+        "expires": "2026-12-13T21:00:00-06:00",
+        "ends": "2026-12-13T21:00:00-06:00",
+        "headline": "Severe Thunderstorm Watch issued December 13 at 2:00PM CST until December 13 at 9:00PM CST by NWS Houston/Galveston TX",
+        "description": "The National Weather Service has issued Severe Thunderstorm Watch\n725 in effect until 9 PM CST this evening for the following areas\n\nThis watch includes the following adjacent coastal waters\n\nGalveston Bay\nCoastal waters from High Island to Freeport TX out 20 NM",
+        "instruction": "",
+        "sender_name": "NWS Houston/Galveston TX"
+      },
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bbd26fb1fe68c015b0eaccfe259adb3d03a5d0b3.001.1",
         "event": "Gale Warning",
         "severity": "Moderate",
         "certainty": "Likely",
         "urgency": "Expected",
-        "effective": "2026-12-13T12:10:00-06:00",
+        "effective": "2026-12-13T12:43:00-06:00",
         "onset": "2026-12-14T00:00:00-06:00",
-        "expires": "2026-12-13T22:00:00-06:00",
+        "expires": "2026-12-14T00:00:00-06:00",
         "ends": "2026-12-14T12:00:00-06:00",
-        "headline": "Gale Warning issued December 13 at 12:10PM CST until December 14 at 12:00PM CST by NWS Houston/Galveston TX",
+        "headline": "Gale Warning issued December 13 at 12:43PM CST until December 14 at 12:00PM CST by NWS Houston/Galveston TX",
         "description": "* WHAT...Northwest winds 25 to 35 kt with gusts 35 to 40 kt and\nseas 6 to 10 ft expected.\n\n* WHERE...Portions of Gulf of America.\n\n* WHEN...From midnight tonight to noon CST Monday.\n\n* IMPACTS...Strong winds will cause hazardous seas which could\ncapsize or damage vessels and reduce visibility.\n\n* ADDITIONAL DETAILS...Winds will shift to the northwest and\nincrease rapidly around midnight as a strong cold front crosses\nthe coastal waters. Winds will subside slightly Monday afternoon\nbut will likely remain at Advisory level through Monday night.",
         "instruction": "Mariners should alter plans to avoid these hazardous conditions.\nRemain in port, seek safe harbor, alter course, and/or secure the\nvessel for hazardous conditions.",
         "sender_name": "NWS Houston/Galveston TX"
@@ -1953,22 +1983,12 @@
     "prediction_mode": "harmonic",
     "curve_source": "noaa_interval",
     "range": {
-      "start": "2026-12-12",
-      "end": "2026-12-18"
+      "start": "2026-12-13",
+      "end": "2026-12-19"
     },
-    "generated_at_utc": "2026-12-12T20:47:06+00:00",
-    "generated_at_local": "2026-12-12T14:47:06-06:00",
+    "generated_at_utc": "2026-12-13T19:58:24+00:00",
+    "generated_at_local": "2026-12-13T13:58:24-06:00",
     "hilo": [
-      {
-        "t": "2026-12-12 10:36",
-        "v": -0.363,
-        "type": "L"
-      },
-      {
-        "t": "2026-12-12 19:20",
-        "v": 1.904,
-        "type": "H"
-      },
       {
         "t": "2026-12-13 11:17",
         "v": -0.241,
@@ -2078,201 +2098,19 @@
         "t": "2026-12-19 21:39",
         "v": 1.22,
         "type": "H"
+      },
+      {
+        "t": "2026-12-20 05:33",
+        "v": -0.522,
+        "type": "L"
+      },
+      {
+        "t": "2026-12-20 13:50",
+        "v": 1.953,
+        "type": "H"
       }
     ],
     "curve": [
-      {
-        "t": "2026-12-12 00:00",
-        "v": 1.518
-      },
-      {
-        "t": "2026-12-12 00:30",
-        "v": 1.479
-      },
-      {
-        "t": "2026-12-12 01:00",
-        "v": 1.441
-      },
-      {
-        "t": "2026-12-12 01:30",
-        "v": 1.407
-      },
-      {
-        "t": "2026-12-12 02:00",
-        "v": 1.374
-      },
-      {
-        "t": "2026-12-12 02:30",
-        "v": 1.342
-      },
-      {
-        "t": "2026-12-12 03:00",
-        "v": 1.307
-      },
-      {
-        "t": "2026-12-12 03:30",
-        "v": 1.264
-      },
-      {
-        "t": "2026-12-12 04:00",
-        "v": 1.209
-      },
-      {
-        "t": "2026-12-12 04:30",
-        "v": 1.136
-      },
-      {
-        "t": "2026-12-12 05:00",
-        "v": 1.041
-      },
-      {
-        "t": "2026-12-12 05:30",
-        "v": 0.921
-      },
-      {
-        "t": "2026-12-12 06:00",
-        "v": 0.779
-      },
-      {
-        "t": "2026-12-12 06:30",
-        "v": 0.617
-      },
-      {
-        "t": "2026-12-12 07:00",
-        "v": 0.444
-      },
-      {
-        "t": "2026-12-12 07:30",
-        "v": 0.268
-      },
-      {
-        "t": "2026-12-12 08:00",
-        "v": 0.099
-      },
-      {
-        "t": "2026-12-12 08:30",
-        "v": -0.053
-      },
-      {
-        "t": "2026-12-12 09:00",
-        "v": -0.18
-      },
-      {
-        "t": "2026-12-12 09:30",
-        "v": -0.276
-      },
-      {
-        "t": "2026-12-12 10:00",
-        "v": -0.337
-      },
-      {
-        "t": "2026-12-12 10:30",
-        "v": -0.362
-      },
-      {
-        "t": "2026-12-12 11:00",
-        "v": -0.353
-      },
-      {
-        "t": "2026-12-12 11:30",
-        "v": -0.309
-      },
-      {
-        "t": "2026-12-12 12:00",
-        "v": -0.234
-      },
-      {
-        "t": "2026-12-12 12:30",
-        "v": -0.129
-      },
-      {
-        "t": "2026-12-12 13:00",
-        "v": 0.003
-      },
-      {
-        "t": "2026-12-12 13:30",
-        "v": 0.161
-      },
-      {
-        "t": "2026-12-12 14:00",
-        "v": 0.34
-      },
-      {
-        "t": "2026-12-12 14:30",
-        "v": 0.538
-      },
-      {
-        "t": "2026-12-12 15:00",
-        "v": 0.747
-      },
-      {
-        "t": "2026-12-12 15:30",
-        "v": 0.961
-      },
-      {
-        "t": "2026-12-12 16:00",
-        "v": 1.17
-      },
-      {
-        "t": "2026-12-12 16:30",
-        "v": 1.366
-      },
-      {
-        "t": "2026-12-12 17:00",
-        "v": 1.539
-      },
-      {
-        "t": "2026-12-12 17:30",
-        "v": 1.682
-      },
-      {
-        "t": "2026-12-12 18:00",
-        "v": 1.791
-      },
-      {
-        "t": "2026-12-12 18:30",
-        "v": 1.862
-      },
-      {
-        "t": "2026-12-12 19:00",
-        "v": 1.898
-      },
-      {
-        "t": "2026-12-12 19:30",
-        "v": 1.903
-      },
-      {
-        "t": "2026-12-12 20:00",
-        "v": 1.883
-      },
-      {
-        "t": "2026-12-12 20:30",
-        "v": 1.845
-      },
-      {
-        "t": "2026-12-12 21:00",
-        "v": 1.797
-      },
-      {
-        "t": "2026-12-12 21:30",
-        "v": 1.744
-      },
-      {
-        "t": "2026-12-12 22:00",
-        "v": 1.69
-      },
-      {
-        "t": "2026-12-12 22:30",
-        "v": 1.637
-      },
-      {
-        "t": "2026-12-12 23:00",
-        "v": 1.587
-      },
-      {
-        "t": "2026-12-12 23:30",
-        "v": 1.54
-      },
       {
         "t": "2026-12-13 00:00",
         "v": 1.495
@@ -2464,6 +2302,198 @@
       {
         "t": "2026-12-13 23:30",
         "v": 1.496
+      },
+      {
+        "t": "2026-12-14 00:00",
+        "v": 1.441
+      },
+      {
+        "t": "2026-12-14 00:30",
+        "v": 1.389
+      },
+      {
+        "t": "2026-12-14 01:00",
+        "v": 1.341
+      },
+      {
+        "t": "2026-12-14 01:30",
+        "v": 1.296
+      },
+      {
+        "t": "2026-12-14 02:00",
+        "v": 1.256
+      },
+      {
+        "t": "2026-12-14 02:30",
+        "v": 1.22
+      },
+      {
+        "t": "2026-12-14 03:00",
+        "v": 1.19
+      },
+      {
+        "t": "2026-12-14 03:30",
+        "v": 1.165
+      },
+      {
+        "t": "2026-12-14 04:00",
+        "v": 1.142
+      },
+      {
+        "t": "2026-12-14 04:30",
+        "v": 1.118
+      },
+      {
+        "t": "2026-12-14 05:00",
+        "v": 1.09
+      },
+      {
+        "t": "2026-12-14 05:30",
+        "v": 1.053
+      },
+      {
+        "t": "2026-12-14 06:00",
+        "v": 1.002
+      },
+      {
+        "t": "2026-12-14 06:30",
+        "v": 0.935
+      },
+      {
+        "t": "2026-12-14 07:00",
+        "v": 0.849
+      },
+      {
+        "t": "2026-12-14 07:30",
+        "v": 0.746
+      },
+      {
+        "t": "2026-12-14 08:00",
+        "v": 0.63
+      },
+      {
+        "t": "2026-12-14 08:30",
+        "v": 0.505
+      },
+      {
+        "t": "2026-12-14 09:00",
+        "v": 0.378
+      },
+      {
+        "t": "2026-12-14 09:30",
+        "v": 0.256
+      },
+      {
+        "t": "2026-12-14 10:00",
+        "v": 0.147
+      },
+      {
+        "t": "2026-12-14 10:30",
+        "v": 0.056
+      },
+      {
+        "t": "2026-12-14 11:00",
+        "v": -0.012
+      },
+      {
+        "t": "2026-12-14 11:30",
+        "v": -0.054
+      },
+      {
+        "t": "2026-12-14 12:00",
+        "v": -0.068
+      },
+      {
+        "t": "2026-12-14 12:30",
+        "v": -0.056
+      },
+      {
+        "t": "2026-12-14 13:00",
+        "v": -0.016
+      },
+      {
+        "t": "2026-12-14 13:30",
+        "v": 0.048
+      },
+      {
+        "t": "2026-12-14 14:00",
+        "v": 0.137
+      },
+      {
+        "t": "2026-12-14 14:30",
+        "v": 0.249
+      },
+      {
+        "t": "2026-12-14 15:00",
+        "v": 0.381
+      },
+      {
+        "t": "2026-12-14 15:30",
+        "v": 0.53
+      },
+      {
+        "t": "2026-12-14 16:00",
+        "v": 0.692
+      },
+      {
+        "t": "2026-12-14 16:30",
+        "v": 0.862
+      },
+      {
+        "t": "2026-12-14 17:00",
+        "v": 1.034
+      },
+      {
+        "t": "2026-12-14 17:30",
+        "v": 1.199
+      },
+      {
+        "t": "2026-12-14 18:00",
+        "v": 1.351
+      },
+      {
+        "t": "2026-12-14 18:30",
+        "v": 1.483
+      },
+      {
+        "t": "2026-12-14 19:00",
+        "v": 1.588
+      },
+      {
+        "t": "2026-12-14 19:30",
+        "v": 1.663
+      },
+      {
+        "t": "2026-12-14 20:00",
+        "v": 1.708
+      },
+      {
+        "t": "2026-12-14 20:30",
+        "v": 1.722
+      },
+      {
+        "t": "2026-12-14 21:00",
+        "v": 1.71
+      },
+      {
+        "t": "2026-12-14 21:30",
+        "v": 1.676
+      },
+      {
+        "t": "2026-12-14 22:00",
+        "v": 1.625
+      },
+      {
+        "t": "2026-12-14 22:30",
+        "v": 1.563
+      },
+      {
+        "t": "2026-12-14 23:00",
+        "v": 1.496
+      },
+      {
+        "t": "2026-12-14 23:30",
+        "v": 1.426
       }
     ]
   },
@@ -2517,5 +2547,5 @@
       "grid_y": 72
     }
   },
-  "refresh_state": "alerts-only-full-refresh"
+  "refresh_state": "live"
 }
