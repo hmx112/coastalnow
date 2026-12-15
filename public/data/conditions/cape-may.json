@@ -2,22 +2,22 @@
   "schema_version": 1,
   "location": "cape-may",
   "timezone": "America/New_York",
-  "generated_at_utc": "2026-12-15T11:31:51+00:00",
+  "generated_at_utc": "2026-12-15T15:32:05+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-15T11:31:51+00:00"
+      "fetched_at_utc": "2026-12-15T15:32:05+00:00"
     },
     "forecast": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-15T11:31:51+00:00"
+      "fetched_at_utc": "2026-12-15T15:32:05+00:00"
     },
     "marine": {
       "source": "NWS forecastGridData",
       "status": "ok",
-      "fetched_at_utc": "2026-12-15T11:31:51+00:00"
+      "fetched_at_utc": "2026-12-15T15:32:05+00:00"
     },
     "tide": {
       "source": "NOAA/NOS/CO-OPS",
@@ -27,58 +27,10 @@
     "water_temperature": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "unavailable",
-      "fetched_at_utc": "2026-12-15T11:31:51+00:00"
+      "fetched_at_utc": "2026-12-15T15:32:05+00:00"
     }
   },
   "hourly": [
-    {
-      "time": "2026-12-15T06:00:00-05:00",
-      "wind_mph": 10.0,
-      "gust_mph": 17.262,
-      "wind_direction_deg": 180.0,
-      "precip_probability_pct": 88.0,
-      "air_temperature_f": 57.0,
-      "wave_height_ft": 7.0,
-      "wave_period_s": null,
-      "water_temperature_f": null,
-      "condition_text": "Light Rain"
-    },
-    {
-      "time": "2026-12-15T07:00:00-05:00",
-      "wind_mph": 10.0,
-      "gust_mph": 17.262,
-      "wind_direction_deg": 180.0,
-      "precip_probability_pct": 38.0,
-      "air_temperature_f": 57.0,
-      "wave_height_ft": 7.0,
-      "wave_period_s": null,
-      "water_temperature_f": null,
-      "condition_text": "Areas Of Fog"
-    },
-    {
-      "time": "2026-12-15T08:00:00-05:00",
-      "wind_mph": 10.0,
-      "gust_mph": 17.262,
-      "wind_direction_deg": 180.0,
-      "precip_probability_pct": 55.0,
-      "air_temperature_f": 57.0,
-      "wave_height_ft": 7.0,
-      "wave_period_s": null,
-      "water_temperature_f": null,
-      "condition_text": "Light Rain Likely"
-    },
-    {
-      "time": "2026-12-15T09:00:00-05:00",
-      "wind_mph": 15.0,
-      "gust_mph": 18.412,
-      "wind_direction_deg": 180.0,
-      "precip_probability_pct": 57.0,
-      "air_temperature_f": 58.0,
-      "wave_height_ft": 7.0,
-      "wave_period_s": null,
-      "water_temperature_f": null,
-      "condition_text": "Light Rain Likely"
-    },
     {
       "time": "2026-12-15T10:00:00-05:00",
       "wind_mph": 15.0,
@@ -1902,53 +1854,101 @@
       "wave_period_s": null,
       "water_temperature_f": null,
       "condition_text": "Sunny"
+    },
+    {
+      "time": "2026-12-21T18:00:00-05:00",
+      "wind_mph": 15.0,
+      "gust_mph": 21.865,
+      "wind_direction_deg": 270.0,
+      "precip_probability_pct": 1.0,
+      "air_temperature_f": 47.0,
+      "wave_height_ft": 3.0,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Mostly Clear"
+    },
+    {
+      "time": "2026-12-21T19:00:00-05:00",
+      "wind_mph": 10.0,
+      "gust_mph": 19.563,
+      "wind_direction_deg": 270.0,
+      "precip_probability_pct": 2.0,
+      "air_temperature_f": 47.0,
+      "wave_height_ft": 3.0,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Mostly Clear"
+    },
+    {
+      "time": "2026-12-21T20:00:00-05:00",
+      "wind_mph": 10.0,
+      "gust_mph": 18.412,
+      "wind_direction_deg": 270.0,
+      "precip_probability_pct": 2.0,
+      "air_temperature_f": 47.0,
+      "wave_height_ft": null,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Mostly Clear"
+    },
+    {
+      "time": "2026-12-21T21:00:00-05:00",
+      "wind_mph": 10.0,
+      "gust_mph": 18.412,
+      "wind_direction_deg": 270.0,
+      "precip_probability_pct": 2.0,
+      "air_temperature_f": 46.0,
+      "wave_height_ft": null,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Mostly Clear"
     }
   ],
   "alerts": {
     "status": "ok",
     "items": [
       {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7d867dfbfeff14b503f39681c46e2c2155e852eb.002.2",
-        "event": "Small Craft Advisory",
-        "severity": "Minor",
-        "certainty": "Likely",
-        "urgency": "Expected",
-        "effective": "2026-12-15T03:08:00-05:00",
-        "onset": "2026-12-15T03:08:00-05:00",
-        "expires": "2026-12-15T16:15:00-05:00",
-        "ends": "2026-12-16T06:00:00-05:00",
-        "headline": "Small Craft Advisory issued December 15 at 3:08AM EST until December 16 at 6:00AM EST by NWS Mount Holly NJ",
-        "description": "* WHAT...For the Dense Fog Advisory, dense fog will reduce\nvisibility to less than 1 NM. For the Small Craft Advisory,\nsouthwest winds 15 to 25 kt with gusts up to 30 kt and seas 7 to\n11 ft. For the Gale Watch, west winds 20 to 30 kt with gusts up\nto 40 kt and seas 5 to 8 ft possible.\n\n* WHERE...Portions of Atlantic coastal waters.\n\n* WHEN...For the Dense Fog Advisory, until 10 AM EST this\nmorning. For the Small Craft Advisory, until 6 AM EST\nWednesday. For the Gale Watch, from Wednesday afternoon\nthrough Wednesday evening.\n\n* IMPACTS...Strong winds can cause hazardous seas which could\ncapsize or damage vessels and reduce visibility. Low\nvisibility will make navigation difficult.",
-        "instruction": "Mariners should consider altering plans to avoid possible\nhazardous conditions.  Remain in port, seek safe harbor, alter\ncourse, and/or secure the vessel for severe wind and seas.\n\nIf you must navigate, proceed with caution. Use proper fog\nsignals. Make sure all running lights are on. Remember to use\nyour radar and compass.",
-        "sender_name": "NWS Mount Holly NJ"
-      },
-      {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7d867dfbfeff14b503f39681c46e2c2155e852eb.002.3",
-        "event": "Gale Watch",
-        "severity": "Moderate",
-        "certainty": "Possible",
-        "urgency": "Future",
-        "effective": "2026-12-15T03:08:00-05:00",
-        "onset": "2026-12-16T12:00:00-05:00",
-        "expires": "2026-12-15T16:15:00-05:00",
-        "ends": "2026-12-16T22:00:00-05:00",
-        "headline": "Gale Watch issued December 15 at 3:08AM EST until December 16 at 10:00PM EST by NWS Mount Holly NJ",
-        "description": "* WHAT...For the Dense Fog Advisory, dense fog will reduce\nvisibility to less than 1 NM. For the Small Craft Advisory,\nsouthwest winds 15 to 25 kt with gusts up to 30 kt and seas 7 to\n11 ft. For the Gale Watch, west winds 20 to 30 kt with gusts up\nto 40 kt and seas 5 to 8 ft possible.\n\n* WHERE...Portions of Atlantic coastal waters.\n\n* WHEN...For the Dense Fog Advisory, until 10 AM EST this\nmorning. For the Small Craft Advisory, until 6 AM EST\nWednesday. For the Gale Watch, from Wednesday afternoon\nthrough Wednesday evening.\n\n* IMPACTS...Strong winds can cause hazardous seas which could\ncapsize or damage vessels and reduce visibility. Low\nvisibility will make navigation difficult.",
-        "instruction": "Mariners should consider altering plans to avoid possible\nhazardous conditions.  Remain in port, seek safe harbor, alter\ncourse, and/or secure the vessel for severe wind and seas.\n\nIf you must navigate, proceed with caution. Use proper fog\nsignals. Make sure all running lights are on. Remember to use\nyour radar and compass.",
-        "sender_name": "NWS Mount Holly NJ"
-      },
-      {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7d867dfbfeff14b503f39681c46e2c2155e852eb.002.1",
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5c47f633584d73359f6fdd4f9377380040cb9c67.002.1",
         "event": "Dense Fog Advisory",
         "severity": "Minor",
         "certainty": "Likely",
         "urgency": "Expected",
-        "effective": "2026-12-15T03:08:00-05:00",
-        "onset": "2026-12-15T03:08:00-05:00",
-        "expires": "2026-12-15T16:15:00-05:00",
-        "ends": "2026-12-15T10:00:00-05:00",
-        "headline": "Dense Fog Advisory issued December 15 at 3:08AM EST until December 15 at 10:00AM EST by NWS Mount Holly NJ",
-        "description": "* WHAT...For the Dense Fog Advisory, dense fog will reduce\nvisibility to less than 1 NM. For the Small Craft Advisory,\nsouthwest winds 15 to 25 kt with gusts up to 30 kt and seas 7 to\n11 ft. For the Gale Watch, west winds 20 to 30 kt with gusts up\nto 40 kt and seas 5 to 8 ft possible.\n\n* WHERE...Portions of Atlantic coastal waters.\n\n* WHEN...For the Dense Fog Advisory, until 10 AM EST this\nmorning. For the Small Craft Advisory, until 6 AM EST\nWednesday. For the Gale Watch, from Wednesday afternoon\nthrough Wednesday evening.\n\n* IMPACTS...Strong winds can cause hazardous seas which could\ncapsize or damage vessels and reduce visibility. Low\nvisibility will make navigation difficult.",
+        "effective": "2026-12-15T08:27:00-05:00",
+        "onset": "2026-12-15T08:27:00-05:00",
+        "expires": "2026-12-15T21:30:00-05:00",
+        "ends": "2026-12-15T18:00:00-05:00",
+        "headline": "Dense Fog Advisory issued December 15 at 8:27AM EST until December 15 at 6:00PM EST by NWS Mount Holly NJ",
+        "description": "* WHAT...For the Dense Fog Advisory, dense fog will reduce\nvisibility to 1 NM or less. For the Small Craft Advisory,\nsouthwest winds 15 to 25 kt with gusts up to 30 kt and seas 7 to\n10 ft. For the Gale Watch, west winds 20 to 30 kt with gusts up\nto 35 kt and seas 5 to 8 ft possible.\n\n* WHERE...Portions of Atlantic coastal waters.\n\n* WHEN...For the Dense Fog Advisory, until 6 PM EST this\nevening. For the Small Craft Advisory, until 6 AM EST\nWednesday. For the Gale Watch, from Wednesday afternoon\nthrough Wednesday evening.\n\n* IMPACTS...Strong winds can cause hazardous seas which could\ncapsize or damage vessels and reduce visibility. Low\nvisibility will make navigation difficult.",
+        "instruction": "Mariners should consider altering plans to avoid possible\nhazardous conditions.  Remain in port, seek safe harbor, alter\ncourse, and/or secure the vessel for severe wind and seas.\n\nIf you must navigate, proceed with caution. Use proper fog\nsignals. Make sure all running lights are on. Remember to use\nyour radar and compass.",
+        "sender_name": "NWS Mount Holly NJ"
+      },
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5c47f633584d73359f6fdd4f9377380040cb9c67.002.3",
+        "event": "Gale Watch",
+        "severity": "Moderate",
+        "certainty": "Possible",
+        "urgency": "Future",
+        "effective": "2026-12-15T08:27:00-05:00",
+        "onset": "2026-12-16T12:00:00-05:00",
+        "expires": "2026-12-15T21:30:00-05:00",
+        "ends": "2026-12-16T22:00:00-05:00",
+        "headline": "Gale Watch issued December 15 at 8:27AM EST until December 16 at 10:00PM EST by NWS Mount Holly NJ",
+        "description": "* WHAT...For the Dense Fog Advisory, dense fog will reduce\nvisibility to 1 NM or less. For the Small Craft Advisory,\nsouthwest winds 15 to 25 kt with gusts up to 30 kt and seas 7 to\n10 ft. For the Gale Watch, west winds 20 to 30 kt with gusts up\nto 35 kt and seas 5 to 8 ft possible.\n\n* WHERE...Portions of Atlantic coastal waters.\n\n* WHEN...For the Dense Fog Advisory, until 6 PM EST this\nevening. For the Small Craft Advisory, until 6 AM EST\nWednesday. For the Gale Watch, from Wednesday afternoon\nthrough Wednesday evening.\n\n* IMPACTS...Strong winds can cause hazardous seas which could\ncapsize or damage vessels and reduce visibility. Low\nvisibility will make navigation difficult.",
+        "instruction": "Mariners should consider altering plans to avoid possible\nhazardous conditions.  Remain in port, seek safe harbor, alter\ncourse, and/or secure the vessel for severe wind and seas.\n\nIf you must navigate, proceed with caution. Use proper fog\nsignals. Make sure all running lights are on. Remember to use\nyour radar and compass.",
+        "sender_name": "NWS Mount Holly NJ"
+      },
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5c47f633584d73359f6fdd4f9377380040cb9c67.002.2",
+        "event": "Small Craft Advisory",
+        "severity": "Minor",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "effective": "2026-12-15T08:27:00-05:00",
+        "onset": "2026-12-15T08:27:00-05:00",
+        "expires": "2026-12-15T21:30:00-05:00",
+        "ends": "2026-12-16T06:00:00-05:00",
+        "headline": "Small Craft Advisory issued December 15 at 8:27AM EST until December 16 at 6:00AM EST by NWS Mount Holly NJ",
+        "description": "* WHAT...For the Dense Fog Advisory, dense fog will reduce\nvisibility to 1 NM or less. For the Small Craft Advisory,\nsouthwest winds 15 to 25 kt with gusts up to 30 kt and seas 7 to\n10 ft. For the Gale Watch, west winds 20 to 30 kt with gusts up\nto 35 kt and seas 5 to 8 ft possible.\n\n* WHERE...Portions of Atlantic coastal waters.\n\n* WHEN...For the Dense Fog Advisory, until 6 PM EST this\nevening. For the Small Craft Advisory, until 6 AM EST\nWednesday. For the Gale Watch, from Wednesday afternoon\nthrough Wednesday evening.\n\n* IMPACTS...Strong winds can cause hazardous seas which could\ncapsize or damage vessels and reduce visibility. Low\nvisibility will make navigation difficult.",
         "instruction": "Mariners should consider altering plans to avoid possible\nhazardous conditions.  Remain in port, seek safe harbor, alter\ncourse, and/or secure the vessel for severe wind and seas.\n\nIf you must navigate, proceed with caution. Use proper fog\nsignals. Make sure all running lights are on. Remember to use\nyour radar and compass.",
         "sender_name": "NWS Mount Holly NJ"
       }
