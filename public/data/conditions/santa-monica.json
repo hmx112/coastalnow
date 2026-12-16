@@ -2,22 +2,22 @@
   "schema_version": 1,
   "location": "santa-monica",
   "timezone": "America/Los_Angeles",
-  "generated_at_utc": "2026-12-16T19:01:35+00:00",
+  "generated_at_utc": "2026-12-16T19:32:17+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-16T19:01:35+00:00"
+      "fetched_at_utc": "2026-12-16T19:32:17+00:00"
     },
     "forecast": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-16T19:01:35+00:00"
+      "fetched_at_utc": "2026-12-16T19:32:17+00:00"
     },
     "marine": {
       "source": "NWS forecastGridData",
       "status": "ok",
-      "fetched_at_utc": "2026-12-16T19:01:35+00:00"
+      "fetched_at_utc": "2026-12-16T19:32:17+00:00"
     },
     "tide": {
       "source": "NOAA/NOS/CO-OPS",
@@ -27,7 +27,7 @@
     "water_temperature": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-16T19:01:35+00:00"
+      "fetched_at_utc": "2026-12-16T19:32:17+00:00"
     }
   },
   "hourly": [
@@ -1906,7 +1906,23 @@
   ],
   "alerts": {
     "status": "ok",
-    "items": []
+    "items": [
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.07127f5a4026f7e4663391b260ab6ddf40f5afad.003.1",
+        "event": "Beach Hazards Statement",
+        "severity": "Moderate",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "effective": "2026-12-16T11:30:00-08:00",
+        "onset": "2026-12-17T21:00:00-08:00",
+        "expires": "2026-12-16T21:30:00-08:00",
+        "ends": "2026-12-20T09:00:00-08:00",
+        "headline": "Beach Hazards Statement issued December 16 at 11:30AM PST until December 20 at 9:00AM PST by NWS Los Angeles/Oxnard CA",
+        "description": "* WHAT...Dangerous rip currents and breaking waves due to elevated\nsurf expected. Highest across west-facing beaches with local\nsets to 7 feet.\n\n* WHERE...Malibu Coast and Los Angeles County Beaches.\n\n* WHEN...From Thursday evening through Sunday morning.\n\n* IMPACTS...There is an increased risk of ocean drowning. Rip\ncurrents can pull swimmers and surfers out to sea. Waves can\nwash people off beaches and rocks, and capsize small boats\nnearshore.\n\n* ADDITIONAL DETAILS...Minor coastal flooding impacts are possible\naround the morning high tides. An upgrade to high surf advisory\nmay be needed with future updates. Risk for coastal hazards will\ncontinue into next week.",
+        "instruction": "Remain out of the water due to hazardous swimming conditions, or\nstay near occupied lifeguard towers. Rock jetties can be deadly\nin such conditions, stay off the rocks.",
+        "sender_name": "NWS Los Angeles/Oxnard CA"
+      }
+    ]
   },
   "provenance": {
     "wind_mph": "NWS hourly forecast",

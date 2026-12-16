@@ -2,22 +2,22 @@
   "schema_version": 1,
   "location": "ventura",
   "timezone": "America/Los_Angeles",
-  "generated_at_utc": "2026-12-16T19:16:01+00:00",
+  "generated_at_utc": "2026-12-16T19:40:40+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-16T19:16:01+00:00"
+      "fetched_at_utc": "2026-12-16T19:40:40+00:00"
     },
     "forecast": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-16T19:16:01+00:00"
+      "fetched_at_utc": "2026-12-16T19:40:40+00:00"
     },
     "marine": {
       "source": "NWS forecastGridData",
       "status": "ok",
-      "fetched_at_utc": "2026-12-16T19:16:01+00:00"
+      "fetched_at_utc": "2026-12-16T19:40:40+00:00"
     },
     "tide": {
       "source": "NOAA/NOS/CO-OPS",
@@ -27,7 +27,7 @@
     "water_temperature": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "unavailable",
-      "fetched_at_utc": "2026-12-16T19:16:01+00:00"
+      "fetched_at_utc": "2026-12-16T19:40:40+00:00"
     }
   },
   "hourly": [
@@ -1906,7 +1906,23 @@
   ],
   "alerts": {
     "status": "ok",
-    "items": []
+    "items": [
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.07127f5a4026f7e4663391b260ab6ddf40f5afad.002.1",
+        "event": "High Surf Advisory",
+        "severity": "Minor",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "effective": "2026-12-16T11:30:00-08:00",
+        "onset": "2026-12-17T21:00:00-08:00",
+        "expires": "2026-12-16T21:30:00-08:00",
+        "ends": "2026-12-20T18:00:00-08:00",
+        "headline": "High Surf Advisory issued December 16 at 11:30AM PST until December 20 at 6:00PM PST by NWS Los Angeles/Oxnard CA",
+        "description": "* WHAT...Large breaking waves of 7 to 11 feet with dangerous rip\ncurrents. Highest on west-facing beaches.\n\n* WHERE...Ventura County Beaches.\n\n* WHEN...From 9 PM Thursday to 6 PM PST Sunday.\n\n* IMPACTS...There is an increased risk for ocean drowning. Rip\ncurrents can pull swimmers and surfers out to sea. Large\nbreaking waves can cause injury, wash people off beaches and\nrocks, and capsize small boats near shore.\n\n* ADDITIONAL DETAILS...Minor coastal flooding impacts are possible\naround the morning high tides. Risk for coastal hazards will\ncontinue into next week.",
+        "instruction": "Remain out of the water due to dangerous surf conditions, or stay\nnear occupied lifeguard towers. Rock jetties can be deadly in\nsuch conditions, stay off the rocks.",
+        "sender_name": "NWS Los Angeles/Oxnard CA"
+      }
+    ]
   },
   "provenance": {
     "wind_mph": "NWS hourly forecast",
