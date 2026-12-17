@@ -2,22 +2,22 @@
   "schema_version": 1,
   "location": "port-aransas",
   "timezone": "America/Chicago",
-  "generated_at_utc": "2026-12-17T01:36:39+00:00",
+  "generated_at_utc": "2026-12-17T01:54:40+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-17T01:36:39+00:00"
+      "fetched_at_utc": "2026-12-17T01:54:40+00:00"
     },
     "forecast": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-17T01:36:39+00:00"
+      "fetched_at_utc": "2026-12-17T01:54:40+00:00"
     },
     "marine": {
       "source": "NWS forecastGridData",
       "status": "ok",
-      "fetched_at_utc": "2026-12-17T01:36:39+00:00"
+      "fetched_at_utc": "2026-12-17T01:54:40+00:00"
     },
     "tide": {
       "source": "NOAA/NOS/CO-OPS",
@@ -27,7 +27,7 @@
     "water_temperature": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-17T01:36:39+00:00"
+      "fetched_at_utc": "2026-12-17T01:54:40+00:00"
     }
   },
   "hourly": [
@@ -1906,7 +1906,23 @@
   ],
   "alerts": {
     "status": "ok",
-    "items": []
+    "items": [
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bb175370630f3da984d904f82666be8aeb06da44.001.1",
+        "event": "Small Craft Advisory",
+        "severity": "Minor",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "effective": "2026-12-16T19:52:00-06:00",
+        "onset": "2026-12-17T05:00:00-06:00",
+        "expires": "2026-12-17T12:00:00-06:00",
+        "ends": "2026-12-17T12:00:00-06:00",
+        "headline": "Small Craft Advisory issued December 16 at 7:52PM CST until December 17 at 12:00PM CST by NWS Corpus Christi TX",
+        "description": "* WHAT...North winds 20 to 25 knots expected.\n\n* WHERE...Coastal waters from Baffin Bay to Port Aransas out 20\nNM, Coastal waters from Port Aransas to Matagorda Ship Channel\nout 20 NM, Waters from Baffin Bay to Port Aransas from 20 to\n60 NM and Waters from Port Aransas to Matagorda Ship Channel\nfrom 20 to 60 NM.\n\n* WHEN...From 5 AM to noon CST Thursday.\n\n* IMPACTS...Conditions will be hazardous to small craft.",
+        "instruction": "Inexperienced mariners, especially those operating smaller\nvessels, should avoid navigating in hazardous conditions.",
+        "sender_name": "NWS Corpus Christi TX"
+      }
+    ]
   },
   "provenance": {
     "wind_mph": "NWS hourly forecast",
