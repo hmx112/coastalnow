@@ -2,12 +2,12 @@
   "schema_version": 1,
   "location": "bar-harbor",
   "timezone": "America/New_York",
-  "generated_at_utc": "2026-12-17T10:09:54+00:00",
+  "generated_at_utc": "2026-12-17T10:28:12+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-17T10:09:54+00:00"
+      "fetched_at_utc": "2026-12-17T10:28:12+00:00"
     },
     "forecast": {
       "source": "NWS",
@@ -1908,6 +1908,21 @@
     "status": "ok",
     "items": [
       {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4c6ce87d843d66fefb5e612854c50ec1fb3b1c8c.001.1",
+        "event": "Special Weather Statement",
+        "severity": "Moderate",
+        "certainty": "Observed",
+        "urgency": "Expected",
+        "effective": "2026-12-17T05:13:00-05:00",
+        "onset": "2026-12-17T05:13:00-05:00",
+        "expires": "2026-12-17T09:00:00-05:00",
+        "ends": null,
+        "headline": "Special Weather Statement issued December 17 at 5:13AM EST by NWS Caribou ME",
+        "description": "Heavy wet snow fell across northern and central portions of the\nregion overnight along with falling temperatures. This has left\nroads and sidewalks snow covered and icy across northern and\ncentral portions of the region. Temperatures falling below\nfreezing have also allowed wet roads to freeze across Downeast\nareas, including the Bangor region. Drivers during the morning\ncommute should be alert for hazardous driving conditions. Slow\ndown, allow extra time to reach your destination and maintain a\nsafe distance between other vehicles.",
+        "instruction": "",
+        "sender_name": "NWS Caribou ME"
+      },
+      {
         "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.738a8e4707dc1f6f95644f6004c5ef951a5a3bd0.001.1",
         "event": "Gale Warning",
         "severity": "Moderate",
@@ -2552,5 +2567,5 @@
       "grid_y": 58
     }
   },
-  "refresh_state": "live"
+  "refresh_state": "alerts-only"
 }
