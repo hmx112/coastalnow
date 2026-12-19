@@ -2,12 +2,12 @@
   "schema_version": 1,
   "location": "daytona-beach",
   "timezone": "America/New_York",
-  "generated_at_utc": "2026-12-19T00:43:29+00:00",
+  "generated_at_utc": "2026-12-19T02:34:53+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-19T00:43:29+00:00"
+      "fetched_at_utc": "2026-12-19T02:34:53+00:00"
     },
     "forecast": {
       "source": "NWS",
@@ -1906,7 +1906,23 @@
   ],
   "alerts": {
     "status": "ok",
-    "items": []
+    "items": [
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8b6b7fe65bcb66873ef536bc05b18b2d58245748.001.1",
+        "event": "Small Craft Advisory",
+        "severity": "Minor",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "effective": "2026-12-18T21:15:00-05:00",
+        "onset": "2026-12-19T09:00:00-05:00",
+        "expires": "2026-12-20T07:00:00-05:00",
+        "ends": "2026-12-20T07:00:00-05:00",
+        "headline": "Small Craft Advisory issued December 18 at 9:15PM EST until December 20 at 7:00AM EST by NWS Melbourne FL",
+        "description": "* WHAT...North winds 15 to 25 knots with gusts up to 30 knots\nand seas 7 to 10 feet expected.\n\n* WHERE...Portions of Atlantic coastal waters.\n\n* WHEN...From 9 AM Saturday to 7 AM EST Sunday.\n\n* IMPACTS...Conditions will be hazardous to small craft.",
+        "instruction": "Inexperienced mariners, especially those operating smaller\nvessels, should avoid navigating in hazardous conditions.",
+        "sender_name": "NWS Melbourne FL"
+      }
+    ]
   },
   "provenance": {
     "wind_mph": "NWS hourly forecast",
@@ -2556,5 +2572,5 @@
       "grid_y": 100
     }
   },
-  "refresh_state": "live"
+  "refresh_state": "alerts-only"
 }
