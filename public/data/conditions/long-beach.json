@@ -2,12 +2,12 @@
   "schema_version": 1,
   "location": "long-beach",
   "timezone": "America/Los_Angeles",
-  "generated_at_utc": "2026-12-20T19:27:08+00:00",
+  "generated_at_utc": "2026-12-20T22:45:42+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-20T19:27:08+00:00"
+      "fetched_at_utc": "2026-12-20T22:45:42+00:00"
     },
     "forecast": {
       "source": "NWS",
@@ -1908,6 +1908,21 @@
     "status": "ok",
     "items": [
       {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.43b94f5be121b688c304cc64a53500d92d555306.011.1",
+        "event": "Wind Advisory",
+        "severity": "Moderate",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "effective": "2026-12-20T12:13:00-08:00",
+        "onset": "2026-12-21T04:00:00-08:00",
+        "expires": "2026-12-21T13:00:00-08:00",
+        "ends": "2026-12-22T04:00:00-08:00",
+        "headline": "Wind Advisory issued December 20 at 12:13PM PST until December 22 at 4:00AM PST by NWS Los Angeles/Oxnard CA",
+        "description": "* WHAT...Northwest winds 20 to 30 mph with gusts up to 40 mph\nexpected.\n\n* WHERE...Los Angeles County Beaches, Malibu Coast, and Ventura\nCounty Beaches.\n\n* WHEN...From 4 AM Monday to 4 AM PST Tuesday.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.",
+        "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.",
+        "sender_name": "NWS Los Angeles/Oxnard CA"
+      },
+      {
         "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9ca5823b11d8020a6227819f0ffa9c42b25ce453.003.1",
         "event": "High Surf Advisory",
         "severity": "Minor",
@@ -1935,21 +1950,6 @@
         "headline": "Coastal Flood Advisory issued December 20 at 2:48AM PST until December 21 at 9:00AM PST by NWS Los Angeles/Oxnard CA",
         "description": "* WHAT...For the High Surf Advisory, large breaking waves of 5\nto 7 feet and local sets to 9 feet, with dangerous rip\ncurrents. For the Coastal Flood Advisory, minor to locally\nmoderate coastal flooding expected.\n\n* WHERE...Malibu Coast and Los Angeles County Beaches.\n\n* WHEN...For the High Surf Advisory, until 3 PM PST Tuesday. For\nthe Coastal Flood Advisory, from 4 AM to 9 AM PST Monday.\n\n* IMPACTS...Moderate flooding of sea water is likely over some\nvulnerable low-lying coastal areas, especially around the time\nof high tide, including over beach parking lots, bike paths,\nand harbor walkways. Moderate beach erosion is likely. While\nnot likely or widespread, isolated damage is possible. There\nis an increased risk for ocean drowning. Rip currents can pull\nswimmers and surfers out to sea. Large breaking waves can\ncause injury, wash people off beaches and rocks, and capsize\nsmall boats near shore.\n\n* ADDITIONAL DETAILS...Even outside the duration of the Coastal\nFlood Advisory, minor coastal flooding impacts will be\npossible around the morning high tides this weekend and\nthrough the upcoming week. Times of morning high tide will\nadvance forward from around 530-6AM Sunday to 730-8AM Tuesday.\nA more significant high-surf and coastal-flooding event will\nbe possible next weekend.",
         "instruction": "Take the necessary actions to protect flood-prone property. Do\nNOT drive around barricades or through water of unknown depth.\n\nRemain out of the water due to dangerous surf conditions, or stay\nnear occupied lifeguard towers. Rock jetties can be deadly in\nsuch conditions, stay off the rocks.",
-        "sender_name": "NWS Los Angeles/Oxnard CA"
-      },
-      {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9ecd327250109bf90a0a08ddea780522c95b2706.008.1",
-        "event": "Wind Advisory",
-        "severity": "Moderate",
-        "certainty": "Likely",
-        "urgency": "Expected",
-        "effective": "2026-12-19T19:29:00-08:00",
-        "onset": "2026-12-21T04:00:00-08:00",
-        "expires": "2026-12-20T13:00:00-08:00",
-        "ends": "2026-12-22T04:00:00-08:00",
-        "headline": "Wind Advisory issued December 19 at 7:29PM PST until December 22 at 4:00AM PST by NWS Los Angeles/Oxnard CA",
-        "description": "* WHAT...Northwest to north winds 20 to 30 mph with gusts up to 40\nmph expected.\n\n* WHERE...Los Angeles County Beaches, Malibu Coast, and Ventura\nCounty Beaches.\n\n* WHEN...From 4 AM Monday to 4 AM PST Tuesday.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.",
-        "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.",
         "sender_name": "NWS Los Angeles/Oxnard CA"
       }
     ]
@@ -2577,5 +2577,5 @@
       "grid_y": 31
     }
   },
-  "refresh_state": "live"
+  "refresh_state": "alerts-only"
 }
