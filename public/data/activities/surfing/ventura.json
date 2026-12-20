@@ -3,8 +3,8 @@
   "activity": "surfing",
   "location": "ventura",
   "scorer_version": "surfing-v1",
-  "generated_at_utc": "2026-12-20T07:02:17+00:00",
-  "input_snapshot_generated_at_utc": "2026-12-20T07:02:17+00:00",
+  "generated_at_utc": "2026-12-20T10:54:08+00:00",
+  "input_snapshot_generated_at_utc": "2026-12-20T10:54:08+00:00",
   "freshness": {
     "alerts": "fresh",
     "forecast": "fresh",
@@ -33,91 +33,20 @@
     "reasons": [
       "moderate-wave-height",
       "organized-wave-period",
-      "lighter-wind",
-      "high-surf-advisory",
       "stronger-wind",
-      "wet-weather"
+      "wet-weather",
+      "high-surf-advisory",
+      "gale-warning",
+      "wave-exposure-caution",
+      "coastal-flood-advisory",
+      "wind-advisory",
+      "wind-cap-59",
+      "wind-cap-39",
+      "wave-exposure-cap-69"
     ]
   },
   "hourly": {
     "today": [
-      {
-        "time": "2026-12-19T23:00:00-08:00",
-        "components": {
-          "wave_height": 100,
-          "wave_period": 85,
-          "wind": 90,
-          "weather": 100,
-          "daylight": 35
-        },
-        "raw_quality_score": 87.2,
-        "final_score": null,
-        "hard_stop": true,
-        "safety_status": "NOT RECOMMENDED",
-        "safety_cap": 100.0,
-        "safety_penalty": 0,
-        "confidence": "High",
-        "available": true,
-        "ranking_eligible": false,
-        "reasons": [
-          "moderate-wave-height",
-          "organized-wave-period",
-          "lighter-wind",
-          "high-surf-advisory"
-        ]
-      }
-    ],
-    "tomorrow": [
-      {
-        "time": "2026-12-20T00:00:00-08:00",
-        "components": {
-          "wave_height": 100,
-          "wave_period": 85,
-          "wind": 90,
-          "weather": 100,
-          "daylight": 35
-        },
-        "raw_quality_score": 87.2,
-        "final_score": null,
-        "hard_stop": true,
-        "safety_status": "NOT RECOMMENDED",
-        "safety_cap": 100.0,
-        "safety_penalty": 0,
-        "confidence": "High",
-        "available": true,
-        "ranking_eligible": false,
-        "reasons": [
-          "moderate-wave-height",
-          "organized-wave-period",
-          "lighter-wind",
-          "high-surf-advisory"
-        ]
-      },
-      {
-        "time": "2026-12-20T01:00:00-08:00",
-        "components": {
-          "wave_height": 100,
-          "wave_period": 85,
-          "wind": 90,
-          "weather": 100,
-          "daylight": 35
-        },
-        "raw_quality_score": 87.2,
-        "final_score": null,
-        "hard_stop": true,
-        "safety_status": "NOT RECOMMENDED",
-        "safety_cap": 100.0,
-        "safety_penalty": 0,
-        "confidence": "High",
-        "available": true,
-        "ranking_eligible": false,
-        "reasons": [
-          "moderate-wave-height",
-          "organized-wave-period",
-          "lighter-wind",
-          "high-surf-advisory"
-        ]
-      },
       {
         "time": "2026-12-20T02:00:00-08:00",
         "components": {
@@ -128,19 +57,18 @@
           "daylight": 35
         },
         "raw_quality_score": 87.2,
-        "final_score": null,
-        "hard_stop": true,
-        "safety_status": "NOT RECOMMENDED",
+        "final_score": 87.2,
+        "hard_stop": false,
+        "safety_status": "normal",
         "safety_cap": 100.0,
         "safety_penalty": 0,
         "confidence": "High",
         "available": true,
-        "ranking_eligible": false,
+        "ranking_eligible": true,
         "reasons": [
           "moderate-wave-height",
           "organized-wave-period",
-          "lighter-wind",
-          "high-surf-advisory"
+          "lighter-wind"
         ]
       },
       {
@@ -622,17 +550,17 @@
         "time": "2026-12-20T22:00:00-08:00",
         "components": {
           "wave_height": 100,
-          "wave_period": 100,
+          "wave_period": 85,
           "wind": 45,
           "weather": 30,
           "daylight": 35
         },
-        "raw_quality_score": 72.8,
+        "raw_quality_score": 69.0,
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
         "safety_cap": 100.0,
-        "safety_penalty": 0,
+        "safety_penalty": 8.0,
         "confidence": "High",
         "available": true,
         "ranking_eligible": false,
@@ -641,24 +569,25 @@
           "organized-wave-period",
           "stronger-wind",
           "wet-weather",
-          "high-surf-advisory"
+          "high-surf-advisory",
+          "wave-exposure-caution"
         ]
       },
       {
         "time": "2026-12-20T23:00:00-08:00",
         "components": {
           "wave_height": 100,
-          "wave_period": 100,
+          "wave_period": 85,
           "wind": 45,
           "weather": 30,
           "daylight": 35
         },
-        "raw_quality_score": 72.8,
+        "raw_quality_score": 69.0,
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
         "safety_cap": 100.0,
-        "safety_penalty": 0,
+        "safety_penalty": 8.0,
         "confidence": "High",
         "available": true,
         "ranking_eligible": false,
@@ -667,7 +596,670 @@
           "organized-wave-period",
           "stronger-wind",
           "wet-weather",
-          "high-surf-advisory"
+          "high-surf-advisory",
+          "wave-exposure-caution"
+        ]
+      }
+    ],
+    "tomorrow": [
+      {
+        "time": "2026-12-21T00:00:00-08:00",
+        "components": {
+          "wave_height": 100,
+          "wave_period": 85,
+          "wind": 45,
+          "weather": 30,
+          "daylight": 35
+        },
+        "raw_quality_score": 69.0,
+        "final_score": null,
+        "hard_stop": true,
+        "safety_status": "NOT RECOMMENDED",
+        "safety_cap": 100.0,
+        "safety_penalty": 8.0,
+        "confidence": "High",
+        "available": true,
+        "ranking_eligible": false,
+        "reasons": [
+          "moderate-wave-height",
+          "organized-wave-period",
+          "stronger-wind",
+          "wet-weather",
+          "high-surf-advisory",
+          "gale-warning",
+          "wave-exposure-caution"
+        ]
+      },
+      {
+        "time": "2026-12-21T01:00:00-08:00",
+        "components": {
+          "wave_height": 100,
+          "wave_period": 85,
+          "wind": 20,
+          "weather": 30,
+          "daylight": 35
+        },
+        "raw_quality_score": 62.8,
+        "final_score": null,
+        "hard_stop": true,
+        "safety_status": "NOT RECOMMENDED",
+        "safety_cap": 100.0,
+        "safety_penalty": 8.0,
+        "confidence": "High",
+        "available": true,
+        "ranking_eligible": false,
+        "reasons": [
+          "moderate-wave-height",
+          "organized-wave-period",
+          "stronger-wind",
+          "wet-weather",
+          "high-surf-advisory",
+          "gale-warning",
+          "wave-exposure-caution"
+        ]
+      },
+      {
+        "time": "2026-12-21T02:00:00-08:00",
+        "components": {
+          "wave_height": 100,
+          "wave_period": 85,
+          "wind": 20,
+          "weather": 30,
+          "daylight": 35
+        },
+        "raw_quality_score": 62.8,
+        "final_score": null,
+        "hard_stop": true,
+        "safety_status": "NOT RECOMMENDED",
+        "safety_cap": 100.0,
+        "safety_penalty": 8.0,
+        "confidence": "High",
+        "available": true,
+        "ranking_eligible": false,
+        "reasons": [
+          "moderate-wave-height",
+          "organized-wave-period",
+          "stronger-wind",
+          "wet-weather",
+          "high-surf-advisory",
+          "gale-warning",
+          "wave-exposure-caution"
+        ]
+      },
+      {
+        "time": "2026-12-21T03:00:00-08:00",
+        "components": {
+          "wave_height": 100,
+          "wave_period": 85,
+          "wind": 20,
+          "weather": 30,
+          "daylight": 35
+        },
+        "raw_quality_score": 62.8,
+        "final_score": null,
+        "hard_stop": true,
+        "safety_status": "NOT RECOMMENDED",
+        "safety_cap": 100.0,
+        "safety_penalty": 8.0,
+        "confidence": "High",
+        "available": true,
+        "ranking_eligible": false,
+        "reasons": [
+          "moderate-wave-height",
+          "organized-wave-period",
+          "stronger-wind",
+          "wet-weather",
+          "high-surf-advisory",
+          "gale-warning",
+          "wave-exposure-caution"
+        ]
+      },
+      {
+        "time": "2026-12-21T04:00:00-08:00",
+        "components": {
+          "wave_height": 85,
+          "wave_period": 55,
+          "wind": 20,
+          "weather": 100,
+          "daylight": 35
+        },
+        "raw_quality_score": 57.8,
+        "final_score": null,
+        "hard_stop": true,
+        "safety_status": "NOT RECOMMENDED",
+        "safety_cap": 100.0,
+        "safety_penalty": 8.0,
+        "confidence": "High",
+        "available": true,
+        "ranking_eligible": false,
+        "reasons": [
+          "moderate-wave-height",
+          "stronger-wind",
+          "coastal-flood-advisory",
+          "high-surf-advisory",
+          "wind-advisory",
+          "gale-warning",
+          "wave-exposure-caution"
+        ]
+      },
+      {
+        "time": "2026-12-21T05:00:00-08:00",
+        "components": {
+          "wave_height": 85,
+          "wave_period": 55,
+          "wind": 20,
+          "weather": 100,
+          "daylight": 35
+        },
+        "raw_quality_score": 57.8,
+        "final_score": null,
+        "hard_stop": true,
+        "safety_status": "NOT RECOMMENDED",
+        "safety_cap": 100.0,
+        "safety_penalty": 8.0,
+        "confidence": "High",
+        "available": true,
+        "ranking_eligible": false,
+        "reasons": [
+          "moderate-wave-height",
+          "stronger-wind",
+          "coastal-flood-advisory",
+          "high-surf-advisory",
+          "wind-advisory",
+          "gale-warning",
+          "wave-exposure-caution"
+        ]
+      },
+      {
+        "time": "2026-12-21T06:00:00-08:00",
+        "components": {
+          "wave_height": 85,
+          "wave_period": 55,
+          "wind": 20,
+          "weather": 100,
+          "daylight": 60
+        },
+        "raw_quality_score": 60.2,
+        "final_score": null,
+        "hard_stop": true,
+        "safety_status": "NOT RECOMMENDED",
+        "safety_cap": 100.0,
+        "safety_penalty": 8.0,
+        "confidence": "High",
+        "available": true,
+        "ranking_eligible": false,
+        "reasons": [
+          "moderate-wave-height",
+          "stronger-wind",
+          "coastal-flood-advisory",
+          "high-surf-advisory",
+          "wind-advisory",
+          "gale-warning",
+          "wave-exposure-caution"
+        ]
+      },
+      {
+        "time": "2026-12-21T07:00:00-08:00",
+        "components": {
+          "wave_height": 85,
+          "wave_period": 55,
+          "wind": 20,
+          "weather": 100,
+          "daylight": 100
+        },
+        "raw_quality_score": 64.2,
+        "final_score": null,
+        "hard_stop": true,
+        "safety_status": "NOT RECOMMENDED",
+        "safety_cap": 100.0,
+        "safety_penalty": 8.0,
+        "confidence": "High",
+        "available": true,
+        "ranking_eligible": false,
+        "reasons": [
+          "moderate-wave-height",
+          "stronger-wind",
+          "coastal-flood-advisory",
+          "high-surf-advisory",
+          "wind-advisory",
+          "gale-warning",
+          "wave-exposure-caution"
+        ]
+      },
+      {
+        "time": "2026-12-21T08:00:00-08:00",
+        "components": {
+          "wave_height": 85,
+          "wave_period": 55,
+          "wind": 20,
+          "weather": 100,
+          "daylight": 100
+        },
+        "raw_quality_score": 64.2,
+        "final_score": null,
+        "hard_stop": true,
+        "safety_status": "NOT RECOMMENDED",
+        "safety_cap": 100.0,
+        "safety_penalty": 8.0,
+        "confidence": "High",
+        "available": true,
+        "ranking_eligible": false,
+        "reasons": [
+          "moderate-wave-height",
+          "stronger-wind",
+          "coastal-flood-advisory",
+          "high-surf-advisory",
+          "wind-advisory",
+          "gale-warning",
+          "wave-exposure-caution"
+        ]
+      },
+      {
+        "time": "2026-12-21T09:00:00-08:00",
+        "components": {
+          "wave_height": 85,
+          "wave_period": 55,
+          "wind": 20,
+          "weather": 100,
+          "daylight": 100
+        },
+        "raw_quality_score": 64.2,
+        "final_score": null,
+        "hard_stop": true,
+        "safety_status": "NOT RECOMMENDED",
+        "safety_cap": 100.0,
+        "safety_penalty": 8.0,
+        "confidence": "High",
+        "available": true,
+        "ranking_eligible": false,
+        "reasons": [
+          "moderate-wave-height",
+          "stronger-wind",
+          "coastal-flood-advisory",
+          "high-surf-advisory",
+          "wind-advisory",
+          "gale-warning",
+          "wave-exposure-caution"
+        ]
+      },
+      {
+        "time": "2026-12-21T10:00:00-08:00",
+        "components": {
+          "wave_height": 55,
+          "wave_period": 75,
+          "wind": 20,
+          "weather": 100,
+          "daylight": 100
+        },
+        "raw_quality_score": 60.2,
+        "final_score": null,
+        "hard_stop": true,
+        "safety_status": "NOT RECOMMENDED",
+        "safety_cap": 59.0,
+        "safety_penalty": 8.0,
+        "confidence": "High",
+        "available": true,
+        "ranking_eligible": false,
+        "reasons": [
+          "stronger-wind",
+          "high-surf-advisory",
+          "wind-advisory",
+          "gale-warning",
+          "wind-cap-59",
+          "wave-exposure-caution"
+        ]
+      },
+      {
+        "time": "2026-12-21T11:00:00-08:00",
+        "components": {
+          "wave_height": 55,
+          "wave_period": 75,
+          "wind": 20,
+          "weather": 100,
+          "daylight": 100
+        },
+        "raw_quality_score": 60.2,
+        "final_score": null,
+        "hard_stop": true,
+        "safety_status": "NOT RECOMMENDED",
+        "safety_cap": 59.0,
+        "safety_penalty": 8.0,
+        "confidence": "High",
+        "available": true,
+        "ranking_eligible": false,
+        "reasons": [
+          "stronger-wind",
+          "high-surf-advisory",
+          "wind-advisory",
+          "gale-warning",
+          "wind-cap-59",
+          "wave-exposure-caution"
+        ]
+      },
+      {
+        "time": "2026-12-21T12:00:00-08:00",
+        "components": {
+          "wave_height": 55,
+          "wave_period": 75,
+          "wind": 20,
+          "weather": 100,
+          "daylight": 100
+        },
+        "raw_quality_score": 60.2,
+        "final_score": null,
+        "hard_stop": true,
+        "safety_status": "NOT RECOMMENDED",
+        "safety_cap": 59.0,
+        "safety_penalty": 8.0,
+        "confidence": "High",
+        "available": true,
+        "ranking_eligible": false,
+        "reasons": [
+          "stronger-wind",
+          "high-surf-advisory",
+          "wind-advisory",
+          "gale-warning",
+          "wind-cap-59",
+          "wave-exposure-caution"
+        ]
+      },
+      {
+        "time": "2026-12-21T13:00:00-08:00",
+        "components": {
+          "wave_height": 55,
+          "wave_period": 75,
+          "wind": 0,
+          "weather": 100,
+          "daylight": 100
+        },
+        "raw_quality_score": 55.2,
+        "final_score": null,
+        "hard_stop": true,
+        "safety_status": "NOT RECOMMENDED",
+        "safety_cap": 39.0,
+        "safety_penalty": 8.0,
+        "confidence": "High",
+        "available": true,
+        "ranking_eligible": false,
+        "reasons": [
+          "stronger-wind",
+          "high-surf-advisory",
+          "wind-advisory",
+          "gale-warning",
+          "wind-cap-39",
+          "wave-exposure-caution"
+        ]
+      },
+      {
+        "time": "2026-12-21T14:00:00-08:00",
+        "components": {
+          "wave_height": 55,
+          "wave_period": 75,
+          "wind": 0,
+          "weather": 100,
+          "daylight": 100
+        },
+        "raw_quality_score": 55.2,
+        "final_score": null,
+        "hard_stop": true,
+        "safety_status": "NOT RECOMMENDED",
+        "safety_cap": 39.0,
+        "safety_penalty": 8.0,
+        "confidence": "High",
+        "available": true,
+        "ranking_eligible": false,
+        "reasons": [
+          "stronger-wind",
+          "high-surf-advisory",
+          "wind-advisory",
+          "gale-warning",
+          "wind-cap-39",
+          "wave-exposure-caution"
+        ]
+      },
+      {
+        "time": "2026-12-21T15:00:00-08:00",
+        "components": {
+          "wave_height": 55,
+          "wave_period": 75,
+          "wind": 0,
+          "weather": 100,
+          "daylight": 100
+        },
+        "raw_quality_score": 55.2,
+        "final_score": null,
+        "hard_stop": true,
+        "safety_status": "NOT RECOMMENDED",
+        "safety_cap": 39.0,
+        "safety_penalty": 8.0,
+        "confidence": "High",
+        "available": true,
+        "ranking_eligible": false,
+        "reasons": [
+          "stronger-wind",
+          "high-surf-advisory",
+          "wind-advisory",
+          "gale-warning",
+          "wind-cap-39",
+          "wave-exposure-caution"
+        ]
+      },
+      {
+        "time": "2026-12-21T16:00:00-08:00",
+        "components": {
+          "wave_height": 55,
+          "wave_period": 75,
+          "wind": 0,
+          "weather": 100,
+          "daylight": 100
+        },
+        "raw_quality_score": 55.2,
+        "final_score": null,
+        "hard_stop": true,
+        "safety_status": "NOT RECOMMENDED",
+        "safety_cap": 39.0,
+        "safety_penalty": 0,
+        "confidence": "High",
+        "available": true,
+        "ranking_eligible": false,
+        "reasons": [
+          "stronger-wind",
+          "high-surf-advisory",
+          "wind-advisory",
+          "gale-warning",
+          "wind-cap-39",
+          "wave-exposure-cap-69"
+        ]
+      },
+      {
+        "time": "2026-12-21T17:00:00-08:00",
+        "components": {
+          "wave_height": 55,
+          "wave_period": 75,
+          "wind": 0,
+          "weather": 100,
+          "daylight": 100
+        },
+        "raw_quality_score": 55.2,
+        "final_score": null,
+        "hard_stop": true,
+        "safety_status": "NOT RECOMMENDED",
+        "safety_cap": 39.0,
+        "safety_penalty": 0,
+        "confidence": "High",
+        "available": true,
+        "ranking_eligible": false,
+        "reasons": [
+          "stronger-wind",
+          "high-surf-advisory",
+          "wind-advisory",
+          "gale-warning",
+          "wind-cap-39",
+          "wave-exposure-cap-69"
+        ]
+      },
+      {
+        "time": "2026-12-21T18:00:00-08:00",
+        "components": {
+          "wave_height": 55,
+          "wave_period": 75,
+          "wind": 0,
+          "weather": 100,
+          "daylight": 60
+        },
+        "raw_quality_score": 51.2,
+        "final_score": null,
+        "hard_stop": true,
+        "safety_status": "NOT RECOMMENDED",
+        "safety_cap": 39.0,
+        "safety_penalty": 0,
+        "confidence": "High",
+        "available": true,
+        "ranking_eligible": false,
+        "reasons": [
+          "stronger-wind",
+          "high-surf-advisory",
+          "wind-advisory",
+          "gale-warning",
+          "wind-cap-39",
+          "wave-exposure-cap-69"
+        ]
+      },
+      {
+        "time": "2026-12-21T19:00:00-08:00",
+        "components": {
+          "wave_height": 55,
+          "wave_period": 75,
+          "wind": 20,
+          "weather": 100,
+          "daylight": 35
+        },
+        "raw_quality_score": 53.8,
+        "final_score": null,
+        "hard_stop": true,
+        "safety_status": "NOT RECOMMENDED",
+        "safety_cap": 59.0,
+        "safety_penalty": 0,
+        "confidence": "High",
+        "available": true,
+        "ranking_eligible": false,
+        "reasons": [
+          "stronger-wind",
+          "high-surf-advisory",
+          "wind-advisory",
+          "gale-warning",
+          "wind-cap-59",
+          "wave-exposure-cap-69"
+        ]
+      },
+      {
+        "time": "2026-12-21T20:00:00-08:00",
+        "components": {
+          "wave_height": 55,
+          "wave_period": 75,
+          "wind": 20,
+          "weather": 100,
+          "daylight": 35
+        },
+        "raw_quality_score": 53.8,
+        "final_score": null,
+        "hard_stop": true,
+        "safety_status": "NOT RECOMMENDED",
+        "safety_cap": 59.0,
+        "safety_penalty": 0,
+        "confidence": "High",
+        "available": true,
+        "ranking_eligible": false,
+        "reasons": [
+          "stronger-wind",
+          "high-surf-advisory",
+          "wind-advisory",
+          "gale-warning",
+          "wind-cap-59",
+          "wave-exposure-cap-69"
+        ]
+      },
+      {
+        "time": "2026-12-21T21:00:00-08:00",
+        "components": {
+          "wave_height": 55,
+          "wave_period": 75,
+          "wind": 20,
+          "weather": 100,
+          "daylight": 35
+        },
+        "raw_quality_score": 53.8,
+        "final_score": null,
+        "hard_stop": true,
+        "safety_status": "NOT RECOMMENDED",
+        "safety_cap": 59.0,
+        "safety_penalty": 0,
+        "confidence": "High",
+        "available": true,
+        "ranking_eligible": false,
+        "reasons": [
+          "stronger-wind",
+          "high-surf-advisory",
+          "wind-advisory",
+          "gale-warning",
+          "wind-cap-59",
+          "wave-exposure-cap-69"
+        ]
+      },
+      {
+        "time": "2026-12-21T22:00:00-08:00",
+        "components": {
+          "wave_height": 55,
+          "wave_period": 100,
+          "wind": 20,
+          "weather": 100,
+          "daylight": 35
+        },
+        "raw_quality_score": 60.0,
+        "final_score": null,
+        "hard_stop": true,
+        "safety_status": "NOT RECOMMENDED",
+        "safety_cap": 59.0,
+        "safety_penalty": 8.0,
+        "confidence": "High",
+        "available": true,
+        "ranking_eligible": false,
+        "reasons": [
+          "organized-wave-period",
+          "stronger-wind",
+          "high-surf-advisory",
+          "wind-advisory",
+          "gale-warning",
+          "wind-cap-59",
+          "wave-exposure-caution"
+        ]
+      },
+      {
+        "time": "2026-12-21T23:00:00-08:00",
+        "components": {
+          "wave_height": 55,
+          "wave_period": 100,
+          "wind": 20,
+          "weather": 100,
+          "daylight": 35
+        },
+        "raw_quality_score": 60.0,
+        "final_score": null,
+        "hard_stop": true,
+        "safety_status": "NOT RECOMMENDED",
+        "safety_cap": 59.0,
+        "safety_penalty": 8.0,
+        "confidence": "High",
+        "available": true,
+        "ranking_eligible": false,
+        "reasons": [
+          "organized-wave-period",
+          "stronger-wind",
+          "high-surf-advisory",
+          "wind-advisory",
+          "gale-warning",
+          "wind-cap-59",
+          "wave-exposure-caution"
         ]
       }
     ]
