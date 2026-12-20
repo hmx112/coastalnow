@@ -2,12 +2,12 @@
   "schema_version": 1,
   "location": "san-diego",
   "timezone": "America/Los_Angeles",
-  "generated_at_utc": "2026-12-20T05:20:37+00:00",
+  "generated_at_utc": "2026-12-20T07:01:29+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-20T05:20:37+00:00"
+      "fetched_at_utc": "2026-12-20T07:01:29+00:00"
     },
     "forecast": {
       "source": "NWS",
@@ -1908,6 +1908,21 @@
     "status": "ok",
     "items": [
       {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a0c4e23aa9f3f0fe3c65119df3a2c55d3ed284aa.002.1",
+        "event": "Wind Advisory",
+        "severity": "Moderate",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "effective": "2026-12-19T21:42:00-08:00",
+        "onset": "2026-12-21T04:00:00-08:00",
+        "expires": "2026-12-20T06:15:00-08:00",
+        "ends": "2026-12-22T04:00:00-08:00",
+        "headline": "Wind Advisory issued December 19 at 9:42PM PST until December 22 at 4:00AM PST by NWS San Diego CA",
+        "description": "* WHAT...For the coastal areas and lower deserts: west and northwest\nwinds 20 to 30 MPH with gusts up to 45 MPH, near 35 MPH in the\nvalleys. For the mountain areas: west winds 25-35 MPH with gusts up\nto 60 MPH along desert slopes.\n\n* WHERE...Apple and Lucerne Valleys and San Bernardino County\nMountains, highest on Monday afternoon and evening.\n\n* WHEN...From 4 AM Monday to 4 AM PST Tuesday.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.",
+        "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.",
+        "sender_name": "NWS San Diego CA"
+      },
+      {
         "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b351d6fbab5957a7636851f3dd9e93547d47fde1.001.1",
         "event": "Coastal Flood Advisory",
         "severity": "Minor",
@@ -1950,21 +1965,6 @@
         "headline": "Coastal Flood Watch issued December 19 at 7:05PM PST until December 24 at 3:00PM PST by NWS San Diego CA",
         "description": "* WHAT...For the High Surf Advisory, large breaking waves 4 to 8\nfeet with local sets to around 10 feet. For the Coastal Flood\nAdvisory until early Tuesday morning, minor to locally\nmoderate coastal flooding expected due to high tides and\nelevated to high surf. For the Coastal Flood Watch, increased\nimpacts with higher tides leading to moderate to locally\nsignificant coastal flooding possible.\n\n* WHERE...San Diego County Coastal Areas.\n\n* WHEN...For the High Surf Advisory, until 2 PM PST Tuesday. For\nthe Coastal Flood Advisory, until 4 AM PST Tuesday. For the\nCoastal Flood Watch, from 4 AM PST Tuesday through Thursday\nafternoon.\n\n* IMPACTS...Numerous roads may be closed. Low lying property\nincluding homes, businesses, and some critical infrastructure\nmay be inundated. Some shoreline erosion may occur. Dangerous\nswimming and surfing conditions.\n\n* ADDITIONAL DETAILS...A west swell from 280-290 degrees with a\nperiod of 17-19 seconds will bring elevated to high surf\nthrough the weekend. High tide will peak at 6.88 ft MLLW on\nSunday. A further increase in surf, strong onshore winds, and\nincreasing tides will continue the coastal flood threat Monday\nand Tuesday. By Tuesday, tides are expected to be over 7.5 ft\nMLLW. Tides over 8 ft MLLW expected Wednesday Dec 23 through\nFriday Dec 25, peaking Thu Dec 24. Tide predictions have been\ncorrected based on current trends.",
         "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.\n\nInexperienced swimmers should remain out of the water due to\ndangerous surf conditions.",
-        "sender_name": "NWS San Diego CA"
-      },
-      {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e72c1fba2ac62e6dd17610033cf5f81d8a869053.001.1",
-        "event": "Wind Advisory",
-        "severity": "Moderate",
-        "certainty": "Likely",
-        "urgency": "Expected",
-        "effective": "2026-12-19T13:12:00-08:00",
-        "onset": "2026-12-21T04:00:00-08:00",
-        "expires": "2026-12-19T22:00:00-08:00",
-        "ends": "2026-12-22T04:00:00-08:00",
-        "headline": "Wind Advisory issued December 19 at 1:12PM PST until December 22 at 4:00AM PST by NWS San Diego CA",
-        "description": "* WHAT...For the coastal areas and lower deserts: west and northwest\nwinds 20 to 30 MPH with gusts up to 45 MPH, near 35 MPH in the\nvalleys. For the mountain areas: west winds 25-35 MPH with gusts up\nto 60 MPH along desert slopes.\n\n* WHERE...Coachella Valley, Orange County Coastal Areas, Riverside\nCounty Mountains, San Diego County Coastal Areas, San Diego County\nDeserts, San Diego County Mountains, San Diego County Valleys, and\nSan Gorgonio Pass near Banning.\n\n* WHEN...From 4 AM Monday to 4 AM PST Tuesday, highest on Monday\nafternoon and evening.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.",
-        "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.",
         "sender_name": "NWS San Diego CA"
       },
       {
@@ -2627,5 +2627,5 @@
       "grid_y": 16
     }
   },
-  "refresh_state": "live"
+  "refresh_state": "alerts-only"
 }
