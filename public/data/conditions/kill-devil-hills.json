@@ -2,22 +2,22 @@
   "schema_version": 1,
   "location": "kill-devil-hills",
   "timezone": "America/New_York",
-  "generated_at_utc": "2026-12-20T23:37:41+00:00",
+  "generated_at_utc": "2026-12-21T00:33:18+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-20T23:37:41+00:00"
+      "fetched_at_utc": "2026-12-21T00:33:18+00:00"
     },
     "forecast": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-20T23:37:41+00:00"
+      "fetched_at_utc": "2026-12-21T00:33:18+00:00"
     },
     "marine": {
       "source": "NWS forecastGridData",
       "status": "ok",
-      "fetched_at_utc": "2026-12-20T23:37:41+00:00"
+      "fetched_at_utc": "2026-12-21T00:33:18+00:00"
     },
     "tide": {
       "source": "NOAA/NOS/CO-OPS",
@@ -27,29 +27,17 @@
     "water_temperature": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "unavailable",
-      "fetched_at_utc": "2026-12-20T23:37:41+00:00"
+      "fetched_at_utc": "2026-12-21T00:33:18+00:00"
     }
   },
   "hourly": [
-    {
-      "time": "2026-12-20T18:00:00-05:00",
-      "wind_mph": 9.0,
-      "gust_mph": 16.111,
-      "wind_direction_deg": 225.0,
-      "precip_probability_pct": 0.0,
-      "air_temperature_f": 45.0,
-      "wave_height_ft": 4.0,
-      "wave_period_s": 8.0,
-      "water_temperature_f": null,
-      "condition_text": "Mostly Clear"
-    },
     {
       "time": "2026-12-20T19:00:00-05:00",
       "wind_mph": 10.0,
       "gust_mph": 16.111,
       "wind_direction_deg": 225.0,
       "precip_probability_pct": 0.0,
-      "air_temperature_f": 45.0,
+      "air_temperature_f": 44.0,
       "wave_height_ft": 4.0,
       "wave_period_s": 11.0,
       "water_temperature_f": null,
@@ -61,7 +49,7 @@
       "gust_mph": 17.262,
       "wind_direction_deg": 225.0,
       "precip_probability_pct": 0.0,
-      "air_temperature_f": 44.0,
+      "air_temperature_f": 45.0,
       "wave_height_ft": 4.0,
       "wave_period_s": 11.0,
       "water_temperature_f": null,
@@ -1902,22 +1890,34 @@
       "wave_period_s": null,
       "water_temperature_f": null,
       "condition_text": "Partly Cloudy"
+    },
+    {
+      "time": "2026-12-27T06:00:00-05:00",
+      "wind_mph": 8.0,
+      "gust_mph": 12.659,
+      "wind_direction_deg": 270.0,
+      "precip_probability_pct": 3.0,
+      "air_temperature_f": 47.0,
+      "wave_height_ft": 3.0,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Mostly Sunny"
     }
   ],
   "alerts": {
     "status": "ok",
     "items": [
       {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3c567e5288895ffc65cb7d86cf34e9eba45ecdd9.001.1",
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7ce71869cc621f1a71bd5fc586627a1e4a9c50bc.001.1",
         "event": "Small Craft Advisory",
         "severity": "Minor",
         "certainty": "Likely",
         "urgency": "Expected",
-        "effective": "2026-12-20T14:45:00-05:00",
-        "onset": "2026-12-20T14:45:00-05:00",
-        "expires": "2026-12-21T04:00:00-05:00",
+        "effective": "2026-12-20T18:59:00-05:00",
+        "onset": "2026-12-20T18:59:00-05:00",
+        "expires": "2026-12-21T07:00:00-05:00",
         "ends": "2026-12-21T10:00:00-05:00",
-        "headline": "Small Craft Advisory issued December 20 at 2:45PM EST until December 21 at 10:00AM EST by NWS Newport/Morehead City NC",
+        "headline": "Small Craft Advisory issued December 20 at 6:59PM EST until December 21 at 10:00AM EST by NWS Newport/Morehead City NC",
         "description": "* WHAT...West winds 15 to 25 kt and seas 4 to 7 ft.\n\n* WHERE...The coastal waters from Duck to Ocracoke Inlet.\n\n* WHEN...Until 10 AM EST Monday.\n\n* IMPACTS...Conditions will be hazardous to small craft.",
         "instruction": "Inexperienced mariners, especially those operating smaller\nvessels, should avoid navigating in hazardous conditions.",
         "sender_name": "NWS Newport/Morehead City NC"
