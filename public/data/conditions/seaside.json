@@ -2,22 +2,22 @@
   "schema_version": 1,
   "location": "seaside",
   "timezone": "America/Los_Angeles",
-  "generated_at_utc": "2026-12-21T09:35:43+00:00",
+  "generated_at_utc": "2026-12-21T10:56:00+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-21T09:35:43+00:00"
+      "fetched_at_utc": "2026-12-21T10:56:00+00:00"
     },
     "forecast": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-21T09:35:43+00:00"
+      "fetched_at_utc": "2026-12-21T10:56:00+00:00"
     },
     "marine": {
       "source": "NWS forecastGridData",
       "status": "ok",
-      "fetched_at_utc": "2026-12-21T09:35:43+00:00"
+      "fetched_at_utc": "2026-12-21T10:56:00+00:00"
     },
     "tide": {
       "source": "NOAA/NOS/CO-OPS",
@@ -27,22 +27,10 @@
     "water_temperature": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "unavailable",
-      "fetched_at_utc": "2026-12-21T09:35:43+00:00"
+      "fetched_at_utc": "2026-12-21T10:56:00+00:00"
     }
   },
   "hourly": [
-    {
-      "time": "2026-12-21T01:00:00-08:00",
-      "wind_mph": 24.0,
-      "gust_mph": 46.031,
-      "wind_direction_deg": 292.5,
-      "precip_probability_pct": 18.0,
-      "air_temperature_f": 43.0,
-      "wave_height_ft": 20.0,
-      "wave_period_s": 12.0,
-      "water_temperature_f": null,
-      "condition_text": "Slight Chance Light Rain"
-    },
     {
       "time": "2026-12-21T02:00:00-08:00",
       "wind_mph": 23.0,
@@ -1902,6 +1890,18 @@
       "wave_period_s": 15.0,
       "water_temperature_f": null,
       "condition_text": "Chance Light Rain"
+    },
+    {
+      "time": "2026-12-27T13:00:00-08:00",
+      "wind_mph": 12.0,
+      "gust_mph": 24.166,
+      "wind_direction_deg": 180.0,
+      "precip_probability_pct": 41.0,
+      "air_temperature_f": 51.0,
+      "wave_height_ft": 17.0,
+      "wave_period_s": 15.0,
+      "water_temperature_f": null,
+      "condition_text": "Chance Light Rain"
     }
   ],
   "alerts": {
@@ -2602,5 +2602,5 @@
       "grid_y": 134
     }
   },
-  "refresh_state": "alerts-only-full-refresh"
+  "refresh_state": "live"
 }
