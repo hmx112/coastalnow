@@ -2,59 +2,35 @@
   "schema_version": 1,
   "location": "santa-cruz",
   "timezone": "America/Los_Angeles",
-  "generated_at_utc": "2026-12-22T10:31:01+00:00",
+  "generated_at_utc": "2026-12-22T12:44:47+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-22T10:31:01+00:00"
+      "fetched_at_utc": "2026-12-22T12:44:47+00:00"
     },
     "forecast": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-22T10:31:01+00:00"
+      "fetched_at_utc": "2026-12-22T12:44:47+00:00"
     },
     "marine": {
       "source": "NWS forecastGridData",
       "status": "ok",
-      "fetched_at_utc": "2026-12-22T10:31:01+00:00"
+      "fetched_at_utc": "2026-12-22T12:44:47+00:00"
     },
     "tide": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-21T22:06:06+00:00"
+      "fetched_at_utc": "2026-12-22T12:44:18+00:00"
     },
     "water_temperature": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "unavailable",
-      "fetched_at_utc": "2026-12-22T10:31:01+00:00"
+      "fetched_at_utc": "2026-12-22T12:44:47+00:00"
     }
   },
   "hourly": [
-    {
-      "time": "2026-12-22T02:00:00-08:00",
-      "wind_mph": 9.0,
-      "gust_mph": 25.317,
-      "wind_direction_deg": 0.0,
-      "precip_probability_pct": 0.0,
-      "air_temperature_f": 41.0,
-      "wave_height_ft": 7.0,
-      "wave_period_s": 13.0,
-      "water_temperature_f": null,
-      "condition_text": "Clear"
-    },
-    {
-      "time": "2026-12-22T03:00:00-08:00",
-      "wind_mph": 8.0,
-      "gust_mph": 24.166,
-      "wind_direction_deg": 0.0,
-      "precip_probability_pct": 0.0,
-      "air_temperature_f": 40.0,
-      "wave_height_ft": 7.0,
-      "wave_period_s": 13.0,
-      "water_temperature_f": null,
-      "condition_text": "Clear"
-    },
     {
       "time": "2026-12-22T04:00:00-08:00",
       "wind_mph": 8.0,
@@ -1902,24 +1878,63 @@
       "wave_period_s": null,
       "water_temperature_f": null,
       "condition_text": "Light Rain Likely"
+    },
+    {
+      "time": "2026-12-28T14:00:00-08:00",
+      "wind_mph": 16.0,
+      "gust_mph": 42.579,
+      "wind_direction_deg": 180.0,
+      "precip_probability_pct": 56.0,
+      "air_temperature_f": 60.0,
+      "wave_height_ft": 4.0,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Light Rain Likely"
+    },
+    {
+      "time": "2026-12-28T15:00:00-08:00",
+      "wind_mph": 16.0,
+      "gust_mph": 42.579,
+      "wind_direction_deg": 180.0,
+      "precip_probability_pct": 56.0,
+      "air_temperature_f": 60.0,
+      "wave_height_ft": 4.0,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Light Rain Likely"
     }
   ],
   "alerts": {
     "status": "ok",
     "items": [
       {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.76edaae3c7b684eb0d06a2746e37cc2bc9576f76.011.1",
-        "event": "Small Craft Advisory",
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.436a493cf539c04f328c1eab03562aaa2c012980.004.2",
+        "event": "Beach Hazards Statement",
+        "severity": "Moderate",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "effective": "2026-12-22T04:35:00-08:00",
+        "onset": "2026-12-22T04:35:00-08:00",
+        "expires": "2026-12-22T21:00:00-08:00",
+        "ends": "2026-12-24T03:00:00-08:00",
+        "headline": "Beach Hazards Statement issued December 22 at 4:35AM PST until December 24 at 3:00AM PST by NWS San Francisco CA",
+        "description": "* WHAT...For the Coastal Flood Advisory, Up to 2 ft of\ninundation above ground level is possible in low-lying areas\nnear shorelines and tidal waterways. For the Beach Hazards\nStatement, An increased risk for sneaker waves and strong rip\ncurrents with breaking waves of 13 to 18 ft expected.\n\n* WHERE...The Pacific Coast.\n\n* WHEN...For the Coastal Flood Advisory, until 3 PM PST Saturday.\nFor the Beach Hazards Statement, through early Thursday morning.\n\n* IMPACTS...High tides will result in flooding of low-lying\ninfrastructure, isolated road closures, and coastal erosion.\nRising tides will bring water and waves farther up the beach\nthan normal, restricting escape from beaches and coastal\nareas. Waves can sweep across the shoreline without warning,\npulling people into the sea from beaches, jetties, and rocks.\n\n* ADDITIONAL DETAILS...At the San Francisco tidal gauge, high\ntide is expected to be 1.8 ft above normal (7.6 ft MLLW) at\n8:56 AM Tuesday, 1.9 ft above normal (7.7 ft MLLW) at 9:46 AM\nWednesday, 2.4 ft above normal (8.2 ft MLLW) at 10:37 AM\nThursday, 2.4 ft above normal (8.2 ft MLLW) at 11:30 AM\nFriday, 2.5 ft above normal (8.3 ft MLLW) at 12:24 PM\nSaturday, 1.3 ft above normal (7.1 ft MLLW) at 1:20 pm Sunday,\nand 1.2 ft above normal (7.0 ft MLLW) at 2:20 pm Monday. These\npredictions include between 1 and 1.5 ft of surge that will\nenhance the astronomical tide and flooding threat. High tide\nvaries up to 90 minutes earlier or later along the Pacific\nCoast and through the San Francisco Bay, respectively. This is\nstill a long range forecast and it will change as we get\ncloser to the event due to pressure, storm track, wind, etc.",
+        "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.\n\nStay off of jetties, piers, rocks, and other waterside\ninfrastructure. Remain out of the water to avoid hazardous surf\nand NEVER turn your back on the ocean. Monitor local weather,\nsurf and tide forecasts at www.weather.gov/mtr.",
+        "sender_name": "NWS San Francisco CA"
+      },
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.436a493cf539c04f328c1eab03562aaa2c012980.004.1",
+        "event": "Coastal Flood Advisory",
         "severity": "Minor",
         "certainty": "Likely",
         "urgency": "Expected",
-        "effective": "2026-12-21T22:18:00-08:00",
-        "onset": "2026-12-21T22:18:00-08:00",
-        "expires": "2026-12-22T03:00:00-08:00",
-        "ends": "2026-12-22T03:00:00-08:00",
-        "headline": "Small Craft Advisory issued December 21 at 10:18PM PST until December 22 at 3:00AM PST by NWS San Francisco CA",
-        "description": "* WHAT...North winds 15 to 25 kt with gusts up to 35 kt and seas 9\nto 11 ft.\n\n* WHERE...Monterey Bay.\n\n* WHEN...Until 3 AM PST Tuesday.\n\n* IMPACTS...Conditions will be hazardous to small craft.",
-        "instruction": "Inexperienced mariners, especially those operating smaller\nvessels, should avoid navigating in hazardous conditions.",
+        "effective": "2026-12-22T04:35:00-08:00",
+        "onset": "2026-12-22T04:35:00-08:00",
+        "expires": "2026-12-22T21:00:00-08:00",
+        "ends": "2026-12-26T15:00:00-08:00",
+        "headline": "Coastal Flood Advisory issued December 22 at 4:35AM PST until December 26 at 3:00PM PST by NWS San Francisco CA",
+        "description": "* WHAT...For the Coastal Flood Advisory, Up to 2 ft of\ninundation above ground level is possible in low-lying areas\nnear shorelines and tidal waterways. For the Beach Hazards\nStatement, An increased risk for sneaker waves and strong rip\ncurrents with breaking waves of 13 to 18 ft expected.\n\n* WHERE...The Pacific Coast.\n\n* WHEN...For the Coastal Flood Advisory, until 3 PM PST Saturday.\nFor the Beach Hazards Statement, through early Thursday morning.\n\n* IMPACTS...High tides will result in flooding of low-lying\ninfrastructure, isolated road closures, and coastal erosion.\nRising tides will bring water and waves farther up the beach\nthan normal, restricting escape from beaches and coastal\nareas. Waves can sweep across the shoreline without warning,\npulling people into the sea from beaches, jetties, and rocks.\n\n* ADDITIONAL DETAILS...At the San Francisco tidal gauge, high\ntide is expected to be 1.8 ft above normal (7.6 ft MLLW) at\n8:56 AM Tuesday, 1.9 ft above normal (7.7 ft MLLW) at 9:46 AM\nWednesday, 2.4 ft above normal (8.2 ft MLLW) at 10:37 AM\nThursday, 2.4 ft above normal (8.2 ft MLLW) at 11:30 AM\nFriday, 2.5 ft above normal (8.3 ft MLLW) at 12:24 PM\nSaturday, 1.3 ft above normal (7.1 ft MLLW) at 1:20 pm Sunday,\nand 1.2 ft above normal (7.0 ft MLLW) at 2:20 pm Monday. These\npredictions include between 1 and 1.5 ft of surge that will\nenhance the astronomical tide and flooding threat. High tide\nvaries up to 90 minutes earlier or later along the Pacific\nCoast and through the San Francisco Bay, respectively. This is\nstill a long range forecast and it will change as we get\ncloser to the event due to pressure, storm track, wind, etc.",
+        "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.\n\nStay off of jetties, piers, rocks, and other waterside\ninfrastructure. Remain out of the water to avoid hazardous surf\nand NEVER turn your back on the ocean. Monitor local weather,\nsurf and tide forecasts at www.weather.gov/mtr.",
         "sender_name": "NWS San Francisco CA"
       },
       {
@@ -1950,36 +1965,6 @@
         "headline": "Cold Weather Advisory issued December 22 at 1:20AM PST until December 23 at 9:00AM PST by NWS San Francisco CA",
         "description": "* WHAT...For the first Cold Weather Advisory, cold conditions with\ntemperatures in the low to mid 30s. For the second Cold Weather\nAdvisory, cold conditions with temperatures in the upper 20s to low\n30s.\n\n* WHERE...The Santa Clara Valley and Eastern Hills, Monterey Bay and\nthe Big Sur Coast, Interior Monterey County and the Santa Lucia\nRange, Most of San Benito County and the Cholame Hills in Southeast\nMonterey County, North Bay Interior Valleys, San Francisco Bay\nShoreline, East Bay Interior Valleys, and Northern Salinas\nValley/Hollister Valley and Carmel Valley.\n\n* WHEN...For the first Cold Weather Advisory, until 9 AM PST this\nmorning. For the second Cold Weather Advisory, from 11 PM this\nevening to 9 AM PST Wednesday.\n\n* IMPACTS...Cold conditions will be hazardous, especially for\nvulnerable populations. Prolonged exposure will lead to hypothermia\nfor people and animals.",
         "instruction": "Cover or tend to sensitive crops, plants, and vegetation.\n\nEnsure portable heaters are working properly and are used correctly\nto avoid sparking a fire indoors. Do not use generators or grills\ninside as carbon monoxide poisoning can result.\n\nCheck with your local, city, or county officials for information on\navailable warming centers.\n\nBe sure to dress in layers if outdoors. Make sure that pets and\nlivestock have adequate food, unfrozen water, and warmth. Cover or\ntend to sensitive crops, plants, and vegetation.",
-        "sender_name": "NWS San Francisco CA"
-      },
-      {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.71a10afa3875a5a3b654e681fe343c6170575d78.003.3",
-        "event": "Coastal Flood Advisory",
-        "severity": "Minor",
-        "certainty": "Likely",
-        "urgency": "Expected",
-        "effective": "2026-12-21T20:54:00-08:00",
-        "onset": "2026-12-21T20:54:00-08:00",
-        "expires": "2026-12-22T05:00:00-08:00",
-        "ends": "2026-12-26T15:00:00-08:00",
-        "headline": "Coastal Flood Advisory issued December 21 at 8:54PM PST until December 26 at 3:00PM PST by NWS San Francisco CA",
-        "description": "* WHAT...For the Coastal Flood Advisory, Up to 2 ft of inundation\nabove ground level is possible in low-lying areas near\nshorelines and tidal waterways. For the Beach Hazards Statement,\nAn increased risk for sneaker waves and strong rip currents\nwith breaking waves of 13 to 18 ft expected.\n\n* WHERE...The Pacific Coast.\n\n* WHEN...For the Coastal Flood Advisory, until 3 PM PST\nSaturday. For the Beach Hazards Statement, through late\nWednesday night.\n\n* IMPACTS...High tides will result in flooding of low-lying\ninfrastructure, isolated road closures, and coastal erosion.\nRising tides will bring water and waves farther up the beach\nthan normal, restricting escape from beaches and coastal\nareas. Waves can sweep across the shoreline without warning,\npulling people into the sea from beaches, jetties, and rocks.\n\n* ADDITIONAL DETAILS...At the San Francisco tidal gauge, high\ntide is expected to be 1.8 ft above normal (7.6 ft MLLW) at\n8:56 AM Tuesday, 1.9 ft above normal (7.7 ft MLLW) at 9:46 AM\nWednesday, 2.4 ft above normal (8.2 ft MLLW) at 10:37 AM\nThursday, 2.4 ft above normal (8.2 ft MLLW) at 11:30 AM\nFriday, 2.5 ft above normal (8.3 ft MLLW) at 12:24 PM\nSaturday, 1.3 ft above normal (7.1 ft MLLW) at 1:20 pm Sunday,\nand 1.2 ft above normal (7.0 ft MLLW) at 2:20 pm Monday. These\npredictions include between 1 and 1.5 ft of surge that will\nenhance the astronomical tide and flooding threat. High tide\nvaries up to 90 minutes earlier or later along the Pacific\nCoast and through the San Francisco Bay, respectively. This is\nstill a long range forecast and it will change as we get\ncloser to the event due to pressure, storm track, wind, etc.",
-        "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.\n\nStay off of jetties, piers, rocks, and other waterside\ninfrastructure. Remain out of the water to avoid hazardous surf\nand NEVER turn your back on the ocean. Monitor local weather,\nsurf and tide forecasts at www.weather.gov/mtr.",
-        "sender_name": "NWS San Francisco CA"
-      },
-      {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.71a10afa3875a5a3b654e681fe343c6170575d78.003.2",
-        "event": "Beach Hazards Statement",
-        "severity": "Moderate",
-        "certainty": "Likely",
-        "urgency": "Expected",
-        "effective": "2026-12-21T20:54:00-08:00",
-        "onset": "2026-12-21T21:00:00-08:00",
-        "expires": "2026-12-22T05:00:00-08:00",
-        "ends": "2026-12-24T03:00:00-08:00",
-        "headline": "Beach Hazards Statement issued December 21 at 8:54PM PST until December 24 at 3:00AM PST by NWS San Francisco CA",
-        "description": "* WHAT...For the Coastal Flood Advisory, Up to 2 ft of inundation\nabove ground level is possible in low-lying areas near\nshorelines and tidal waterways. For the Beach Hazards Statement,\nAn increased risk for sneaker waves and strong rip currents\nwith breaking waves of 13 to 18 ft expected.\n\n* WHERE...The Pacific Coast.\n\n* WHEN...For the Coastal Flood Advisory, until 3 PM PST\nSaturday. For the Beach Hazards Statement, through late\nWednesday night.\n\n* IMPACTS...High tides will result in flooding of low-lying\ninfrastructure, isolated road closures, and coastal erosion.\nRising tides will bring water and waves farther up the beach\nthan normal, restricting escape from beaches and coastal\nareas. Waves can sweep across the shoreline without warning,\npulling people into the sea from beaches, jetties, and rocks.\n\n* ADDITIONAL DETAILS...At the San Francisco tidal gauge, high\ntide is expected to be 1.8 ft above normal (7.6 ft MLLW) at\n8:56 AM Tuesday, 1.9 ft above normal (7.7 ft MLLW) at 9:46 AM\nWednesday, 2.4 ft above normal (8.2 ft MLLW) at 10:37 AM\nThursday, 2.4 ft above normal (8.2 ft MLLW) at 11:30 AM\nFriday, 2.5 ft above normal (8.3 ft MLLW) at 12:24 PM\nSaturday, 1.3 ft above normal (7.1 ft MLLW) at 1:20 pm Sunday,\nand 1.2 ft above normal (7.0 ft MLLW) at 2:20 pm Monday. These\npredictions include between 1 and 1.5 ft of surge that will\nenhance the astronomical tide and flooding threat. High tide\nvaries up to 90 minutes earlier or later along the Pacific\nCoast and through the San Francisco Bay, respectively. This is\nstill a long range forecast and it will change as we get\ncloser to the event due to pressure, storm track, wind, etc.",
-        "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.\n\nStay off of jetties, piers, rocks, and other waterside\ninfrastructure. Remain out of the water to avoid hazardous surf\nand NEVER turn your back on the ocean. Monitor local weather,\nsurf and tide forecasts at www.weather.gov/mtr.",
         "sender_name": "NWS San Francisco CA"
       }
     ]
@@ -2013,27 +1998,12 @@
     "prediction_mode": "hilo-derived",
     "curve_source": "derived_from_noaa_hilo",
     "range": {
-      "start": "2026-12-21",
-      "end": "2026-12-27"
+      "start": "2026-12-22",
+      "end": "2026-12-28"
     },
-    "generated_at_utc": "2026-12-21T22:06:06+00:00",
-    "generated_at_local": "2026-12-21T14:06:06-08:00",
+    "generated_at_utc": "2026-12-22T12:44:18+00:00",
+    "generated_at_local": "2026-12-22T04:44:18-08:00",
     "hilo": [
-      {
-        "t": "2026-12-20 06:18",
-        "v": 5.842,
-        "type": "H"
-      },
-      {
-        "t": "2026-12-20 13:47",
-        "v": -0.207,
-        "type": "L"
-      },
-      {
-        "t": "2026-12-20 20:30",
-        "v": 3.318,
-        "type": "H"
-      },
       {
         "t": "2026-12-21 00:21",
         "v": 2.548,
@@ -2188,201 +2158,29 @@
         "t": "2026-12-28 19:59",
         "v": -0.205,
         "type": "L"
+      },
+      {
+        "t": "2026-12-29 03:03",
+        "v": 4.666,
+        "type": "H"
+      },
+      {
+        "t": "2026-12-29 08:47",
+        "v": 2.143,
+        "type": "L"
+      },
+      {
+        "t": "2026-12-29 14:14",
+        "v": 4.029,
+        "type": "H"
+      },
+      {
+        "t": "2026-12-29 20:44",
+        "v": 0.514,
+        "type": "L"
       }
     ],
     "curve": [
-      {
-        "t": "2026-12-21 00:00",
-        "v": 2.564
-      },
-      {
-        "t": "2026-12-21 00:30",
-        "v": 2.553
-      },
-      {
-        "t": "2026-12-21 01:00",
-        "v": 2.635
-      },
-      {
-        "t": "2026-12-21 01:30",
-        "v": 2.816
-      },
-      {
-        "t": "2026-12-21 02:00",
-        "v": 3.086
-      },
-      {
-        "t": "2026-12-21 02:30",
-        "v": 3.429
-      },
-      {
-        "t": "2026-12-21 03:00",
-        "v": 3.826
-      },
-      {
-        "t": "2026-12-21 03:30",
-        "v": 4.255
-      },
-      {
-        "t": "2026-12-21 04:00",
-        "v": 4.693
-      },
-      {
-        "t": "2026-12-21 04:30",
-        "v": 5.114
-      },
-      {
-        "t": "2026-12-21 05:00",
-        "v": 5.496
-      },
-      {
-        "t": "2026-12-21 05:30",
-        "v": 5.816
-      },
-      {
-        "t": "2026-12-21 06:00",
-        "v": 6.058
-      },
-      {
-        "t": "2026-12-21 06:30",
-        "v": 6.207
-      },
-      {
-        "t": "2026-12-21 07:00",
-        "v": 6.255
-      },
-      {
-        "t": "2026-12-21 07:30",
-        "v": 6.174
-      },
-      {
-        "t": "2026-12-21 08:00",
-        "v": 5.943
-      },
-      {
-        "t": "2026-12-21 08:30",
-        "v": 5.574
-      },
-      {
-        "t": "2026-12-21 09:00",
-        "v": 5.082
-      },
-      {
-        "t": "2026-12-21 09:30",
-        "v": 4.487
-      },
-      {
-        "t": "2026-12-21 10:00",
-        "v": 3.815
-      },
-      {
-        "t": "2026-12-21 10:30",
-        "v": 3.095
-      },
-      {
-        "t": "2026-12-21 11:00",
-        "v": 2.358
-      },
-      {
-        "t": "2026-12-21 11:30",
-        "v": 1.635
-      },
-      {
-        "t": "2026-12-21 12:00",
-        "v": 0.957
-      },
-      {
-        "t": "2026-12-21 12:30",
-        "v": 0.354
-      },
-      {
-        "t": "2026-12-21 13:00",
-        "v": -0.15
-      },
-      {
-        "t": "2026-12-21 13:30",
-        "v": -0.533
-      },
-      {
-        "t": "2026-12-21 14:00",
-        "v": -0.777
-      },
-      {
-        "t": "2026-12-21 14:30",
-        "v": -0.874
-      },
-      {
-        "t": "2026-12-21 15:00",
-        "v": -0.832
-      },
-      {
-        "t": "2026-12-21 15:30",
-        "v": -0.68
-      },
-      {
-        "t": "2026-12-21 16:00",
-        "v": -0.423
-      },
-      {
-        "t": "2026-12-21 16:30",
-        "v": -0.077
-      },
-      {
-        "t": "2026-12-21 17:00",
-        "v": 0.341
-      },
-      {
-        "t": "2026-12-21 17:30",
-        "v": 0.81
-      },
-      {
-        "t": "2026-12-21 18:00",
-        "v": 1.306
-      },
-      {
-        "t": "2026-12-21 18:30",
-        "v": 1.802
-      },
-      {
-        "t": "2026-12-21 19:00",
-        "v": 2.274
-      },
-      {
-        "t": "2026-12-21 19:30",
-        "v": 2.696
-      },
-      {
-        "t": "2026-12-21 20:00",
-        "v": 3.048
-      },
-      {
-        "t": "2026-12-21 20:30",
-        "v": 3.311
-      },
-      {
-        "t": "2026-12-21 21:00",
-        "v": 3.471
-      },
-      {
-        "t": "2026-12-21 21:30",
-        "v": 3.52
-      },
-      {
-        "t": "2026-12-21 22:00",
-        "v": 3.481
-      },
-      {
-        "t": "2026-12-21 22:30",
-        "v": 3.38
-      },
-      {
-        "t": "2026-12-21 23:00",
-        "v": 3.235
-      },
-      {
-        "t": "2026-12-21 23:30",
-        "v": 3.07
-      },
       {
         "t": "2026-12-22 00:00",
         "v": 2.916
@@ -2574,6 +2372,198 @@
       {
         "t": "2026-12-22 23:30",
         "v": 3.493
+      },
+      {
+        "t": "2026-12-23 00:00",
+        "v": 3.326
+      },
+      {
+        "t": "2026-12-23 00:30",
+        "v": 3.144
+      },
+      {
+        "t": "2026-12-23 01:00",
+        "v": 2.981
+      },
+      {
+        "t": "2026-12-23 01:30",
+        "v": 2.863
+      },
+      {
+        "t": "2026-12-23 02:00",
+        "v": 2.811
+      },
+      {
+        "t": "2026-12-23 02:30",
+        "v": 2.847
+      },
+      {
+        "t": "2026-12-23 03:00",
+        "v": 2.998
+      },
+      {
+        "t": "2026-12-23 03:30",
+        "v": 3.257
+      },
+      {
+        "t": "2026-12-23 04:00",
+        "v": 3.606
+      },
+      {
+        "t": "2026-12-23 04:30",
+        "v": 4.027
+      },
+      {
+        "t": "2026-12-23 05:00",
+        "v": 4.494
+      },
+      {
+        "t": "2026-12-23 05:30",
+        "v": 4.979
+      },
+      {
+        "t": "2026-12-23 06:00",
+        "v": 5.453
+      },
+      {
+        "t": "2026-12-23 06:30",
+        "v": 5.888
+      },
+      {
+        "t": "2026-12-23 07:00",
+        "v": 6.259
+      },
+      {
+        "t": "2026-12-23 07:30",
+        "v": 6.544
+      },
+      {
+        "t": "2026-12-23 08:00",
+        "v": 6.725
+      },
+      {
+        "t": "2026-12-23 08:30",
+        "v": 6.792
+      },
+      {
+        "t": "2026-12-23 09:00",
+        "v": 6.713
+      },
+      {
+        "t": "2026-12-23 09:30",
+        "v": 6.457
+      },
+      {
+        "t": "2026-12-23 10:00",
+        "v": 6.034
+      },
+      {
+        "t": "2026-12-23 10:30",
+        "v": 5.463
+      },
+      {
+        "t": "2026-12-23 11:00",
+        "v": 4.767
+      },
+      {
+        "t": "2026-12-23 11:30",
+        "v": 3.976
+      },
+      {
+        "t": "2026-12-23 12:00",
+        "v": 3.124
+      },
+      {
+        "t": "2026-12-23 12:30",
+        "v": 2.247
+      },
+      {
+        "t": "2026-12-23 13:00",
+        "v": 1.383
+      },
+      {
+        "t": "2026-12-23 13:30",
+        "v": 0.568
+      },
+      {
+        "t": "2026-12-23 14:00",
+        "v": -0.163
+      },
+      {
+        "t": "2026-12-23 14:30",
+        "v": -0.779
+      },
+      {
+        "t": "2026-12-23 15:00",
+        "v": -1.254
+      },
+      {
+        "t": "2026-12-23 15:30",
+        "v": -1.567
+      },
+      {
+        "t": "2026-12-23 16:00",
+        "v": -1.706
+      },
+      {
+        "t": "2026-12-23 16:30",
+        "v": -1.675
+      },
+      {
+        "t": "2026-12-23 17:00",
+        "v": -1.506
+      },
+      {
+        "t": "2026-12-23 17:30",
+        "v": -1.209
+      },
+      {
+        "t": "2026-12-23 18:00",
+        "v": -0.799
+      },
+      {
+        "t": "2026-12-23 18:30",
+        "v": -0.296
+      },
+      {
+        "t": "2026-12-23 19:00",
+        "v": 0.274
+      },
+      {
+        "t": "2026-12-23 19:30",
+        "v": 0.883
+      },
+      {
+        "t": "2026-12-23 20:00",
+        "v": 1.501
+      },
+      {
+        "t": "2026-12-23 20:30",
+        "v": 2.095
+      },
+      {
+        "t": "2026-12-23 21:00",
+        "v": 2.637
+      },
+      {
+        "t": "2026-12-23 21:30",
+        "v": 3.1
+      },
+      {
+        "t": "2026-12-23 22:00",
+        "v": 3.46
+      },
+      {
+        "t": "2026-12-23 22:30",
+        "v": 3.698
+      },
+      {
+        "t": "2026-12-23 23:00",
+        "v": 3.804
+      },
+      {
+        "t": "2026-12-23 23:30",
+        "v": 3.787
       }
     ]
   },
