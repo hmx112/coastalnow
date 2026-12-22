@@ -2,12 +2,12 @@
   "schema_version": 1,
   "location": "galveston",
   "timezone": "America/Chicago",
-  "generated_at_utc": "2026-12-22T20:29:07+00:00",
+  "generated_at_utc": "2026-12-22T22:24:34+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-22T20:29:07+00:00"
+      "fetched_at_utc": "2026-12-22T22:24:34+00:00"
     },
     "forecast": {
       "source": "NWS",
@@ -1908,18 +1908,48 @@
     "status": "ok",
     "items": [
       {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.298a64b750904955cd30ae006546fe83daaaa83f.003.1",
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.40a250e01a2f0ee10cadc4e562790a35383b6c53.001.1",
+        "event": "Tornado Watch",
+        "severity": "Extreme",
+        "certainty": "Possible",
+        "urgency": "Future",
+        "effective": "2026-12-22T14:38:00-06:00",
+        "onset": "2026-12-22T14:38:00-06:00",
+        "expires": "2026-12-22T21:00:00-06:00",
+        "ends": "2026-12-22T21:00:00-06:00",
+        "headline": "Tornado Watch issued December 22 at 2:38PM CST until December 22 at 9:00PM CST by NWS Houston/Galveston TX",
+        "description": "The National Weather Service has issued Tornado Watch 732 in\neffect until 9 PM CST this evening for the following areas\n\nIn Texas this watch includes 16 counties\n\nIn southeast Texas\n\nAustin                Brazoria              Chambers\nColorado              Fort Bend             Galveston\nGrimes                Harris                Liberty\nMontgomery            Polk                  San Jacinto\nWalker                Waller                Washington\nWharton\n\nThis includes the cities of Alvin, Anahuac, Angleton, Bellville,\nBrenham, Brookshire, Cleveland, Clute, Coldspring, Columbus,\nConroe, Corrigan, Dayton, Dickinson, Eagle Lake, El Campo,\nFirst Colony, Freeport, Friendswood, Galveston, Hempstead,\nHouston, Huntsville, Lake Jackson, League City, Liberty,\nLivingston, Mission Bend, Missouri City, Mont Belvieu, Navasota,\nOld River-Winfree, Pearland, Pecan Grove, Prairie View,\nRosenberg, Sealy, Shepherd, Stowell, Sugar Land, Texas City,\nThe Woodlands, Waller, Weimar, Wharton, and Winnie.",
+        "instruction": "",
+        "sender_name": "NWS Houston/Galveston TX"
+      },
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4ab9bc1a3441fcb33b93cd51a97db1f9c6c81f04.001.1",
         "event": "Small Craft Advisory",
         "severity": "Minor",
         "certainty": "Likely",
         "urgency": "Expected",
-        "effective": "2026-12-22T02:13:00-06:00",
+        "effective": "2026-12-22T15:21:00-06:00",
         "onset": "2026-12-23T00:00:00-06:00",
-        "expires": "2026-12-22T10:15:00-06:00",
+        "expires": "2026-12-22T23:30:00-06:00",
         "ends": "2026-12-24T06:00:00-06:00",
-        "headline": "Small Craft Advisory issued December 22 at 2:13AM CST until December 24 at 6:00AM CST by NWS Houston/Galveston TX",
-        "description": "* WHAT...South winds then northwest winds 15 to 25 kt with gusts\nup to 30 kt and rough waters.\n\n* WHERE...Coastal waters from Freeport to Matagorda Ship Channel\nTX out 20 NM and Coastal waters from High Island to Freeport\nTX out 20 NM.\n\n* WHEN...From midnight tonight to 6 AM CST Thursday.\n\n* IMPACTS...Conditions will be hazardous to small craft.",
+        "headline": "Small Craft Advisory issued December 22 at 3:21PM CST until December 24 at 6:00AM CST by NWS Houston/Galveston TX",
+        "description": "* WHAT...Winds shifting to the northwest winds 20 to 30 kt with\nhigher gusts. Seas building to 4 to 7 ft.\n\n* WHERE...Portions of Gulf of America.\n\n* WHEN...From midnight tonight to 6 AM CST Thursday.\n\n* IMPACTS...Conditions will be hazardous to small craft.",
         "instruction": "Inexperienced mariners, especially those operating smaller\nvessels, should avoid navigating in hazardous conditions.",
+        "sender_name": "NWS Houston/Galveston TX"
+      },
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.40a250e01a2f0ee10cadc4e562790a35383b6c53.002.1",
+        "event": "Tornado Watch",
+        "severity": "Extreme",
+        "certainty": "Possible",
+        "urgency": "Future",
+        "effective": "2026-12-22T14:38:00-06:00",
+        "onset": "2026-12-22T14:38:00-06:00",
+        "expires": "2026-12-22T21:00:00-06:00",
+        "ends": "2026-12-22T21:00:00-06:00",
+        "headline": "Tornado Watch issued December 22 at 2:38PM CST until December 22 at 9:00PM CST by NWS Houston/Galveston TX",
+        "description": "The National Weather Service has issued Tornado Watch 732 in\neffect until 9 PM CST this evening for the following areas\n\nThis watch includes the following adjacent coastal waters\n\nGalveston Bay\nCoastal waters from High Island to Freeport TX out 20 NM",
+        "instruction": "",
         "sender_name": "NWS Houston/Galveston TX"
       }
     ]
@@ -2507,5 +2537,5 @@
       "grid_y": 72
     }
   },
-  "refresh_state": "live"
+  "refresh_state": "alerts-only"
 }

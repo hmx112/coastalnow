@@ -3,8 +3,8 @@
   "activity": "fishing",
   "location": "galveston",
   "scorer_version": "fishing-v1",
-  "generated_at_utc": "2026-12-22T20:29:07+00:00",
-  "input_snapshot_generated_at_utc": "2026-12-22T20:29:07+00:00",
+  "generated_at_utc": "2026-12-22T22:24:34+00:00",
+  "input_snapshot_generated_at_utc": "2026-12-22T22:24:34+00:00",
   "freshness": {
     "alerts": "fresh",
     "forecast": "fresh",
@@ -12,19 +12,14 @@
     "high_medium_eligible": true
   },
   "today": {
-    "status": "Limited",
-    "score": 81.6,
-    "rating": "Good",
-    "confidence": "Limited",
-    "best_window": {
-      "start": "2026-12-22T21:00:00-06:00",
-      "end": "2026-12-23T00:00:00-06:00"
-    },
+    "status": "NOT RECOMMENDED",
+    "score": null,
+    "rating": null,
+    "confidence": "Unavailable",
+    "best_window": null,
     "ranking_eligible": false,
     "reasons": [
-      "favorable-tide-movement",
-      "light-wind",
-      "manageable-sea-state"
+      "tornado-watch"
     ]
   },
   "tomorrow": {
@@ -48,57 +43,6 @@
   "hourly": {
     "today": [
       {
-        "time": "2026-12-22T14:00:00-06:00",
-        "components": {
-          "tide": 54.1,
-          "wind": 100,
-          "wave": 100,
-          "weather": 75,
-          "time_of_day": 85,
-          "solunar": 68.7,
-          "water_temperature": null
-        },
-        "raw_quality_score": 76.9,
-        "final_score": 76.9,
-        "hard_stop": false,
-        "safety_status": "normal",
-        "safety_cap": 100.0,
-        "safety_penalty": 0,
-        "confidence": "Limited",
-        "available": true,
-        "ranking_eligible": false,
-        "reasons": [
-          "light-wind",
-          "manageable-sea-state"
-        ]
-      },
-      {
-        "time": "2026-12-22T15:00:00-06:00",
-        "components": {
-          "tide": 20.1,
-          "wind": 100,
-          "wave": 100,
-          "weather": 30,
-          "time_of_day": 85,
-          "solunar": 68.7,
-          "water_temperature": null
-        },
-        "raw_quality_score": 60.0,
-        "final_score": 60.0,
-        "hard_stop": false,
-        "safety_status": "normal",
-        "safety_cap": 100.0,
-        "safety_penalty": 0,
-        "confidence": "Limited",
-        "available": true,
-        "ranking_eligible": false,
-        "reasons": [
-          "light-wind",
-          "manageable-sea-state",
-          "wet-weather"
-        ]
-      },
-      {
         "time": "2026-12-22T16:00:00-06:00",
         "components": {
           "tide": 8.6,
@@ -110,9 +54,9 @@
           "water_temperature": null
         },
         "raw_quality_score": 54.0,
-        "final_score": 54.0,
-        "hard_stop": false,
-        "safety_status": "normal",
+        "final_score": null,
+        "hard_stop": true,
+        "safety_status": "NOT RECOMMENDED",
         "safety_cap": 100.0,
         "safety_penalty": 0,
         "confidence": "Limited",
@@ -121,7 +65,9 @@
         "reasons": [
           "light-wind",
           "manageable-sea-state",
-          "wet-weather"
+          "wet-weather",
+          "tornado-watch",
+          "tornado-watch"
         ]
       },
       {
@@ -136,9 +82,9 @@
           "water_temperature": null
         },
         "raw_quality_score": 59.7,
-        "final_score": 39.0,
-        "hard_stop": false,
-        "safety_status": "normal",
+        "final_score": null,
+        "hard_stop": true,
+        "safety_status": "NOT RECOMMENDED",
         "safety_cap": 39.0,
         "safety_penalty": 0,
         "confidence": "Limited",
@@ -148,6 +94,8 @@
           "light-wind",
           "manageable-sea-state",
           "wet-weather",
+          "tornado-watch",
+          "tornado-watch",
           "forecast-thunder-cap"
         ]
       },
@@ -163,9 +111,9 @@
           "water_temperature": null
         },
         "raw_quality_score": 68.1,
-        "final_score": 39.0,
-        "hard_stop": false,
-        "safety_status": "normal",
+        "final_score": null,
+        "hard_stop": true,
+        "safety_status": "NOT RECOMMENDED",
         "safety_cap": 39.0,
         "safety_penalty": 0,
         "confidence": "Limited",
@@ -175,6 +123,8 @@
           "light-wind",
           "manageable-sea-state",
           "wet-weather",
+          "tornado-watch",
+          "tornado-watch",
           "forecast-thunder-cap"
         ]
       },
@@ -190,9 +140,9 @@
           "water_temperature": null
         },
         "raw_quality_score": 76.4,
-        "final_score": 76.4,
-        "hard_stop": false,
-        "safety_status": "normal",
+        "final_score": null,
+        "hard_stop": true,
+        "safety_status": "NOT RECOMMENDED",
         "safety_cap": 100.0,
         "safety_penalty": 0,
         "confidence": "Limited",
@@ -200,7 +150,9 @@
         "ranking_eligible": false,
         "reasons": [
           "light-wind",
-          "manageable-sea-state"
+          "manageable-sea-state",
+          "tornado-watch",
+          "tornado-watch"
         ]
       },
       {
@@ -215,9 +167,9 @@
           "water_temperature": null
         },
         "raw_quality_score": 80.6,
-        "final_score": 80.6,
-        "hard_stop": false,
-        "safety_status": "normal",
+        "final_score": null,
+        "hard_stop": true,
+        "safety_status": "NOT RECOMMENDED",
         "safety_cap": 100.0,
         "safety_penalty": 0,
         "confidence": "Limited",
@@ -225,7 +177,9 @@
         "ranking_eligible": false,
         "reasons": [
           "light-wind",
-          "manageable-sea-state"
+          "manageable-sea-state",
+          "tornado-watch",
+          "tornado-watch"
         ]
       },
       {
@@ -240,9 +194,9 @@
           "water_temperature": null
         },
         "raw_quality_score": 80.2,
-        "final_score": 80.2,
-        "hard_stop": false,
-        "safety_status": "normal",
+        "final_score": null,
+        "hard_stop": true,
+        "safety_status": "NOT RECOMMENDED",
         "safety_cap": 100.0,
         "safety_penalty": 0,
         "confidence": "Limited",
@@ -251,7 +205,9 @@
         "reasons": [
           "favorable-tide-movement",
           "light-wind",
-          "manageable-sea-state"
+          "manageable-sea-state",
+          "tornado-watch",
+          "tornado-watch"
         ]
       },
       {
