@@ -2,71 +2,35 @@
   "schema_version": 1,
   "location": "destin",
   "timezone": "America/Chicago",
-  "generated_at_utc": "2026-12-23T10:48:48+00:00",
+  "generated_at_utc": "2026-12-23T12:26:08+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-23T10:48:48+00:00"
+      "fetched_at_utc": "2026-12-23T12:26:08+00:00"
     },
     "forecast": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-23T10:32:17+00:00"
+      "fetched_at_utc": "2026-12-23T12:26:08+00:00"
     },
     "marine": {
       "source": "NWS forecastGridData",
       "status": "ok",
-      "fetched_at_utc": "2026-12-23T10:32:17+00:00"
+      "fetched_at_utc": "2026-12-23T12:26:08+00:00"
     },
     "tide": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-22T20:26:57+00:00"
+      "fetched_at_utc": "2026-12-23T12:22:22+00:00"
     },
     "water_temperature": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "unavailable",
-      "fetched_at_utc": "2026-12-23T10:32:17+00:00"
+      "fetched_at_utc": "2026-12-23T12:26:08+00:00"
     }
   },
   "hourly": [
-    {
-      "time": "2026-12-23T03:00:00-06:00",
-      "wind_mph": 15.0,
-      "gust_mph": 21.865,
-      "wind_direction_deg": 180.0,
-      "precip_probability_pct": 95.0,
-      "air_temperature_f": 67.0,
-      "wave_height_ft": 5.0,
-      "wave_period_s": 7.0,
-      "water_temperature_f": null,
-      "condition_text": "Patchy Fog"
-    },
-    {
-      "time": "2026-12-23T04:00:00-06:00",
-      "wind_mph": 15.0,
-      "gust_mph": 23.016,
-      "wind_direction_deg": 180.0,
-      "precip_probability_pct": 95.0,
-      "air_temperature_f": 68.0,
-      "wave_height_ft": 4.0,
-      "wave_period_s": 6.0,
-      "water_temperature_f": null,
-      "condition_text": "Patchy Fog"
-    },
-    {
-      "time": "2026-12-23T05:00:00-06:00",
-      "wind_mph": 15.0,
-      "gust_mph": 24.166,
-      "wind_direction_deg": 180.0,
-      "precip_probability_pct": 95.0,
-      "air_temperature_f": 68.0,
-      "wave_height_ft": 4.0,
-      "wave_period_s": 6.0,
-      "water_temperature_f": null,
-      "condition_text": "Patchy Fog"
-    },
     {
       "time": "2026-12-23T06:00:00-06:00",
       "wind_mph": 15.0,
@@ -85,7 +49,7 @@
       "gust_mph": 24.166,
       "wind_direction_deg": 180.0,
       "precip_probability_pct": 87.0,
-      "air_temperature_f": 68.0,
+      "air_temperature_f": 69.0,
       "wave_height_ft": 4.0,
       "wave_period_s": 6.0,
       "water_temperature_f": null,
@@ -109,7 +73,7 @@
       "gust_mph": 24.166,
       "wind_direction_deg": 180.0,
       "precip_probability_pct": 71.0,
-      "air_temperature_f": 69.0,
+      "air_temperature_f": 70.0,
       "wave_height_ft": 5.0,
       "wave_period_s": 6.0,
       "water_temperature_f": null,
@@ -1902,11 +1866,77 @@
       "wave_period_s": 3.0,
       "water_temperature_f": null,
       "condition_text": "Sunny"
+    },
+    {
+      "time": "2026-12-29T15:00:00-06:00",
+      "wind_mph": 5.0,
+      "gust_mph": 11.508,
+      "wind_direction_deg": 0.0,
+      "precip_probability_pct": 3.0,
+      "air_temperature_f": 56.0,
+      "wave_height_ft": 1.0,
+      "wave_period_s": 3.0,
+      "water_temperature_f": null,
+      "condition_text": "Sunny"
+    },
+    {
+      "time": "2026-12-29T16:00:00-06:00",
+      "wind_mph": 5.0,
+      "gust_mph": 11.508,
+      "wind_direction_deg": 0.0,
+      "precip_probability_pct": 3.0,
+      "air_temperature_f": 56.0,
+      "wave_height_ft": 1.0,
+      "wave_period_s": 3.0,
+      "water_temperature_f": null,
+      "condition_text": "Sunny"
+    },
+    {
+      "time": "2026-12-29T17:00:00-06:00",
+      "wind_mph": 5.0,
+      "gust_mph": 11.508,
+      "wind_direction_deg": 0.0,
+      "precip_probability_pct": 3.0,
+      "air_temperature_f": 54.0,
+      "wave_height_ft": 1.0,
+      "wave_period_s": 3.0,
+      "water_temperature_f": null,
+      "condition_text": "Sunny"
     }
   ],
   "alerts": {
     "status": "ok",
     "items": [
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.135fb42266d0cc7140fd3bfd93fee7249ccea766.002.1",
+        "event": "Special Marine Warning",
+        "severity": "Severe",
+        "certainty": "Likely",
+        "urgency": "Immediate",
+        "effective": "2026-12-23T06:07:00-06:00",
+        "onset": "2026-12-23T06:07:00-06:00",
+        "expires": "2026-12-23T06:45:00-06:00",
+        "ends": "2026-12-23T06:45:00-06:00",
+        "headline": "Special Marine Warning issued December 23 at 6:07AM CST until December 23 at 6:45AM CST by NWS Mobile AL",
+        "description": "For the following areas...\nWestern Choctawhatchee Bay...\nEastern Choctawhatchee Bay...\nCoastal waters from Okaloosa-Walton County Line to Pensacola FL out\n20 NM...\n\nAt 607 AM CST, a severe thunderstorm capable of producing waterspouts\nwas located 6 NM southeast of Fort Walton Liberty Ship Reef, or 9 NM\nsouth of Destin, moving northeast at 35 knots.\n\nHAZARD...Waterspouts and wind gusts to 34 knots.\n\nSOURCE...Radar indicated.\n\nIMPACT...Waterspouts can easily overturn boats and create locally\nhazardous seas. Small craft could be damaged in briefly\nhigher winds and suddenly higher waves.\n\nLocations impacted include...\nEast Pass At Destin, Destin, Fort Walton Liberty Ship Reef, East\nChoctawhatchee Bay and Highway 331 Bridge.",
+        "instruction": "Move to safe harbor until hazardous weather passes.\n\nFrequent lightning is occurring with this storm. If caught on the\nopen water stay below deck if possible, keep away from ungrounded\nmetal objects.\n\nThunderstorms can produce sudden waterspouts. Waterspouts can easily\noverturn boats and create locally hazardous seas. Seek safe harbor\nimmediately.",
+        "sender_name": "NWS Mobile AL"
+      },
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.15f2e4ac20b2290c1833aaf14afd763eda3e3eb8.001.1",
+        "event": "Flash Flood Warning",
+        "severity": "Severe",
+        "certainty": "Likely",
+        "urgency": "Immediate",
+        "effective": "2026-12-23T05:30:00-06:00",
+        "onset": "2026-12-23T05:30:00-06:00",
+        "expires": "2026-12-23T10:30:00-06:00",
+        "ends": "2026-12-23T10:30:00-06:00",
+        "headline": "Flash Flood Warning issued December 23 at 5:30AM CST until December 23 at 10:30AM CST by NWS Mobile AL",
+        "description": "FFWMOB\n\nThe National Weather Service in Mobile has issued a\n\n* Flash Flood Warning for...\nSouthern Okaloosa County in northwestern Florida...\nSoutheastern Santa Rosa County in northwestern Florida...\n\n* Until 1030 AM CST.\n\n* At 530 AM CST, Doppler radar indicated thunderstorms producing\nheavy rain across the warned area. Between 2 and 3 inches of rain\nhave fallen. Additional rainfall amounts of 1 to 3 inches are\npossible in the warned area. Flash flooding is ongoing or expected\nto begin shortly.\n\nHAZARD...Flash flooding caused by thunderstorms.\n\nSOURCE...Radar indicated.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nWright, Fort Walton Beach, Niceville, Destin, Eglin AFB,\nValparaiso, Mary Esther, Ocean City, Lake Lorraine, Shalimar, Cinco\nBayou, Longwood, Eglin Village, Postil, Wynnehaven Beach, Seminole,\nHarper and Holley.",
+        "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pass this information to the National\nWeather Service when you can do so safely.",
+        "sender_name": "NWS Mobile AL"
+      },
       {
         "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9349f27171fec047a8d96406251c37e59c4de271.001.1",
         "event": "High Surf Advisory",
@@ -1953,36 +1983,6 @@
         "sender_name": "NWS Mobile AL"
       },
       {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.572567f2d70ea096f05c6ffb26c030a7324d874b.001.1",
-        "event": "Tornado Watch",
-        "severity": "Extreme",
-        "certainty": "Possible",
-        "urgency": "Future",
-        "effective": "2026-12-22T22:35:00-06:00",
-        "onset": "2026-12-22T22:35:00-06:00",
-        "expires": "2026-12-23T06:00:00-06:00",
-        "ends": "2026-12-23T06:00:00-06:00",
-        "headline": "Tornado Watch issued December 22 at 10:35PM CST until December 23 at 6:00AM CST by NWS Mobile AL",
-        "description": "THE NATIONAL WEATHER SERVICE HAS ISSUED TORNADO WATCH 736 IN\nEFFECT UNTIL 6 AM CST WEDNESDAY FOR THE FOLLOWING AREAS\n\nIN ALABAMA THIS WATCH INCLUDES 8 COUNTIES\n\nIN SOUTH CENTRAL ALABAMA\n\nCONECUH               COVINGTON             ESCAMBIA\nMONROE\n\nIN SOUTHWEST ALABAMA\n\nBALDWIN               CLARKE                MOBILE\nWASHINGTON\n\nIN FLORIDA THIS WATCH INCLUDES 3 COUNTIES\n\nIN NORTHWEST FLORIDA\n\nESCAMBIA              OKALOOSA              SANTA ROSA\n\nIN MISSISSIPPI THIS WATCH INCLUDES 5 COUNTIES\n\nIN SOUTHEAST MISSISSIPPI\n\nGEORGE                GREENE                PERRY\nSTONE                 WAYNE\n\nTHIS INCLUDES THE CITIES OF ANDALUSIA, ATMORE, BAKER,\nBAY MINETTE, BEAUMONT, BRENT, BREWTON, CLARA, CRESTVIEW, DAPHNE,\nDEER PARK, DESTIN, DOWNTOWN MOBILE, EAST BREWTON, EGLIN AFB,\nENSLEY, EVERGREEN, FAIRHOPE, FERRY PASS, FOLEY, GROVE HILL,\nGULF BREEZE, I10 AND I65, I65 AND AL 21, I65 AND AL 225,\nI65 AND CR 1, I65 AND US 84, JACKSON, LEAKESVILLE, LEROY,\nLILLIAN, LUCEDALE, MCCULLOUGH, MCHENRY, MCLAIN, MIDTOWN MOBILE,\nMILTON, MONROEVILLE, MYRTLE GROVE, NAVARRE, NEW AUGUSTA,\nNICEVILLE, OPP, ORIOLE BEACH, PACE, PENSACOLA, PERKINSTON,\nPETERMAN, RICHTON, SAINT STEPHENS, STOCKTON, THOMASVILLE,\nVALPARAISO, WAGARVILLE, WARRINGTON, WAYNESBORO, WEST PENSACOLA,\nWHATLEY, WIGGINS, AND WRIGHT.",
-        "instruction": "",
-        "sender_name": "NWS Mobile AL"
-      },
-      {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e7bf6638692a29e22c30e92189b979097ec2fe08.001.1",
-        "event": "Special Marine Warning",
-        "severity": "Severe",
-        "certainty": "Likely",
-        "urgency": "Immediate",
-        "effective": "2026-12-23T03:56:00-06:00",
-        "onset": "2026-12-23T03:56:00-06:00",
-        "expires": "2026-12-23T05:30:00-06:00",
-        "ends": "2026-12-23T05:30:00-06:00",
-        "headline": "Special Marine Warning issued December 23 at 3:56AM CST until December 23 at 5:30AM CST by NWS Mobile AL",
-        "description": "SMWMOB\n\nThe National Weather Service in Mobile has issued a\n\n* Special Marine Warning for...\nCoastal waters from Pensacola FL to Pascagoula MS out 20 NM...\nCoastal waters from Okaloosa-Walton County Line to Pensacola FL out\n20 NM...\nWaters from Pensacola FL to Pascagoula MS from 20 to 60 NM...\nWaters from Okaloosa-Walton County Line to Pensacola FL from 20 to\n60 NM...\n\n* Until 530 AM CST.\n\n* At 356 AM CST, a severe thunderstorm capable of producing\nwaterspouts was located 12 NM southwest of Oriskany Reef, or 24 NM\nsouth of Pensacola Pass, moving east at 40 knots.\n\nHAZARD...Waterspouts and wind gusts to 34 knots.\n\nSOURCE...Radar indicated.\n\nIMPACT...Waterspouts can easily overturn boats and create locally\nhazardous seas. Small craft could be damaged in briefly\nhigher winds and suddenly higher waves.\n\n* Locations impacted include...\nOriskany Reef, Okaloosa Deep Water Reef, Fort Walton Liberty Ship\nReef, Okaloosa Pier and East Pass At Destin.",
-        "instruction": "Move to safe harbor until hazardous weather passes.\n\nFrequent lightning is occurring with this storm. If caught on the\nopen water stay below deck if possible, keep away from ungrounded\nmetal objects.\n\nThunderstorms can produce sudden waterspouts. Waterspouts can easily\noverturn boats and create locally hazardous seas. Seek safe harbor\nimmediately.",
-        "sender_name": "NWS Mobile AL"
-      },
-      {
         "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ff3f1ed54f6f75e9ccd93f37f22bb851843cb28b.002.2",
         "event": "Gale Warning",
         "severity": "Moderate",
@@ -2026,21 +2026,6 @@
         "description": "* WHAT...For the first Small Craft Advisory, south winds 20 kt\nwith gusts up to 25 kt and seas 5 to 6 ft. For the Gale Warning,\nsouth winds 20 to 30 kt with gusts up to 40 kt and seas 6 to 10\nft expected. For the second Small Craft Advisory, northwest\nwinds 20 kt with gusts up to 30 kt and seas 6 to 9 ft expected.\n\n* WHERE...Coastal waters from Okaloosa-Walton County Line to\nPensacola FL out 20 NM.\n\n* WHEN...For the first Small Craft Advisory, until 9 AM CST this\nmorning. For the Gale Warning, from 9 AM this morning to 6 PM\nCST this evening. For the second Small Craft Advisory, from 6\nPM this evening to 9 AM CST Thursday.\n\n* IMPACTS...Strong winds will cause hazardous seas which could\ncapsize or damage vessels and reduce visibility.",
         "instruction": "Mariners should alter plans to avoid these hazardous conditions.\nRemain in port, seek safe harbor, alter course, and/or secure the\nvessel for hazardous conditions.",
         "sender_name": "NWS Mobile AL"
-      },
-      {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.572567f2d70ea096f05c6ffb26c030a7324d874b.002.1",
-        "event": "Tornado Watch",
-        "severity": "Extreme",
-        "certainty": "Possible",
-        "urgency": "Future",
-        "effective": "2026-12-22T22:35:00-06:00",
-        "onset": "2026-12-22T22:35:00-06:00",
-        "expires": "2026-12-23T06:00:00-06:00",
-        "ends": "2026-12-23T06:00:00-06:00",
-        "headline": "Tornado Watch issued December 22 at 10:35PM CST until December 23 at 6:00AM CST by NWS Mobile AL",
-        "description": "THE NATIONAL WEATHER SERVICE HAS ISSUED TORNADO WATCH 736 IN\nEFFECT UNTIL 6 AM CST WEDNESDAY FOR THE FOLLOWING AREAS\n\nTHIS WATCH INCLUDES THE FOLLOWING ADJACENT COASTAL WATERS\n\nNORTH MOBILE BAY      SOUTH MOBILE BAY      MISSISSIPPI SOUND\nPERDIDO BAY AREA\nPENSACOLA BAY AREA INCLUDING SANTA ROSA SOUND\nWESTERN CHOCTAWHATCHEE BAY\nEASTERN CHOCTAWHATCHEE BAY\nCOASTAL WATERS FROM PENSACOLA FL TO PASCAGOULA MS OUT 20 NM\nCOASTAL WATERS FROM OKALOOSA-WALTON COUNTY LINE TO PENSACOLA FL\nOUT 20 NM",
-        "instruction": "",
-        "sender_name": "NWS Mobile AL"
       }
     ]
   },
@@ -2073,22 +2058,12 @@
     "prediction_mode": "hilo-derived",
     "curve_source": "derived_from_noaa_hilo",
     "range": {
-      "start": "2026-12-22",
-      "end": "2026-12-28"
+      "start": "2026-12-23",
+      "end": "2026-12-29"
     },
-    "generated_at_utc": "2026-12-22T20:26:57+00:00",
-    "generated_at_local": "2026-12-22T14:26:57-06:00",
+    "generated_at_utc": "2026-12-23T12:22:22+00:00",
+    "generated_at_local": "2026-12-23T06:22:22-06:00",
     "hilo": [
-      {
-        "t": "2026-12-21 06:10",
-        "v": -0.183,
-        "type": "L"
-      },
-      {
-        "t": "2026-12-21 19:47",
-        "v": 0.644,
-        "type": "H"
-      },
       {
         "t": "2026-12-22 07:16",
         "v": -0.233,
@@ -2168,201 +2143,19 @@
         "t": "2026-12-29 19:45",
         "v": 0.156,
         "type": "H"
+      },
+      {
+        "t": "2026-12-30 09:19",
+        "v": 0.033,
+        "type": "L"
+      },
+      {
+        "t": "2026-12-30 17:24",
+        "v": 0.239,
+        "type": "H"
       }
     ],
     "curve": [
-      {
-        "t": "2026-12-22 00:00",
-        "v": 0.383
-      },
-      {
-        "t": "2026-12-22 00:30",
-        "v": 0.327
-      },
-      {
-        "t": "2026-12-22 01:00",
-        "v": 0.268
-      },
-      {
-        "t": "2026-12-22 01:30",
-        "v": 0.208
-      },
-      {
-        "t": "2026-12-22 02:00",
-        "v": 0.149
-      },
-      {
-        "t": "2026-12-22 02:30",
-        "v": 0.09
-      },
-      {
-        "t": "2026-12-22 03:00",
-        "v": 0.033
-      },
-      {
-        "t": "2026-12-22 03:30",
-        "v": -0.02
-      },
-      {
-        "t": "2026-12-22 04:00",
-        "v": -0.069
-      },
-      {
-        "t": "2026-12-22 04:30",
-        "v": -0.113
-      },
-      {
-        "t": "2026-12-22 05:00",
-        "v": -0.151
-      },
-      {
-        "t": "2026-12-22 05:30",
-        "v": -0.183
-      },
-      {
-        "t": "2026-12-22 06:00",
-        "v": -0.207
-      },
-      {
-        "t": "2026-12-22 06:30",
-        "v": -0.223
-      },
-      {
-        "t": "2026-12-22 07:00",
-        "v": -0.232
-      },
-      {
-        "t": "2026-12-22 07:30",
-        "v": -0.232
-      },
-      {
-        "t": "2026-12-22 08:00",
-        "v": -0.226
-      },
-      {
-        "t": "2026-12-22 08:30",
-        "v": -0.214
-      },
-      {
-        "t": "2026-12-22 09:00",
-        "v": -0.195
-      },
-      {
-        "t": "2026-12-22 09:30",
-        "v": -0.171
-      },
-      {
-        "t": "2026-12-22 10:00",
-        "v": -0.141
-      },
-      {
-        "t": "2026-12-22 10:30",
-        "v": -0.107
-      },
-      {
-        "t": "2026-12-22 11:00",
-        "v": -0.067
-      },
-      {
-        "t": "2026-12-22 11:30",
-        "v": -0.024
-      },
-      {
-        "t": "2026-12-22 12:00",
-        "v": 0.023
-      },
-      {
-        "t": "2026-12-22 12:30",
-        "v": 0.073
-      },
-      {
-        "t": "2026-12-22 13:00",
-        "v": 0.125
-      },
-      {
-        "t": "2026-12-22 13:30",
-        "v": 0.179
-      },
-      {
-        "t": "2026-12-22 14:00",
-        "v": 0.233
-      },
-      {
-        "t": "2026-12-22 14:30",
-        "v": 0.287
-      },
-      {
-        "t": "2026-12-22 15:00",
-        "v": 0.341
-      },
-      {
-        "t": "2026-12-22 15:30",
-        "v": 0.392
-      },
-      {
-        "t": "2026-12-22 16:00",
-        "v": 0.442
-      },
-      {
-        "t": "2026-12-22 16:30",
-        "v": 0.489
-      },
-      {
-        "t": "2026-12-22 17:00",
-        "v": 0.533
-      },
-      {
-        "t": "2026-12-22 17:30",
-        "v": 0.572
-      },
-      {
-        "t": "2026-12-22 18:00",
-        "v": 0.606
-      },
-      {
-        "t": "2026-12-22 18:30",
-        "v": 0.636
-      },
-      {
-        "t": "2026-12-22 19:00",
-        "v": 0.66
-      },
-      {
-        "t": "2026-12-22 19:30",
-        "v": 0.678
-      },
-      {
-        "t": "2026-12-22 20:00",
-        "v": 0.691
-      },
-      {
-        "t": "2026-12-22 20:30",
-        "v": 0.696
-      },
-      {
-        "t": "2026-12-22 21:00",
-        "v": 0.696
-      },
-      {
-        "t": "2026-12-22 21:30",
-        "v": 0.686
-      },
-      {
-        "t": "2026-12-22 22:00",
-        "v": 0.668
-      },
-      {
-        "t": "2026-12-22 22:30",
-        "v": 0.642
-      },
-      {
-        "t": "2026-12-22 23:00",
-        "v": 0.608
-      },
-      {
-        "t": "2026-12-22 23:30",
-        "v": 0.567
-      },
       {
         "t": "2026-12-23 00:00",
         "v": 0.519
@@ -2554,6 +2347,198 @@
       {
         "t": "2026-12-23 23:30",
         "v": 0.67
+      },
+      {
+        "t": "2026-12-24 00:00",
+        "v": 0.634
+      },
+      {
+        "t": "2026-12-24 00:30",
+        "v": 0.591
+      },
+      {
+        "t": "2026-12-24 01:00",
+        "v": 0.54
+      },
+      {
+        "t": "2026-12-24 01:30",
+        "v": 0.484
+      },
+      {
+        "t": "2026-12-24 02:00",
+        "v": 0.423
+      },
+      {
+        "t": "2026-12-24 02:30",
+        "v": 0.358
+      },
+      {
+        "t": "2026-12-24 03:00",
+        "v": 0.291
+      },
+      {
+        "t": "2026-12-24 03:30",
+        "v": 0.223
+      },
+      {
+        "t": "2026-12-24 04:00",
+        "v": 0.154
+      },
+      {
+        "t": "2026-12-24 04:30",
+        "v": 0.086
+      },
+      {
+        "t": "2026-12-24 05:00",
+        "v": 0.021
+      },
+      {
+        "t": "2026-12-24 05:30",
+        "v": -0.04
+      },
+      {
+        "t": "2026-12-24 06:00",
+        "v": -0.097
+      },
+      {
+        "t": "2026-12-24 06:30",
+        "v": -0.148
+      },
+      {
+        "t": "2026-12-24 07:00",
+        "v": -0.193
+      },
+      {
+        "t": "2026-12-24 07:30",
+        "v": -0.23
+      },
+      {
+        "t": "2026-12-24 08:00",
+        "v": -0.258
+      },
+      {
+        "t": "2026-12-24 08:30",
+        "v": -0.279
+      },
+      {
+        "t": "2026-12-24 09:00",
+        "v": -0.29
+      },
+      {
+        "t": "2026-12-24 09:30",
+        "v": -0.292
+      },
+      {
+        "t": "2026-12-24 10:00",
+        "v": -0.286
+      },
+      {
+        "t": "2026-12-24 10:30",
+        "v": -0.273
+      },
+      {
+        "t": "2026-12-24 11:00",
+        "v": -0.254
+      },
+      {
+        "t": "2026-12-24 11:30",
+        "v": -0.228
+      },
+      {
+        "t": "2026-12-24 12:00",
+        "v": -0.196
+      },
+      {
+        "t": "2026-12-24 12:30",
+        "v": -0.158
+      },
+      {
+        "t": "2026-12-24 13:00",
+        "v": -0.116
+      },
+      {
+        "t": "2026-12-24 13:30",
+        "v": -0.068
+      },
+      {
+        "t": "2026-12-24 14:00",
+        "v": -0.016
+      },
+      {
+        "t": "2026-12-24 14:30",
+        "v": 0.038
+      },
+      {
+        "t": "2026-12-24 15:00",
+        "v": 0.095
+      },
+      {
+        "t": "2026-12-24 15:30",
+        "v": 0.154
+      },
+      {
+        "t": "2026-12-24 16:00",
+        "v": 0.214
+      },
+      {
+        "t": "2026-12-24 16:30",
+        "v": 0.274
+      },
+      {
+        "t": "2026-12-24 17:00",
+        "v": 0.333
+      },
+      {
+        "t": "2026-12-24 17:30",
+        "v": 0.39
+      },
+      {
+        "t": "2026-12-24 18:00",
+        "v": 0.445
+      },
+      {
+        "t": "2026-12-24 18:30",
+        "v": 0.497
+      },
+      {
+        "t": "2026-12-24 19:00",
+        "v": 0.545
+      },
+      {
+        "t": "2026-12-24 19:30",
+        "v": 0.588
+      },
+      {
+        "t": "2026-12-24 20:00",
+        "v": 0.627
+      },
+      {
+        "t": "2026-12-24 20:30",
+        "v": 0.659
+      },
+      {
+        "t": "2026-12-24 21:00",
+        "v": 0.686
+      },
+      {
+        "t": "2026-12-24 21:30",
+        "v": 0.706
+      },
+      {
+        "t": "2026-12-24 22:00",
+        "v": 0.719
+      },
+      {
+        "t": "2026-12-24 22:30",
+        "v": 0.725
+      },
+      {
+        "t": "2026-12-24 23:00",
+        "v": 0.724
+      },
+      {
+        "t": "2026-12-24 23:30",
+        "v": 0.714
       }
     ]
   },
@@ -2607,5 +2592,5 @@
       "grid_y": 55
     }
   },
-  "refresh_state": "alerts-only"
+  "refresh_state": "live"
 }
