@@ -2,47 +2,35 @@
   "schema_version": 1,
   "location": "destin",
   "timezone": "America/Chicago",
-  "generated_at_utc": "2026-12-23T19:12:18+00:00",
+  "generated_at_utc": "2026-12-23T20:06:08+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-23T19:12:18+00:00"
+      "fetched_at_utc": "2026-12-23T20:06:08+00:00"
     },
     "forecast": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-23T19:12:18+00:00"
+      "fetched_at_utc": "2026-12-23T20:06:08+00:00"
     },
     "marine": {
       "source": "NWS forecastGridData",
       "status": "ok",
-      "fetched_at_utc": "2026-12-23T19:12:18+00:00"
+      "fetched_at_utc": "2026-12-23T20:06:08+00:00"
     },
     "tide": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-23T12:22:22+00:00"
+      "fetched_at_utc": "2026-12-23T19:59:00+00:00"
     },
     "water_temperature": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "unavailable",
-      "fetched_at_utc": "2026-12-23T19:12:18+00:00"
+      "fetched_at_utc": "2026-12-23T20:06:08+00:00"
     }
   },
   "hourly": [
-    {
-      "time": "2026-12-23T13:00:00-06:00",
-      "wind_mph": 20.0,
-      "gust_mph": 31.071,
-      "wind_direction_deg": 180.0,
-      "precip_probability_pct": 81.0,
-      "air_temperature_f": 72.0,
-      "wave_height_ft": 6.0,
-      "wave_period_s": 6.0,
-      "water_temperature_f": null,
-      "condition_text": "Showers And Thunderstorms"
-    },
     {
       "time": "2026-12-23T14:00:00-06:00",
       "wind_mph": 20.0,
@@ -1902,11 +1890,38 @@
       "wave_period_s": 4.0,
       "water_temperature_f": null,
       "condition_text": "Partly Cloudy"
+    },
+    {
+      "time": "2026-12-30T01:00:00-06:00",
+      "wind_mph": 5.0,
+      "gust_mph": 11.508,
+      "wind_direction_deg": 0.0,
+      "precip_probability_pct": 0.0,
+      "air_temperature_f": 46.0,
+      "wave_height_ft": null,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Partly Cloudy"
     }
   ],
   "alerts": {
     "status": "ok",
     "items": [
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3619546d44c77652ce3ca376b8c7156260feb8c7.001.1",
+        "event": "Flash Flood Warning",
+        "severity": "Severe",
+        "certainty": "Likely",
+        "urgency": "Immediate",
+        "effective": "2026-12-23T13:37:00-06:00",
+        "onset": "2026-12-23T13:37:00-06:00",
+        "expires": "2026-12-23T15:00:00-06:00",
+        "ends": "2026-12-23T15:00:00-06:00",
+        "headline": "Flash Flood Warning issued December 23 at 1:37PM CST until December 23 at 3:00PM CST by NWS Mobile AL",
+        "description": "FFWMOB\n\nThe National Weather Service in Mobile has extended the\n\n* Flash Flood Warning for...\nSouthern Okaloosa County in northwestern Florida...\nSoutheastern Santa Rosa County in northwestern Florida...\n\n* Until 300 PM CST.\n\n* At 137 PM CST, Doppler radar and automated rain gauges indicated\nthunderstorms producing heavy rain across the warned area. Between\n4 and 6 inches of rain have fallen. Additional rainfall amounts up\nto 1 inch are possible in the warned area. Flash flooding is\nongoing or expected to begin shortly.\n\nHAZARD...Flash flooding caused by thunderstorms.\n\nSOURCE...Radar and automated gauges.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nWright, Fort Walton Beach, Niceville, Destin, Eglin AFB,\nValparaiso, Mary Esther, Ocean City, Lake Lorraine, Shalimar, Cinco\nBayou, Longwood, Eglin Village, Postil, Wynnehaven Beach, Seminole,\nHarper and Holley.",
+        "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pass this information to the National\nWeather Service when you can do so safely.",
+        "sender_name": "NWS Mobile AL"
+      },
       {
         "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7299aed6453d43c958449533aa487033bed9e238.001.1",
         "event": "Flash Flood Warning",
@@ -1920,21 +1935,6 @@
         "headline": "Flash Flood Warning issued December 23 at 12:09PM CST until December 23 at 5:30PM CST by NWS Mobile AL",
         "description": "At 1209 PM CST, emergency management reported thunderstorms producing\nheavy rain in Lake Lorraine with water reaching up towards several\nhomes. Between 6 and 10 inches of rain have fallen. Additional\nrainfall amounts of 2 to 3 inches are possible in the warned area.\nFlash flooding is already occurring.\n\nHAZARD...Life threatening flash flooding. Thunderstorms producing\nflash flooding.\n\nSOURCE...Emergency management reported.\n\nIMPACT...Life threatening flash flooding of creeks and streams, urban\nareas, highways, streets and underpasses.\n\nSome locations that will experience flash flooding include...\nWright, Fort Walton Beach, Niceville, Destin, Eglin AFB,\nValparaiso, Mary Esther, Lake Lorraine, Ocean City, Shalimar, Cinco\nBayou, Eglin Village, Longwood, Postil, Seminole and Wynnehaven\nBeach.",
         "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nMove to higher ground now. Act quickly to protect your life.",
-        "sender_name": "NWS Mobile AL"
-      },
-      {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a284966471f3fc5b88effa7811ff6c8bb68355b8.001.1",
-        "event": "Flash Flood Warning",
-        "severity": "Severe",
-        "certainty": "Likely",
-        "urgency": "Immediate",
-        "effective": "2026-12-23T11:50:00-06:00",
-        "onset": "2026-12-23T11:50:00-06:00",
-        "expires": "2026-12-23T14:00:00-06:00",
-        "ends": "2026-12-23T14:00:00-06:00",
-        "headline": "Flash Flood Warning issued December 23 at 11:50AM CST until December 23 at 2:00PM CST by NWS Mobile AL",
-        "description": "FFWMOB\n\nThe National Weather Service in Mobile has extended the\n\n* Flash Flood Warning for...\nSouthern Okaloosa County in northwestern Florida...\nSoutheastern Santa Rosa County in northwestern Florida...\n\n* Until 200 PM CST.\n\n* At 1150 AM CST, Doppler radar and automated rain gauges indicated\nthunderstorms producing heavy rain across the warned area. Between\n4 and 6 inches of rain have fallen. Additional rainfall amounts of\n1 to 2 inches are possible in the warned area. Flash flooding is\nongoing or expected to begin shortly.\n\nHAZARD...Flash flooding caused by thunderstorms.\n\nSOURCE...Radar and automated gauges.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nWright, Fort Walton Beach, Niceville, Destin, Eglin AFB,\nValparaiso, Mary Esther, Ocean City, Lake Lorraine, Shalimar, Cinco\nBayou, Longwood, Eglin Village, Postil, Wynnehaven Beach, Seminole,\nHarper and Holley.",
-        "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pass this information to the National\nWeather Service when you can do so safely.",
         "sender_name": "NWS Mobile AL"
       },
       {
@@ -2076,8 +2076,8 @@
       "start": "2026-12-23",
       "end": "2026-12-29"
     },
-    "generated_at_utc": "2026-12-23T12:22:22+00:00",
-    "generated_at_local": "2026-12-23T06:22:22-06:00",
+    "generated_at_utc": "2026-12-23T19:59:00+00:00",
+    "generated_at_local": "2026-12-23T13:59:00-06:00",
     "hilo": [
       {
         "t": "2026-12-22 07:16",
