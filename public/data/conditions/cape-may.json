@@ -2,22 +2,22 @@
   "schema_version": 1,
   "location": "cape-may",
   "timezone": "America/New_York",
-  "generated_at_utc": "2026-12-23T18:14:03+00:00",
+  "generated_at_utc": "2026-12-23T19:12:34+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-23T18:14:03+00:00"
+      "fetched_at_utc": "2026-12-23T19:12:34+00:00"
     },
     "forecast": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-23T18:14:03+00:00"
+      "fetched_at_utc": "2026-12-23T19:12:34+00:00"
     },
     "marine": {
       "source": "NWS forecastGridData",
       "status": "ok",
-      "fetched_at_utc": "2026-12-23T18:14:03+00:00"
+      "fetched_at_utc": "2026-12-23T19:12:34+00:00"
     },
     "tide": {
       "source": "NOAA/NOS/CO-OPS",
@@ -27,22 +27,10 @@
     "water_temperature": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "unavailable",
-      "fetched_at_utc": "2026-12-23T18:14:03+00:00"
+      "fetched_at_utc": "2026-12-23T19:12:34+00:00"
     }
   },
   "hourly": [
-    {
-      "time": "2026-12-23T13:00:00-05:00",
-      "wind_mph": 20.0,
-      "gust_mph": 27.619,
-      "wind_direction_deg": 135.0,
-      "precip_probability_pct": 1.0,
-      "air_temperature_f": 57.0,
-      "wave_height_ft": 4.0,
-      "wave_period_s": null,
-      "water_temperature_f": null,
-      "condition_text": "Mostly Cloudy"
-    },
     {
       "time": "2026-12-23T14:00:00-05:00",
       "wind_mph": 20.0,
@@ -1902,83 +1890,95 @@
       "wave_period_s": null,
       "water_temperature_f": null,
       "condition_text": "Partly Cloudy"
+    },
+    {
+      "time": "2026-12-30T01:00:00-05:00",
+      "wind_mph": 20.0,
+      "gust_mph": 27.619,
+      "wind_direction_deg": 315.0,
+      "precip_probability_pct": 5.0,
+      "air_temperature_f": 38.0,
+      "wave_height_ft": null,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Mostly Clear"
     }
   ],
   "alerts": {
     "status": "ok",
     "items": [
       {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0ffa89232dfb58ba687e2d4e71bab0f5323a8a97.002.1",
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.df519dbb9063046f14c9c536d012952d18c9b10d.005.1",
         "event": "Coastal Flood Advisory",
         "severity": "Minor",
         "certainty": "Likely",
         "urgency": "Expected",
-        "effective": "2026-12-23T10:48:00-05:00",
+        "effective": "2026-12-23T14:00:00-05:00",
         "onset": "2026-12-24T06:00:00-05:00",
-        "expires": "2026-12-24T00:00:00-05:00",
+        "expires": "2026-12-24T07:00:00-05:00",
         "ends": "2026-12-24T12:00:00-05:00",
-        "headline": "Coastal Flood Advisory issued December 23 at 10:48AM EST until December 24 at 12:00PM EST by NWS Mount Holly NJ",
-        "description": "* WHAT...Up to one foot of inundation above ground level\nexpected in low-lying areas near shorelines and tidal\nwaterways.\n\n* WHERE...Portions of southern Delaware and central, northern\nand southern New Jersey.\n\n* WHEN...From 6 AM to noon EST Thursday.\n\n* IMPACTS...At this level, flooding begins on the most\nvulnerable roads in coastal and bayside communities, and along\ninland tidal waterways. Some partial or full road closures are\npossible.",
+        "headline": "Coastal Flood Advisory issued December 23 at 2:00PM EST until December 24 at 12:00PM EST by NWS Mount Holly NJ",
+        "description": "* WHAT...Up to one foot of inundation above ground level\nexpected in low-lying areas near shorelines and tidal\nwaterways.\n\n* WHERE...In Delaware, Inland Sussex and Delaware Beaches. In\nNew Jersey, Cape May and Atlantic Coastal Cape May.\n\n* WHEN...From 6 AM to noon EST Thursday.\n\n* IMPACTS...At this level, flooding begins on the most\nvulnerable roads in coastal and bayside communities, and along\ninland tidal waterways. Some partial or full road closures are\npossible.\n\n* ADDITIONAL DETAILS...As water levels increase into Little\nAssawoman Bay the upper portions of the Bay may experience\nhigher impact flooding as the water is pushed onshore. In\naddition, the coastal flooding aspect of the storm will be\nimpacted by the rainfall from the system potentially causing the\nflooding to worsen.",
         "instruction": "A Coastal Flood Advisory means that minor tidal flooding is\nexpected. Minor tidal flooding often results in some road\nclosures. Usually, the most vulnerable roadways will flood.\n\nDo not leave your vehicle at a location that is prone to tidal\nflooding. Do not drive your vehicle through flood waters. The\nwater may be deeper than you think it is. You will be putting\nyourself in danger and your vehicle may be damaged, leading to\ncostly repairs.\n\nVisit the National Water Prediction Service at\nhttps://water.noaa.gov/wfo/phi for additional water level and\nflood impact information for your local tide gauge.",
         "sender_name": "NWS Mount Holly NJ"
       },
       {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.dbcffe75e3a5e620399e4c1a51db02cac654a010.002.1",
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.327284e040ba0908f3f00033cda05fdc3ec7da00.001.1",
         "event": "Wind Advisory",
         "severity": "Moderate",
         "certainty": "Likely",
         "urgency": "Expected",
-        "effective": "2026-12-23T01:52:00-05:00",
+        "effective": "2026-12-23T13:55:00-05:00",
         "onset": "2026-12-24T01:00:00-05:00",
-        "expires": "2026-12-23T16:00:00-05:00",
+        "expires": "2026-12-24T03:00:00-05:00",
         "ends": "2026-12-24T15:00:00-05:00",
-        "headline": "Wind Advisory issued December 23 at 1:52AM EST until December 24 at 3:00PM EST by NWS Mount Holly NJ",
-        "description": "* WHAT...South-southeast winds 20 to 30 mph with gusts up to 50 mph\nexpected.\n\n* WHERE...Portions of southern Delaware and central and southern New\nJersey.\n\n* WHEN...From 1 AM to 3 PM EST Thursday.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.",
+        "headline": "Wind Advisory issued December 23 at 1:55PM EST until December 24 at 3:00PM EST by NWS Mount Holly NJ",
+        "description": "* WHAT...South-southeast winds 20 to 30 mph with gusts up to 50 mph\nexpected.\n\n* WHERE...Portions of southern Delaware and central, northern, and\nsouthern New Jersey.\n\n* WHEN...From 1 AM to 3 PM EST Thursday.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.",
         "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.\n\nSecure outdoor objects.",
         "sender_name": "NWS Mount Holly NJ"
       },
       {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.717398ba91b471ae44cb9385b720047aa7817671.001.1",
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.763822410f0d51fb4ed61d23fc4fb6bc48f4c260.001.1",
         "event": "Flood Watch",
         "severity": "Severe",
         "certainty": "Possible",
         "urgency": "Future",
-        "effective": "2026-12-23T01:52:00-05:00",
+        "effective": "2026-12-23T13:54:00-05:00",
         "onset": "2026-12-23T19:00:00-05:00",
-        "expires": "2026-12-23T16:00:00-05:00",
+        "expires": "2026-12-24T02:00:00-05:00",
         "ends": "2026-12-25T07:00:00-05:00",
-        "headline": "Flood Watch issued December 23 at 1:52AM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
-        "description": "* WHAT...Flooding caused by excessive rainfall continues to be\npossible.\n\n* WHERE...Portions of Delaware, including the following areas,\nDelaware Beaches, Inland Sussex, Kent and New Castle, northeast\nMaryland, including the following areas, Caroline, Kent MD, Queen\nAnnes and Talbot, New Jersey, including the following areas,\nAtlantic, Atlantic Coastal Cape May, Camden, Cape May, Coastal\nAtlantic, Coastal Ocean, Cumberland, Eastern Monmouth, Gloucester,\nHunterdon, Mercer, Middlesex, Morris, Northwestern Burlington,\nOcean, Salem, Somerset, Southeastern Burlington, Sussex, Warren and\nWestern Monmouth, and Pennsylvania, including the following areas,\nBerks, Carbon, Delaware, Eastern Chester, Eastern Montgomery,\nLehigh, Lower Bucks, Monroe, Northampton, Philadelphia, Upper\nBucks, Western Chester and Western Montgomery.\n\n* WHEN...From this evening through Friday morning.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nCreeks and streams may rise out of their banks. Flooding may occur\nin poor drainage and urban areas.\n\n* ADDITIONAL DETAILS...\n- A strong frontal system will impact the region Wednesday evening\ninto early Friday morning, bringing widespread rainfall of 2 to 4\ninches with locally heavier amounts possible.\n- http://www.weather.gov/safety/flood",
+        "headline": "Flood Watch issued December 23 at 1:54PM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
+        "description": "* WHAT...Flooding caused by excessive rainfall continues to be\npossible.\n\n* WHERE...Portions of Delaware, including the following areas,\nDelaware Beaches, Inland Sussex, Kent and New Castle, northeast\nMaryland, including the following areas, Caroline, Kent MD, Queen\nAnnes and Talbot, New Jersey, including the following areas,\nAtlantic, Atlantic Coastal Cape May, Camden, Cape May, Coastal\nAtlantic, Coastal Ocean, Cumberland, Eastern Monmouth, Gloucester,\nHunterdon, Mercer, Middlesex, Morris, Northwestern Burlington,\nOcean, Salem, Somerset, Southeastern Burlington, Sussex, Warren and\nWestern Monmouth, and Pennsylvania, including the following areas,\nBerks, Carbon, Delaware, Eastern Chester, Eastern Montgomery,\nLehigh, Lower Bucks, Monroe, Northampton, Philadelphia, Upper\nBucks, Western Chester and Western Montgomery.\n\n* WHEN...From 7 PM EST this evening through Friday morning.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nCreeks and streams may rise out of their banks. Flooding may occur\nin poor drainage and urban areas.\n\n* ADDITIONAL DETAILS...\n- A strong frontal system will impact the region this evening into\nearly Friday morning, bringing widespread rainfall of 2 to 4\ninches with locally heavier amounts possible.\n- http://www.weather.gov/safety/flood",
         "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
         "sender_name": "NWS Mount Holly NJ"
       },
       {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5fb0fa069507a9d9b90cdd223ceb1e3d0aae5694.002.1",
-        "event": "Small Craft Advisory",
-        "severity": "Minor",
-        "certainty": "Likely",
-        "urgency": "Expected",
-        "effective": "2026-12-23T01:40:00-05:00",
-        "onset": "2026-12-23T10:00:00-05:00",
-        "expires": "2026-12-23T16:00:00-05:00",
-        "ends": "2026-12-23T18:00:00-05:00",
-        "headline": "Small Craft Advisory issued December 23 at 1:40AM EST until December 23 at 6:00PM EST by NWS Mount Holly NJ",
-        "description": "* WHAT...For the Small Craft Advisory, southeast winds 15 to 20\nkt with gusts up to 25 kt and seas 3 to 6 ft expected. For the\nGale Warning, south winds 25 to 35 kt with gusts up to 40 kt\nand seas 9 to 14 ft expected.\n\n* WHERE...Coastal waters from Great Egg Inlet to Cape May NJ out\n20 NM, Coastal waters from Cape May NJ to Cape Henlopen DE out\n20 NM and Coastal waters from Cape Henlopen to Fenwick Island\nDE out 20 NM.\n\n* WHEN...For the Small Craft Advisory, from 10 AM this morning\nto 6 PM EST this evening. For the Gale Warning, from 6 PM this\nevening to 5 PM EST Thursday.\n\n* IMPACTS...Strong winds will cause hazardous seas which could\ncapsize or damage vessels and reduce visibility.",
-        "instruction": "Mariners should alter plans to avoid these hazardous conditions.\nRemain in port, seek safe harbor, alter course, and/or secure the\nvessel for hazardous conditions.",
-        "sender_name": "NWS Mount Holly NJ"
-      },
-      {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5fb0fa069507a9d9b90cdd223ceb1e3d0aae5694.002.3",
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.230222c37f9990373c5fa3c517e5f9d7dae29724.002.2",
         "event": "Gale Warning",
         "severity": "Moderate",
         "certainty": "Likely",
         "urgency": "Expected",
-        "effective": "2026-12-23T01:40:00-05:00",
+        "effective": "2026-12-23T13:34:00-05:00",
         "onset": "2026-12-23T18:00:00-05:00",
-        "expires": "2026-12-23T16:00:00-05:00",
+        "expires": "2026-12-24T02:45:00-05:00",
         "ends": "2026-12-24T17:00:00-05:00",
-        "headline": "Gale Warning issued December 23 at 1:40AM EST until December 24 at 5:00PM EST by NWS Mount Holly NJ",
-        "description": "* WHAT...For the Small Craft Advisory, southeast winds 15 to 20\nkt with gusts up to 25 kt and seas 3 to 6 ft expected. For the\nGale Warning, south winds 25 to 35 kt with gusts up to 40 kt\nand seas 9 to 14 ft expected.\n\n* WHERE...Coastal waters from Great Egg Inlet to Cape May NJ out\n20 NM, Coastal waters from Cape May NJ to Cape Henlopen DE out\n20 NM and Coastal waters from Cape Henlopen to Fenwick Island\nDE out 20 NM.\n\n* WHEN...For the Small Craft Advisory, from 10 AM this morning\nto 6 PM EST this evening. For the Gale Warning, from 6 PM this\nevening to 5 PM EST Thursday.\n\n* IMPACTS...Strong winds will cause hazardous seas which could\ncapsize or damage vessels and reduce visibility.",
+        "headline": "Gale Warning issued December 23 at 1:34PM EST until December 24 at 5:00PM EST by NWS Mount Holly NJ",
+        "description": "* WHAT...For the Small Craft Advisory, southeast winds around 20\nkt with gusts up to 30 kt and seas 4 to 5 ft. For the Gale\nWarning, south winds 25 to 35 kt with gusts up to 45 kt and\nseas 9 to 14 ft expected.\n\n* WHERE...Coastal waters from Great Egg Inlet to Cape May NJ out\n20 NM, Coastal waters from Cape May NJ to Cape Henlopen DE out\n20 NM and Coastal waters from Cape Henlopen to Fenwick Island\nDE out 20 NM.\n\n* WHEN...For the Small Craft Advisory, until 6 PM EST this\nevening. For the Gale Warning, from 6 PM this evening to 5 PM\nEST Thursday.\n\n* IMPACTS...Strong winds will cause hazardous seas which could\ncapsize or damage vessels and reduce visibility.\n\n* ADDITIONAL DETAILS...An additional period of gale force winds is\npossible on Friday.",
+        "instruction": "Mariners should alter plans to avoid these hazardous conditions.\nRemain in port, seek safe harbor, alter course, and/or secure the\nvessel for hazardous conditions.",
+        "sender_name": "NWS Mount Holly NJ"
+      },
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.230222c37f9990373c5fa3c517e5f9d7dae29724.002.1",
+        "event": "Small Craft Advisory",
+        "severity": "Minor",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "effective": "2026-12-23T13:34:00-05:00",
+        "onset": "2026-12-23T13:34:00-05:00",
+        "expires": "2026-12-24T02:45:00-05:00",
+        "ends": "2026-12-23T18:00:00-05:00",
+        "headline": "Small Craft Advisory issued December 23 at 1:34PM EST until December 23 at 6:00PM EST by NWS Mount Holly NJ",
+        "description": "* WHAT...For the Small Craft Advisory, southeast winds around 20\nkt with gusts up to 30 kt and seas 4 to 5 ft. For the Gale\nWarning, south winds 25 to 35 kt with gusts up to 45 kt and\nseas 9 to 14 ft expected.\n\n* WHERE...Coastal waters from Great Egg Inlet to Cape May NJ out\n20 NM, Coastal waters from Cape May NJ to Cape Henlopen DE out\n20 NM and Coastal waters from Cape Henlopen to Fenwick Island\nDE out 20 NM.\n\n* WHEN...For the Small Craft Advisory, until 6 PM EST this\nevening. For the Gale Warning, from 6 PM this evening to 5 PM\nEST Thursday.\n\n* IMPACTS...Strong winds will cause hazardous seas which could\ncapsize or damage vessels and reduce visibility.\n\n* ADDITIONAL DETAILS...An additional period of gale force winds is\npossible on Friday.",
         "instruction": "Mariners should alter plans to avoid these hazardous conditions.\nRemain in port, seek safe harbor, alter course, and/or secure the\nvessel for hazardous conditions.",
         "sender_name": "NWS Mount Holly NJ"
       }
@@ -2627,5 +2627,5 @@
       "grid_y": 34
     }
   },
-  "refresh_state": "alerts-only-full-refresh"
+  "refresh_state": "live"
 }

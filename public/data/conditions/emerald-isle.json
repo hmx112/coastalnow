@@ -2,22 +2,22 @@
   "schema_version": 1,
   "location": "emerald-isle",
   "timezone": "America/New_York",
-  "generated_at_utc": "2026-12-23T18:12:01+00:00",
+  "generated_at_utc": "2026-12-23T19:11:20+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-23T18:12:01+00:00"
+      "fetched_at_utc": "2026-12-23T19:11:20+00:00"
     },
     "forecast": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-23T18:12:01+00:00"
+      "fetched_at_utc": "2026-12-23T19:11:20+00:00"
     },
     "marine": {
       "source": "NWS forecastGridData",
       "status": "ok",
-      "fetched_at_utc": "2026-12-23T18:12:01+00:00"
+      "fetched_at_utc": "2026-12-23T19:11:20+00:00"
     },
     "tide": {
       "source": "NOAA/NOS/CO-OPS",
@@ -27,22 +27,10 @@
     "water_temperature": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "unavailable",
-      "fetched_at_utc": "2026-12-23T18:12:01+00:00"
+      "fetched_at_utc": "2026-12-23T19:11:20+00:00"
     }
   },
   "hourly": [
-    {
-      "time": "2026-12-23T13:00:00-05:00",
-      "wind_mph": 21.0,
-      "gust_mph": 26.468,
-      "wind_direction_deg": 180.0,
-      "precip_probability_pct": 27.0,
-      "air_temperature_f": 67.0,
-      "wave_height_ft": 6.0,
-      "wave_period_s": 6.0,
-      "water_temperature_f": null,
-      "condition_text": "Chance Rain Showers"
-    },
     {
       "time": "2026-12-23T14:00:00-05:00",
       "wind_mph": 21.0,
@@ -1902,38 +1890,50 @@
       "wave_period_s": null,
       "water_temperature_f": null,
       "condition_text": "Partly Cloudy"
+    },
+    {
+      "time": "2026-12-30T01:00:00-05:00",
+      "wind_mph": 9.0,
+      "gust_mph": 14.96,
+      "wind_direction_deg": 315.0,
+      "precip_probability_pct": 2.0,
+      "air_temperature_f": 42.0,
+      "wave_height_ft": null,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Partly Cloudy"
     }
   ],
   "alerts": {
     "status": "ok",
     "items": [
       {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.70df1a4425aa25bdd6df6a4e6d0ff7ec5e2474c9.001.1",
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.deddb1eb12fcd9acf15b294b222b22b261064d34.001.1",
         "event": "Coastal Flood Advisory",
         "severity": "Minor",
         "certainty": "Likely",
         "urgency": "Expected",
-        "effective": "2026-12-23T01:38:00-05:00",
-        "onset": "2026-12-23T16:00:00-05:00",
-        "expires": "2026-12-23T13:45:00-05:00",
+        "effective": "2026-12-23T13:44:00-05:00",
+        "onset": "2026-12-23T17:00:00-05:00",
+        "expires": "2026-12-24T04:00:00-05:00",
         "ends": "2026-12-25T04:00:00-05:00",
-        "headline": "Coastal Flood Advisory issued December 23 at 1:38AM EST until December 25 at 4:00AM EST by NWS Newport/Morehead City NC",
-        "description": "* WHAT...For the Coastal Flood Advisory, 1 to 2 feet of inundation\nabove ground level expected in low-lying areas near shorelines\nand tidal waterways. For the High Surf Advisory, large breaking\nwaves of 6 to 9 feet expected in the surf zone.\n\n* WHERE...West Carteret, East Carteret and Coastal Onslow\nCounties.\n\n* WHEN...From 4 PM this afternoon to 4 AM EST Friday.\n\n* IMPACTS...Up to 1 to 2 feet of inundation above ground level is\npossible in low-lying areas near shorelines and tidal waterways\nresulting in a low threat of property damage. Some roads and low\nlying property including parking lots, parks, lawns, and homes\nadjacent to the waterfront may experience shallow flooding. Dangerous\nswimming and surfing conditions and localized beach erosion.",
+        "headline": "Coastal Flood Advisory issued December 23 at 1:44PM EST until December 25 at 4:00AM EST by NWS Newport/Morehead City NC",
+        "description": "* WHAT...For the Coastal Flood Advisory, 1 to 2 feet of inundation\nabove ground level expected in low-lying areas near shorelines\nand tidal waterways. For the High Surf Advisory, large breaking\nwaves of 6 to 9 feet expected in the surf zone.\n\n* WHERE...West Carteret, East Carteret and Coastal Onslow\nCounties.\n\n* WHEN...From 5 PM this afternoon to 4 AM EST Friday.\n\n* IMPACTS...Flooding of lots, parks, and roads with only\nisolated road closures expected. Dangerous swimming and\nsurfing conditions and localized beach erosion.",
         "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.\n\nInexperienced swimmers should remain out of the water due to\ndangerous surf conditions.",
         "sender_name": "NWS Newport/Morehead City NC"
       },
       {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.70df1a4425aa25bdd6df6a4e6d0ff7ec5e2474c9.001.2",
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.deddb1eb12fcd9acf15b294b222b22b261064d34.001.2",
         "event": "High Surf Advisory",
         "severity": "Minor",
         "certainty": "Likely",
         "urgency": "Expected",
-        "effective": "2026-12-23T01:38:00-05:00",
-        "onset": "2026-12-23T16:00:00-05:00",
-        "expires": "2026-12-23T13:45:00-05:00",
+        "effective": "2026-12-23T13:44:00-05:00",
+        "onset": "2026-12-23T17:00:00-05:00",
+        "expires": "2026-12-24T04:00:00-05:00",
         "ends": "2026-12-25T04:00:00-05:00",
-        "headline": "High Surf Advisory issued December 23 at 1:38AM EST until December 25 at 4:00AM EST by NWS Newport/Morehead City NC",
-        "description": "* WHAT...For the Coastal Flood Advisory, 1 to 2 feet of inundation\nabove ground level expected in low-lying areas near shorelines\nand tidal waterways. For the High Surf Advisory, large breaking\nwaves of 6 to 9 feet expected in the surf zone.\n\n* WHERE...West Carteret, East Carteret and Coastal Onslow\nCounties.\n\n* WHEN...From 4 PM this afternoon to 4 AM EST Friday.\n\n* IMPACTS...Up to 1 to 2 feet of inundation above ground level is\npossible in low-lying areas near shorelines and tidal waterways\nresulting in a low threat of property damage. Some roads and low\nlying property including parking lots, parks, lawns, and homes\nadjacent to the waterfront may experience shallow flooding. Dangerous\nswimming and surfing conditions and localized beach erosion.",
+        "headline": "High Surf Advisory issued December 23 at 1:44PM EST until December 25 at 4:00AM EST by NWS Newport/Morehead City NC",
+        "description": "* WHAT...For the Coastal Flood Advisory, 1 to 2 feet of inundation\nabove ground level expected in low-lying areas near shorelines\nand tidal waterways. For the High Surf Advisory, large breaking\nwaves of 6 to 9 feet expected in the surf zone.\n\n* WHERE...West Carteret, East Carteret and Coastal Onslow\nCounties.\n\n* WHEN...From 5 PM this afternoon to 4 AM EST Friday.\n\n* IMPACTS...Flooding of lots, parks, and roads with only\nisolated road closures expected. Dangerous swimming and\nsurfing conditions and localized beach erosion.",
         "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.\n\nInexperienced swimmers should remain out of the water due to\ndangerous surf conditions.",
         "sender_name": "NWS Newport/Morehead City NC"
       },
@@ -2612,5 +2612,5 @@
       "grid_y": 53
     }
   },
-  "refresh_state": "alerts-only-full-refresh"
+  "refresh_state": "live"
 }
