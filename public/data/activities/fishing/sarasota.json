@@ -3,8 +3,8 @@
   "activity": "fishing",
   "location": "sarasota",
   "scorer_version": "fishing-v1",
-  "generated_at_utc": "2026-12-24T19:04:32+00:00",
-  "input_snapshot_generated_at_utc": "2026-12-24T19:04:32+00:00",
+  "generated_at_utc": "2026-12-24T20:05:31+00:00",
+  "input_snapshot_generated_at_utc": "2026-12-24T20:05:31+00:00",
   "freshness": {
     "alerts": "fresh",
     "forecast": "fresh",
@@ -19,6 +19,7 @@
     "best_window": null,
     "ranking_eligible": false,
     "reasons": [
+      "special-marine-warning",
       "small-craft-advisory"
     ]
   },
@@ -39,35 +40,6 @@
   },
   "hourly": {
     "today": [
-      {
-        "time": "2026-12-24T14:00:00-05:00",
-        "components": {
-          "tide": 94.7,
-          "wind": 55,
-          "wave": 75,
-          "weather": 50,
-          "time_of_day": 85,
-          "solunar": 70.0,
-          "water_temperature": null
-        },
-        "raw_quality_score": 72.7,
-        "final_score": null,
-        "hard_stop": true,
-        "safety_status": "NOT RECOMMENDED",
-        "safety_cap": 39.0,
-        "safety_penalty": 0,
-        "confidence": "Medium",
-        "available": true,
-        "ranking_eligible": false,
-        "reasons": [
-          "favorable-tide-movement",
-          "manageable-sea-state",
-          "worsening-wind",
-          "wet-weather",
-          "small-craft-advisory",
-          "forecast-thunder-cap"
-        ]
-      },
       {
         "time": "2026-12-24T15:00:00-05:00",
         "components": {
@@ -122,7 +94,9 @@
           "manageable-sea-state",
           "worsening-wind",
           "wet-weather",
+          "special-marine-warning",
           "small-craft-advisory",
+          "wave-exposure-cap-69",
           "forecast-thunder-cap"
         ]
       },
@@ -262,7 +236,7 @@
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
         "safety_cap": 39.0,
-        "safety_penalty": 0,
+        "safety_penalty": 8.0,
         "confidence": "Medium",
         "available": true,
         "ranking_eligible": false,
@@ -270,7 +244,7 @@
           "worsening-wind",
           "wet-weather",
           "small-craft-advisory",
-          "wave-exposure-cap-69",
+          "wave-exposure-caution",
           "forecast-thunder-cap"
         ]
       },
@@ -496,26 +470,25 @@
         "components": {
           "tide": 78.2,
           "wind": 55,
-          "wave": 75,
+          "wave": 45,
           "weather": 100,
           "time_of_day": 100,
           "solunar": 69.3,
           "water_temperature": null
         },
-        "raw_quality_score": 76.7,
+        "raw_quality_score": 72.2,
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
-        "safety_cap": 100.0,
-        "safety_penalty": 8.0,
+        "safety_cap": 69.0,
+        "safety_penalty": 0,
         "confidence": "Medium",
         "available": true,
         "ranking_eligible": false,
         "reasons": [
-          "manageable-sea-state",
           "worsening-wind",
           "small-craft-advisory",
-          "wave-exposure-caution"
+          "wave-exposure-cap-69"
         ]
       },
       {
@@ -796,18 +769,18 @@
         "components": {
           "tide": 99.6,
           "wind": 80,
-          "wave": 100,
+          "wave": 75,
           "weather": 100,
           "time_of_day": 100,
           "solunar": 69.3,
           "water_temperature": null
         },
-        "raw_quality_score": 91.8,
+        "raw_quality_score": 88.1,
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
         "safety_cap": 100.0,
-        "safety_penalty": 0,
+        "safety_penalty": 8.0,
         "confidence": "Medium",
         "available": true,
         "ranking_eligible": false,
@@ -815,7 +788,8 @@
           "favorable-tide-movement",
           "light-wind",
           "manageable-sea-state",
-          "small-craft-advisory"
+          "small-craft-advisory",
+          "wave-exposure-caution"
         ]
       },
       {

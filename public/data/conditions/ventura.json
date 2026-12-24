@@ -2,47 +2,35 @@
   "schema_version": 1,
   "location": "ventura",
   "timezone": "America/Los_Angeles",
-  "generated_at_utc": "2026-12-24T19:04:12+00:00",
+  "generated_at_utc": "2026-12-24T20:05:12+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-24T19:04:12+00:00"
+      "fetched_at_utc": "2026-12-24T20:05:12+00:00"
     },
     "forecast": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-24T19:04:12+00:00"
+      "fetched_at_utc": "2026-12-24T20:05:12+00:00"
     },
     "marine": {
       "source": "NWS forecastGridData",
       "status": "ok",
-      "fetched_at_utc": "2026-12-24T19:04:12+00:00"
+      "fetched_at_utc": "2026-12-24T20:05:12+00:00"
     },
     "tide": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-24T12:31:27+00:00"
+      "fetched_at_utc": "2026-12-24T20:00:34+00:00"
     },
     "water_temperature": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "unavailable",
-      "fetched_at_utc": "2026-12-24T19:04:12+00:00"
+      "fetched_at_utc": "2026-12-24T20:05:12+00:00"
     }
   },
   "hourly": [
-    {
-      "time": "2026-12-24T11:00:00-08:00",
-      "wind_mph": 5.0,
-      "gust_mph": 10.357,
-      "wind_direction_deg": 67.5,
-      "precip_probability_pct": 0.0,
-      "air_temperature_f": 63.0,
-      "wave_height_ft": 2.0,
-      "wave_period_s": 10.0,
-      "water_temperature_f": null,
-      "condition_text": "Partly Sunny"
-    },
     {
       "time": "2026-12-24T12:00:00-08:00",
       "wind_mph": 5.0,
@@ -635,7 +623,7 @@
       "time": "2026-12-26T13:00:00-08:00",
       "wind_mph": 15.0,
       "gust_mph": 17.262,
-      "wind_direction_deg": 292.5,
+      "wind_direction_deg": 270.0,
       "precip_probability_pct": 6.0,
       "air_temperature_f": 67.0,
       "wave_height_ft": 3.0,
@@ -647,7 +635,7 @@
       "time": "2026-12-26T14:00:00-08:00",
       "wind_mph": 15.0,
       "gust_mph": 17.262,
-      "wind_direction_deg": 292.5,
+      "wind_direction_deg": 270.0,
       "precip_probability_pct": 6.0,
       "air_temperature_f": 67.0,
       "wave_height_ft": 3.0,
@@ -659,7 +647,7 @@
       "time": "2026-12-26T15:00:00-08:00",
       "wind_mph": 15.0,
       "gust_mph": 17.262,
-      "wind_direction_deg": 292.5,
+      "wind_direction_deg": 270.0,
       "precip_probability_pct": 6.0,
       "air_temperature_f": 68.0,
       "wave_height_ft": 3.0,
@@ -1902,23 +1890,50 @@
       "wave_period_s": null,
       "water_temperature_f": null,
       "condition_text": "Rain"
+    },
+    {
+      "time": "2026-12-30T23:00:00-08:00",
+      "wind_mph": 15.0,
+      "gust_mph": 31.071,
+      "wind_direction_deg": 180.0,
+      "precip_probability_pct": 87.0,
+      "air_temperature_f": 61.0,
+      "wave_height_ft": 7.0,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Rain"
     }
   ],
   "alerts": {
     "status": "ok",
     "items": [
       {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8b659258dba6a2afe75d5187d827978981d8a11f.003.1",
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.784df51c9e9c55acb3dc5226206de1b659b1ac5c.001.2",
         "event": "Coastal Flood Advisory",
         "severity": "Minor",
         "certainty": "Likely",
         "urgency": "Expected",
-        "effective": "2026-12-24T08:35:00-08:00",
-        "onset": "2026-12-24T08:35:00-08:00",
-        "expires": "2026-12-24T16:45:00-08:00",
+        "effective": "2026-12-24T11:40:00-08:00",
+        "onset": "2026-12-24T11:40:00-08:00",
+        "expires": "2026-12-25T06:00:00-08:00",
         "ends": "2026-12-26T12:00:00-08:00",
-        "headline": "Coastal Flood Advisory issued December 24 at 8:35AM PST until December 26 at 12:00PM PST by NWS Los Angeles/Oxnard CA",
-        "description": "* WHAT...Minor to moderate coastal flooding around the time of\nthe morning high tide.\n\n* WHERE...Ventura County Beaches.\n\n* WHEN...Until noon PST Saturday.\n\n* IMPACTS...Moderate flooding of sea water is likely over some\nvulnerable low-lying coastal areas, especially around the time\nof high tide, including over beach parking lots, bike paths,\nand harbor walkways. Moderate beach erosion is likely.\nIsolated damage is unlikely but possible.\n\n* ADDITIONAL DETAILS...High astronomical tides of up to 8.3 feet\ncan be expected each morning. Times of the morning high tide\nwill advance forward from around 830 AM Thursday to around 10\nAM Saturday.",
+        "headline": "Coastal Flood Advisory issued December 24 at 11:40AM PST until December 26 at 12:00PM PST by NWS Los Angeles/Oxnard CA",
+        "description": "* WHAT...For the Coastal Flood Advisory, minor to moderate coastal\nflooding around the time of the morning high tide. For the High\nSurf Advisory, large breaking waves of 7 to 10 feet with\ndangerous rip currents. Highest surf on west-facing beaches.\n\n* WHERE...Ventura County Beaches.\n\n* WHEN...For the Coastal Flood Advisory, until noon PST\nSaturday. For the High Surf Advisory, from 6 AM Friday to 4 PM\nPST Monday.\n\n* IMPACTS...Moderate flooding of sea water is likely over some\nvulnerable low-lying coastal areas, especially around the time\nof high tide, including over beach parking lots, bike paths,\nand harbor walkways. Moderate beach erosion is likely.\nIsolated damage is unlikely but possible. There is an\nincreased risk for ocean drowning. Rip currents can pull\nswimmers and surfers out to sea. Large breaking waves can\ncause injury, wash people off beaches and rocks, and capsize\nsmall boats near shore.\n\n* ADDITIONAL DETAILS...High astronomical tides of up to 8.0 feet\ncan be expected each morning through Saturday. Times of the\nmorning high tide will advance forward from around 915 AM Friday\nto around 10 AM Saturday.",
+        "instruction": "Take the necessary actions to protect flood-prone property. Do\nNOT drive around barricades or through water of unknown depth.\n\nRemain out of the water due to dangerous surf conditions, or stay\nnear occupied lifeguard towers. Rock jetties can be deadly in\nsuch conditions, stay off the rocks.",
+        "sender_name": "NWS Los Angeles/Oxnard CA"
+      },
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.784df51c9e9c55acb3dc5226206de1b659b1ac5c.001.1",
+        "event": "High Surf Advisory",
+        "severity": "Minor",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "effective": "2026-12-24T11:40:00-08:00",
+        "onset": "2026-12-25T06:00:00-08:00",
+        "expires": "2026-12-25T06:00:00-08:00",
+        "ends": "2026-12-28T16:00:00-08:00",
+        "headline": "High Surf Advisory issued December 24 at 11:40AM PST until December 28 at 4:00PM PST by NWS Los Angeles/Oxnard CA",
+        "description": "* WHAT...For the Coastal Flood Advisory, minor to moderate coastal\nflooding around the time of the morning high tide. For the High\nSurf Advisory, large breaking waves of 7 to 10 feet with\ndangerous rip currents. Highest surf on west-facing beaches.\n\n* WHERE...Ventura County Beaches.\n\n* WHEN...For the Coastal Flood Advisory, until noon PST\nSaturday. For the High Surf Advisory, from 6 AM Friday to 4 PM\nPST Monday.\n\n* IMPACTS...Moderate flooding of sea water is likely over some\nvulnerable low-lying coastal areas, especially around the time\nof high tide, including over beach parking lots, bike paths,\nand harbor walkways. Moderate beach erosion is likely.\nIsolated damage is unlikely but possible. There is an\nincreased risk for ocean drowning. Rip currents can pull\nswimmers and surfers out to sea. Large breaking waves can\ncause injury, wash people off beaches and rocks, and capsize\nsmall boats near shore.\n\n* ADDITIONAL DETAILS...High astronomical tides of up to 8.0 feet\ncan be expected each morning through Saturday. Times of the\nmorning high tide will advance forward from around 915 AM Friday\nto around 10 AM Saturday.",
         "instruction": "Take the necessary actions to protect flood-prone property. Do\nNOT drive around barricades or through water of unknown depth.\n\nRemain out of the water due to dangerous surf conditions, or stay\nnear occupied lifeguard towers. Rock jetties can be deadly in\nsuch conditions, stay off the rocks.",
         "sender_name": "NWS Los Angeles/Oxnard CA"
       }
@@ -1956,8 +1971,8 @@
       "start": "2026-12-24",
       "end": "2026-12-30"
     },
-    "generated_at_utc": "2026-12-24T12:31:27+00:00",
-    "generated_at_local": "2026-12-24T04:31:27-08:00",
+    "generated_at_utc": "2026-12-24T20:00:34+00:00",
+    "generated_at_local": "2026-12-24T12:00:33-08:00",
     "hilo": [
       {
         "t": "2026-12-23 01:32",

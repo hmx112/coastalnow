@@ -2,47 +2,35 @@
   "schema_version": 1,
   "location": "bar-harbor",
   "timezone": "America/New_York",
-  "generated_at_utc": "2026-12-24T18:59:33+00:00",
+  "generated_at_utc": "2026-12-24T20:04:22+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-24T18:59:33+00:00"
+      "fetched_at_utc": "2026-12-24T20:04:22+00:00"
     },
     "forecast": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-24T18:59:33+00:00"
+      "fetched_at_utc": "2026-12-24T20:04:22+00:00"
     },
     "marine": {
       "source": "NWS forecastGridData",
       "status": "ok",
-      "fetched_at_utc": "2026-12-24T18:59:33+00:00"
+      "fetched_at_utc": "2026-12-24T20:04:22+00:00"
     },
     "tide": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-24T12:31:25+00:00"
+      "fetched_at_utc": "2026-12-24T20:00:17+00:00"
     },
     "water_temperature": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-24T18:59:33+00:00"
+      "fetched_at_utc": "2026-12-24T20:04:22+00:00"
     }
   },
   "hourly": [
-    {
-      "time": "2026-12-24T13:00:00-05:00",
-      "wind_mph": 20.0,
-      "gust_mph": 35.674,
-      "wind_direction_deg": 180.0,
-      "precip_probability_pct": 49.0,
-      "air_temperature_f": 51.0,
-      "wave_height_ft": 8.0,
-      "wave_period_s": 7.0,
-      "water_temperature_f": 46.0,
-      "condition_text": "Chance Light Rain"
-    },
     {
       "time": "2026-12-24T14:00:00-05:00",
       "wind_mph": 23.0,
@@ -1902,83 +1890,95 @@
       "wave_period_s": null,
       "water_temperature_f": 46.0,
       "condition_text": "Mostly Cloudy"
+    },
+    {
+      "time": "2026-12-31T01:00:00-05:00",
+      "wind_mph": 10.0,
+      "gust_mph": 20.714,
+      "wind_direction_deg": 270.0,
+      "precip_probability_pct": 7.0,
+      "air_temperature_f": 27.0,
+      "wave_height_ft": 0.0,
+      "wave_period_s": null,
+      "water_temperature_f": 46.0,
+      "condition_text": "Mostly Cloudy"
     }
   ],
   "alerts": {
     "status": "ok",
     "items": [
       {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.963146a967f0bcd63e13193ddc3a6233078ee7b7.002.1",
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0c7d360a69b2488f921f65c68ab2ae309c51fea2.001.3",
+        "event": "Coastal Flood Statement",
+        "severity": "Minor",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "effective": "2026-12-24T14:29:00-05:00",
+        "onset": "2026-12-24T21:00:00-05:00",
+        "expires": "2026-12-25T03:00:00-05:00",
+        "ends": "2026-12-25T00:00:00-05:00",
+        "headline": "Coastal Flood Statement issued December 24 at 2:29PM EST until December 25 at 12:00AM EST by NWS Caribou ME",
+        "description": "* WHAT....For the coastal flood statement, minor splashover is\npossible. For the coastal flood warning, overtopping of exposed\ncoastal roads is possible. Up to 2 feet of inundation is\npossible along the immediate shoreline. Major beach erosion with\novertopping of dune structures is expected.\n\n* WHERE...Coastal Hancock and Coastal Washington Counties.\n\n* WHEN...For the Coastal Flood Statement, from 9 PM this evening\nto midnight EST tonight. For the Coastal Flood Warning, from 9\nAM to 1 PM EST Friday.\n\n* IMPACTS...For the coastal flood statement, persistent southeast\nwinds and enhanced swells will bring minor splash-over to\ncoastal roads, but inundation is not expected. For the coastal\nflood warning, large breaking waves may cause overtopping of\nexposed coastal roads. In addition, road debris and minor road\ndamage could close some roadways. Major beach erosion with\novertopping of dune structures is expected.",
+        "instruction": "A Coastal Flood Warning means that flooding is occurring or\nimminent. Coastal residents in the warned area should be alert\nfor rising water, and take appropriate action to protect life and\nproperty.",
+        "sender_name": "NWS Caribou ME"
+      },
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0c7d360a69b2488f921f65c68ab2ae309c51fea2.001.2",
+        "event": "Coastal Flood Warning",
+        "severity": "Severe",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "effective": "2026-12-24T14:29:00-05:00",
+        "onset": "2026-12-25T09:00:00-05:00",
+        "expires": "2026-12-25T03:00:00-05:00",
+        "ends": "2026-12-25T13:00:00-05:00",
+        "headline": "Coastal Flood Warning issued December 24 at 2:29PM EST until December 25 at 1:00PM EST by NWS Caribou ME",
+        "description": "* WHAT....For the coastal flood statement, minor splashover is\npossible. For the coastal flood warning, overtopping of exposed\ncoastal roads is possible. Up to 2 feet of inundation is\npossible along the immediate shoreline. Major beach erosion with\novertopping of dune structures is expected.\n\n* WHERE...Coastal Hancock and Coastal Washington Counties.\n\n* WHEN...For the Coastal Flood Statement, from 9 PM this evening\nto midnight EST tonight. For the Coastal Flood Warning, from 9\nAM to 1 PM EST Friday.\n\n* IMPACTS...For the coastal flood statement, persistent southeast\nwinds and enhanced swells will bring minor splash-over to\ncoastal roads, but inundation is not expected. For the coastal\nflood warning, large breaking waves may cause overtopping of\nexposed coastal roads. In addition, road debris and minor road\ndamage could close some roadways. Major beach erosion with\novertopping of dune structures is expected.",
+        "instruction": "A Coastal Flood Warning means that flooding is occurring or\nimminent. Coastal residents in the warned area should be alert\nfor rising water, and take appropriate action to protect life and\nproperty.",
+        "sender_name": "NWS Caribou ME"
+      },
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a5776dfca1d44f754739c98b28962cab88ed65ef.001.1",
         "event": "High Wind Warning",
         "severity": "Severe",
         "certainty": "Likely",
         "urgency": "Expected",
-        "effective": "2026-12-24T10:03:00-05:00",
-        "onset": "2026-12-24T13:00:00-05:00",
-        "expires": "2026-12-24T18:15:00-05:00",
+        "effective": "2026-12-24T14:20:00-05:00",
+        "onset": "2026-12-24T14:20:00-05:00",
+        "expires": "2026-12-24T22:30:00-05:00",
         "ends": "2026-12-25T07:00:00-05:00",
-        "headline": "High Wind Warning issued December 24 at 10:03AM EST until December 25 at 7:00AM EST by NWS Caribou ME",
+        "headline": "High Wind Warning issued December 24 at 2:20PM EST until December 25 at 7:00AM EST by NWS Caribou ME",
         "description": "* WHAT...South winds 25 to 35 mph with gusts up to 60 mph expected.\nIsolated higher gusts to 65 mph possible on the islands and exposed\ncoastlines.\n\n* WHERE...Coastal Hancock and Coastal Washington Counties.\n\n* WHEN...Until 7 AM EST Friday.\n\n* IMPACTS...Damaging winds will blow down trees and power lines.\nScattered to numerous power outages are expected. Travel will be\ndifficult, especially for high profile vehicles.",
         "instruction": "People are urged to secure loose objects that could be blown around\nor damaged by the wind.",
         "sender_name": "NWS Caribou ME"
       },
       {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.07bc2b2aabc5c20967bf68238997e4a9ce74dbb6.001.1",
-        "event": "Coastal Flood Watch",
-        "severity": "Moderate",
-        "certainty": "Possible",
-        "urgency": "Future",
-        "effective": "2026-12-24T02:39:00-05:00",
-        "onset": "2026-12-25T09:00:00-05:00",
-        "expires": "2026-12-24T15:00:00-05:00",
-        "ends": "2026-12-25T13:00:00-05:00",
-        "headline": "Coastal Flood Watch issued December 24 at 2:39AM EST until December 25 at 1:00PM EST by NWS Caribou ME",
-        "description": "* WHAT...For the coastal flood statement, minor splashover is\npossible. For the coastal flood watch, overtopping of exposed\ncoastal roads is possible. Up to 2 feet of inundation is\npossible along the immediate shoreline. Major beach erosion\nwith overtopping to dune structures is expected.\n\n* WHERE...Coastal Hancock and Coastal Washington Counties.\n\n* WHEN...For the Coastal Flood Statement, Thursday evening. For\nthe Coastal Flood Watch, from Friday morning through Friday\nafternoon.\n\n* IMPACTS...For the coastal flood statement, persistent southeast\nwinds and enhanced swells will bring minor splash-over to\ncoastal roads, but inundation is not expected. For the coastal\nflood watch, large breaking waves may cause overtopping of\nexposed coastal roads. In addition, road debris and minor road\ndamage could close some roadways. Major beach erosion with\novertopping to dune structures is expected.",
-        "instruction": "A Coastal Flood Watch means that conditions favorable for\nflooding are expected to develop. Coastal residents should be\nalert for later statements or warnings, and take action to\nprotect property.",
-        "sender_name": "NWS Caribou ME"
-      },
-      {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.07bc2b2aabc5c20967bf68238997e4a9ce74dbb6.001.2",
-        "event": "Coastal Flood Statement",
-        "severity": "Minor",
-        "certainty": "Likely",
-        "urgency": "Expected",
-        "effective": "2026-12-24T02:39:00-05:00",
-        "onset": "2026-12-24T21:00:00-05:00",
-        "expires": "2026-12-24T15:00:00-05:00",
-        "ends": "2026-12-25T00:00:00-05:00",
-        "headline": "Coastal Flood Statement issued December 24 at 2:39AM EST until December 25 at 12:00AM EST by NWS Caribou ME",
-        "description": "* WHAT...For the coastal flood statement, minor splashover is\npossible. For the coastal flood watch, overtopping of exposed\ncoastal roads is possible. Up to 2 feet of inundation is\npossible along the immediate shoreline. Major beach erosion\nwith overtopping to dune structures is expected.\n\n* WHERE...Coastal Hancock and Coastal Washington Counties.\n\n* WHEN...For the Coastal Flood Statement, Thursday evening. For\nthe Coastal Flood Watch, from Friday morning through Friday\nafternoon.\n\n* IMPACTS...For the coastal flood statement, persistent southeast\nwinds and enhanced swells will bring minor splash-over to\ncoastal roads, but inundation is not expected. For the coastal\nflood watch, large breaking waves may cause overtopping of\nexposed coastal roads. In addition, road debris and minor road\ndamage could close some roadways. Major beach erosion with\novertopping to dune structures is expected.",
-        "instruction": "A Coastal Flood Watch means that conditions favorable for\nflooding are expected to develop. Coastal residents should be\nalert for later statements or warnings, and take action to\nprotect property.",
-        "sender_name": "NWS Caribou ME"
-      },
-      {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2c4dba3940b08c91b1459ecf85ed13dc923b06f3.001.1",
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8b25e40f43ed88f7dfc8e161aa4975d9582ea3c9.001.1",
         "event": "Flood Watch",
         "severity": "Severe",
         "certainty": "Possible",
         "urgency": "Future",
-        "effective": "2026-12-24T01:17:00-05:00",
-        "onset": "2026-12-24T13:00:00-05:00",
-        "expires": "2026-12-24T15:00:00-05:00",
+        "effective": "2026-12-24T14:18:00-05:00",
+        "onset": "2026-12-24T14:18:00-05:00",
+        "expires": "2026-12-24T22:30:00-05:00",
         "ends": "2026-12-25T19:00:00-05:00",
-        "headline": "Flood Watch issued December 24 at 1:17AM EST until December 25 at 7:00PM EST by NWS Caribou ME",
-        "description": "* WHAT...Flooding caused by excessive rainfall continues to be\npossible.\n\n* WHERE...Portions of Central Highlands, Coastal DownEast, Far\nEastern, Interior DownEast, Penobscot Valley, and north central\nMaine, including the following areas, in Central Highlands Maine,\nCentral Piscataquis, Northern Penobscot and Southern Piscataquis.\nIn Coastal DownEast Maine, Coastal Hancock and Coastal Washington.\nIn Far Eastern Maine, Northern Washington and Southeast Aroostook.\nIn Interior DownEast Maine, Central Washington and Interior\nHancock. In Penobscot Valley Maine, Central Penobscot and Southern\nPenobscot. In north central Maine, Northern Piscataquis.\n\n* WHEN...From 1 PM EST this afternoon through Friday evening.\n\n* IMPACTS...Excessive runoff may result in flooding of smaller\nrivers, creeks, streams, and other low-lying and flood-prone\nlocations. Creeks and streams may rise out of their banks. Flooding\nmay occur in poor drainage and urban areas.\n\n* ADDITIONAL DETAILS...\n- 2 to 4 inches of rain with locally higher amounts are expected\nThursday Afternoon into Friday. Heaviest rainfall rates will be\nThursday night into early Friday morning. The primary risks for\nflooding are on area small rivers, streams and creeks. In\naddition, significant urban flooding is possible with heavier\nrainfall rates. Please keep an eye on the situation and listen\nfor possible warnings.\n- For flood safety visit www.weather.gov/safety/flood",
+        "headline": "Flood Watch issued December 24 at 2:18PM EST until December 25 at 7:00PM EST by NWS Caribou ME",
+        "description": "* WHAT...Flooding caused by excessive rainfall continues to be\npossible.\n\n* WHERE...Portions of Central Highlands, Coastal DownEast, Far\nEastern, Interior DownEast, Penobscot Valley, and north central\nMaine, including the following areas, in Central Highlands Maine,\nCentral Piscataquis, Northern Penobscot and Southern Piscataquis.\nIn Coastal DownEast Maine, Coastal Hancock and Coastal Washington.\nIn Far Eastern Maine, Northern Washington and Southeast Aroostook.\nIn Interior DownEast Maine, Central Washington and Interior\nHancock. In Penobscot Valley Maine, Central Penobscot and Southern\nPenobscot. In north central Maine, Northern Piscataquis.\n\n* WHEN...Through Friday evening.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nCreeks and streams may rise out of their banks. Flooding may occur\nin poor drainage and urban areas.\n\n* ADDITIONAL DETAILS...\n- 2 to 4 inches of rain with locally higher amounts are expected\ntonight into Friday morning. Heaviest rainfall rates will be\novernight. The primary risks for flooding are on area small\nrivers, streams and creeks. In addition, significant urban\nflooding is possible with heavier rainfall rates. Please keep an\neye on the situation and listen for possible warnings.\n- For flood safety visit www.weather.gov/safety/flood",
         "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
         "sender_name": "NWS Caribou ME"
       },
       {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.76122dce3ca81c311e5450f951763419a4569167.001.1",
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.14b394275f0526261748e4d96682d7e246594959.001.1",
         "event": "Storm Warning",
         "severity": "Severe",
         "certainty": "Observed",
         "urgency": "Immediate",
-        "effective": "2026-12-24T01:14:00-05:00",
+        "effective": "2026-12-24T14:26:00-05:00",
         "onset": "2026-12-24T15:00:00-05:00",
-        "expires": "2026-12-24T15:00:00-05:00",
+        "expires": "2026-12-24T22:30:00-05:00",
         "ends": "2026-12-25T07:00:00-05:00",
-        "headline": "Storm Warning issued December 24 at 1:14AM EST until December 25 at 7:00AM EST by NWS Caribou ME",
-        "description": "* WHAT...South winds 30 to 40 kt with gusts up to 60 kt and seas\n13 to 18 ft expected.\n\n* WHERE...Intra Coastal Waters from Schoodic Point, ME to\nStonington, ME.\n\n* WHEN...From 3 PM this afternoon to 7 AM EST Friday.\n\n* IMPACTS...Storm force winds and hazardous seas will capsize or\ndamage vessels and reduce visibility.",
+        "headline": "Storm Warning issued December 24 at 2:26PM EST until December 25 at 7:00AM EST by NWS Caribou ME",
+        "description": "* WHAT...South winds 30 to 40 kt with gusts up to 60 kt and seas\n13 to 18 ft expected.\n\n* WHERE...Intra Coastal Waters from Schoodic Point, ME to\nStonington, ME.\n\n* WHEN...Until 7 AM EST Friday.\n\n* IMPACTS...Storm force winds and hazardous seas will capsize or\ndamage vessels and reduce visibility.",
         "instruction": "Mariners should remain in port, alter course, and/or secure the\nvessel for severe conditions.",
         "sender_name": "NWS Caribou ME"
       }
@@ -2016,8 +2016,8 @@
       "start": "2026-12-24",
       "end": "2026-12-30"
     },
-    "generated_at_utc": "2026-12-24T12:31:25+00:00",
-    "generated_at_local": "2026-12-24T07:31:25-05:00",
+    "generated_at_utc": "2026-12-24T20:00:17+00:00",
+    "generated_at_local": "2026-12-24T15:00:16-05:00",
     "hilo": [
       {
         "t": "2026-12-24 03:57",
