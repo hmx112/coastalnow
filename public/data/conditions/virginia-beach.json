@@ -2,12 +2,12 @@
   "schema_version": 1,
   "location": "virginia-beach",
   "timezone": "America/New_York",
-  "generated_at_utc": "2026-12-24T10:44:06+00:00",
+  "generated_at_utc": "2026-12-24T10:54:40+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-24T10:44:06+00:00"
+      "fetched_at_utc": "2026-12-24T10:54:40+00:00"
     },
     "forecast": {
       "source": "NWS",
@@ -1908,6 +1908,21 @@
     "status": "ok",
     "items": [
       {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b1ba36c6e3096bba5e04923be1ce4c2820c54c11.002.1",
+        "event": "Flood Watch",
+        "severity": "Severe",
+        "certainty": "Possible",
+        "urgency": "Future",
+        "effective": "2026-12-24T05:52:00-05:00",
+        "onset": "2026-12-24T05:52:00-05:00",
+        "expires": "2026-12-24T14:00:00-05:00",
+        "ends": "2026-12-24T16:00:00-05:00",
+        "headline": "Flood Watch issued December 24 at 5:52AM EST until December 24 at 4:00PM EST by NWS Wakefield VA",
+        "description": "* WHAT...Flooding caused by excessive rainfall continues to be\npossible.\n\n* WHERE...Portions of northeast North Carolina, including the\nfollowing areas, Camden, Chowan, Eastern Currituck, Gates,\nPasquotank, Perquimans and Western Currituck and southeast\nVirginia, including the following areas, Chesapeake,\nHampton/Poquoson, Isle of Wight, James City, Newport News, Norfolk,\nPortsmouth, Suffolk, Virginia Beach and York.\n\n* WHEN...Until 4 PM EST this afternoon.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\n\n* ADDITIONAL DETAILS...\n- Moisture streaming north ahead of a strong cold front will bring\nseveral rounds of heavy rain to the Hampton Roads region and\nNortheast North Carolina. The first round overnight into early\nthis morning produced locally up to 3 to 4 inches of rain in\nportions of northeast North Carolina and southside Hampton Roads.\nAdditionally, very high instantaneous rainfall rates are\nexpected, which could cause flooding in urban and other low-lying\nlocations through this afternoon. Rain continues tonight, but the\nflood threat should diminish as lighter rainfall rates are\nexpected.\n- http://www.weather.gov/safety/flood",
+        "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
+        "sender_name": "NWS Wakefield VA"
+      },
+      {
         "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8225c52e29df17bf98f59677549e871757dc7adf.002.1",
         "event": "High Surf Advisory",
         "severity": "Minor",
@@ -1920,21 +1935,6 @@
         "headline": "High Surf Advisory issued December 24 at 2:43AM EST until December 25 at 4:00AM EST by NWS Wakefield VA",
         "description": "* WHAT...Large breaking waves of 7 to 9 feet in the surf zone.\n\n* WHERE...In North Carolina, Eastern Currituck County. In\nVirginia, Virginia Beach.\n\n* WHEN...Until 4 AM EST Friday.\n\n* IMPACTS...Dangerous swimming and surfing conditions and\nlocalized beach erosion.",
         "instruction": "Inexperienced swimmers should remain out of the water due to\ndangerous surf conditions.",
-        "sender_name": "NWS Wakefield VA"
-      },
-      {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.174711a97b098674a2aa5cc4e4ad2a062bd36e00.001.1",
-        "event": "Flood Watch",
-        "severity": "Severe",
-        "certainty": "Possible",
-        "urgency": "Future",
-        "effective": "2026-12-24T02:17:00-05:00",
-        "onset": "2026-12-24T02:17:00-05:00",
-        "expires": "2026-12-24T10:30:00-05:00",
-        "ends": "2026-12-24T16:00:00-05:00",
-        "headline": "Flood Watch issued December 24 at 2:17AM EST until December 24 at 4:00PM EST by NWS Wakefield VA",
-        "description": "* WHAT...Flooding caused by excessive rainfall is possible.\n\n* WHERE...Portions of northeast North Carolina, including the\nfollowing areas, Camden, Chowan, Eastern Currituck, Gates,\nPasquotank, Perquimans and Western Currituck and southeast\nVirginia, including the following areas, Chesapeake,\nHampton/Poquoson, Isle of Wight, James City, Newport News, Norfolk,\nPortsmouth, Suffolk, Virginia Beach and York.\n\n* WHEN...Through this afternoon.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\n\n* ADDITIONAL DETAILS...\n- Moisture streaming north ahead of a strong cold front will bring\nseveral rounds of heavy rain to the Hampton Roads region and\nNortheast North Carolina east of the Chowan River. Total rainfall\namounts are expected to be 2 to 3 inches with locally higher\namounts. Additionally, very high instantaneous rainfall rates are\nexpected, which could cause flooding in urban and other low-lying\nlocations through this afternoon. Rain continues tonight, but the\nflood threat should diminish as lighter rainfall rates are\nexpected.\n- http://www.weather.gov/safety/flood",
-        "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
         "sender_name": "NWS Wakefield VA"
       },
       {
@@ -2597,5 +2597,5 @@
       "grid_y": 54
     }
   },
-  "refresh_state": "live"
+  "refresh_state": "alerts-only"
 }
