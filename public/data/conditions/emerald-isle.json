@@ -2,59 +2,35 @@
   "schema_version": 1,
   "location": "emerald-isle",
   "timezone": "America/New_York",
-  "generated_at_utc": "2026-12-24T10:54:30+00:00",
+  "generated_at_utc": "2026-12-24T12:32:12+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-24T10:54:30+00:00"
+      "fetched_at_utc": "2026-12-24T12:32:12+00:00"
     },
     "forecast": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-24T10:43:13+00:00"
+      "fetched_at_utc": "2026-12-24T12:32:12+00:00"
     },
     "marine": {
       "source": "NWS forecastGridData",
       "status": "ok",
-      "fetched_at_utc": "2026-12-24T10:43:13+00:00"
+      "fetched_at_utc": "2026-12-24T12:32:12+00:00"
     },
     "tide": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-24T00:25:13+00:00"
+      "fetched_at_utc": "2026-12-24T12:31:24+00:00"
     },
     "water_temperature": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "unavailable",
-      "fetched_at_utc": "2026-12-24T10:43:13+00:00"
+      "fetched_at_utc": "2026-12-24T12:32:12+00:00"
     }
   },
   "hourly": [
-    {
-      "time": "2026-12-24T05:00:00-05:00",
-      "wind_mph": 25.0,
-      "gust_mph": 33.373,
-      "wind_direction_deg": 180.0,
-      "precip_probability_pct": 79.0,
-      "air_temperature_f": 67.0,
-      "wave_height_ft": 8.0,
-      "wave_period_s": 9.0,
-      "water_temperature_f": null,
-      "condition_text": "Showers And Thunderstorms"
-    },
-    {
-      "time": "2026-12-24T06:00:00-05:00",
-      "wind_mph": 25.0,
-      "gust_mph": 33.373,
-      "wind_direction_deg": 180.0,
-      "precip_probability_pct": 72.0,
-      "air_temperature_f": 67.0,
-      "wave_height_ft": 8.0,
-      "wave_period_s": 9.0,
-      "water_temperature_f": null,
-      "condition_text": "Showers And Thunderstorms Likely"
-    },
     {
       "time": "2026-12-24T07:00:00-05:00",
       "wind_mph": 25.0,
@@ -1902,6 +1878,30 @@
       "wave_period_s": null,
       "water_temperature_f": null,
       "condition_text": "Sunny"
+    },
+    {
+      "time": "2026-12-30T17:00:00-05:00",
+      "wind_mph": 8.0,
+      "gust_mph": 13.809,
+      "wind_direction_deg": 0.0,
+      "precip_probability_pct": 1.0,
+      "air_temperature_f": 48.0,
+      "wave_height_ft": 2.0,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Sunny"
+    },
+    {
+      "time": "2026-12-30T18:00:00-05:00",
+      "wind_mph": 8.0,
+      "gust_mph": 12.659,
+      "wind_direction_deg": 0.0,
+      "precip_probability_pct": 1.0,
+      "air_temperature_f": 46.0,
+      "wave_height_ft": 2.0,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Mostly Clear"
     }
   ],
   "alerts": {
@@ -1920,21 +1920,6 @@
         "headline": "Flash Flood Warning issued December 24 at 5:00AM EST until December 24 at 8:00AM EST by NWS Newport/Morehead City NC",
         "description": "FFWMHX\n\nThe National Weather Service in Newport/Morehead City has issued a\n\n* Flash Flood Warning for...\nSouthwestern Carteret County in eastern North Carolina...\nSoutheastern Onslow County in eastern North Carolina...\n\n* Until 800 AM EST.\n\n* At 500 AM EST, Doppler radar indicated heavy rain across the warned\narea. Between 1 and 3 inches of rain have fallen. Additional\nrainfall amounts of 1 to 2 inches are possible in the warned area.\nFlash flooding is ongoing or expected to begin shortly.\n\nHAZARD...Flash flooding caused by heavy rain.\n\nSOURCE...Radar indicated.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nMorehead City, North Topsail Beach, Stella, Swansboro, Hubert, Cape\nCarteret, Silverdale, Dixon, Folkstone, Kuhns, Peletier, Broad\nCreek, Bogue, Hammocks Beach, Onslow Beach, Sneads Ferry, Hammocks\nBeach State Park, Sea View Pier and Bogue Inlet Pier.",
         "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pass this information to the National\nWeather Service when you can do so safely.",
-        "sender_name": "NWS Newport/Morehead City NC"
-      },
-      {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.aa83e3efd01c093c60d668292b4b5678a0b5c5ba.001.1",
-        "event": "Flood Advisory",
-        "severity": "Minor",
-        "certainty": "Likely",
-        "urgency": "Expected",
-        "effective": "2026-12-24T03:14:00-05:00",
-        "onset": "2026-12-24T03:14:00-05:00",
-        "expires": "2026-12-24T06:30:00-05:00",
-        "ends": "2026-12-24T06:30:00-05:00",
-        "headline": "Flood Advisory issued December 24 at 3:14AM EST until December 24 at 6:30AM EST by NWS Newport/Morehead City NC",
-        "description": "* WHAT...Flooding caused by excessive rainfall is expected.\n\n* WHERE...Western Carteret County in eastern North Carolina...\nSouthwestern Craven County in eastern North Carolina...\nSoutheastern Duplin County in eastern North Carolina...\nSouthern Jones County in eastern North Carolina...\nOnslow County in eastern North Carolina...\n\n* WHEN...Until 630 AM EST.\n\n* IMPACTS...Minor flooding in low-lying and poor drainage areas.\n\n* ADDITIONAL DETAILS...\n- At 314 AM EST, Doppler radar indicated heavy rain. Minor flooding\nis ongoing or expected to begin shortly in the advisory area.\nBetween 1 and 2 inches of rain have fallen.\n- Additional rainfall amounts of 1 to 2 inches are expected over\nthe area. This additional rain will result in minor flooding.\n- Some locations that will experience flooding include...\nJacksonville, Morehead City, North Topsail Beach, Pumpkin Center,\nPiney Green, Camp Lejeune Center, New River Station, Half Moon,\nStella, Swansboro, Hubert, Cape Carteret, Richlands, Maysville,\nKellum, Midway Park, Verona, Catherine Lake, Dixon and\nSilverdale.\n- http://www.weather.gov/safety/flood",
-        "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.",
         "sender_name": "NWS Newport/Morehead City NC"
       },
       {
@@ -2043,32 +2028,12 @@
     "prediction_mode": "hilo-derived",
     "curve_source": "derived_from_noaa_hilo",
     "range": {
-      "start": "2026-12-23",
-      "end": "2026-12-29"
+      "start": "2026-12-24",
+      "end": "2026-12-30"
     },
-    "generated_at_utc": "2026-12-24T00:25:13+00:00",
-    "generated_at_local": "2026-12-23T19:25:13-05:00",
+    "generated_at_utc": "2026-12-24T12:31:24+00:00",
+    "generated_at_local": "2026-12-24T07:31:24-05:00",
     "hilo": [
-      {
-        "t": "2026-12-22 05:27",
-        "v": 2.947,
-        "type": "H"
-      },
-      {
-        "t": "2026-12-22 12:04",
-        "v": -0.174,
-        "type": "L"
-      },
-      {
-        "t": "2026-12-22 17:43",
-        "v": 1.906,
-        "type": "H"
-      },
-      {
-        "t": "2026-12-22 23:40",
-        "v": -0.502,
-        "type": "L"
-      },
       {
         "t": "2026-12-23 06:21",
         "v": 3.081,
@@ -2218,201 +2183,29 @@
         "t": "2026-12-30 18:58",
         "v": -0.095,
         "type": "L"
+      },
+      {
+        "t": "2026-12-31 01:26",
+        "v": 2.198,
+        "type": "H"
+      },
+      {
+        "t": "2026-12-31 07:47",
+        "v": 0.232,
+        "type": "L"
+      },
+      {
+        "t": "2026-12-31 13:38",
+        "v": 1.811,
+        "type": "H"
+      },
+      {
+        "t": "2026-12-31 19:48",
+        "v": -0.042,
+        "type": "L"
       }
     ],
     "curve": [
-      {
-        "t": "2026-12-23 00:00",
-        "v": -0.48
-      },
-      {
-        "t": "2026-12-23 00:30",
-        "v": -0.366
-      },
-      {
-        "t": "2026-12-23 01:00",
-        "v": -0.162
-      },
-      {
-        "t": "2026-12-23 01:30",
-        "v": 0.123
-      },
-      {
-        "t": "2026-12-23 02:00",
-        "v": 0.472
-      },
-      {
-        "t": "2026-12-23 02:30",
-        "v": 0.865
-      },
-      {
-        "t": "2026-12-23 03:00",
-        "v": 1.282
-      },
-      {
-        "t": "2026-12-23 03:30",
-        "v": 1.7
-      },
-      {
-        "t": "2026-12-23 04:00",
-        "v": 2.095
-      },
-      {
-        "t": "2026-12-23 04:30",
-        "v": 2.445
-      },
-      {
-        "t": "2026-12-23 05:00",
-        "v": 2.732
-      },
-      {
-        "t": "2026-12-23 05:30",
-        "v": 2.94
-      },
-      {
-        "t": "2026-12-23 06:00",
-        "v": 3.057
-      },
-      {
-        "t": "2026-12-23 06:30",
-        "v": 3.077
-      },
-      {
-        "t": "2026-12-23 07:00",
-        "v": 3.001
-      },
-      {
-        "t": "2026-12-23 07:30",
-        "v": 2.834
-      },
-      {
-        "t": "2026-12-23 08:00",
-        "v": 2.587
-      },
-      {
-        "t": "2026-12-23 08:30",
-        "v": 2.272
-      },
-      {
-        "t": "2026-12-23 09:00",
-        "v": 1.908
-      },
-      {
-        "t": "2026-12-23 09:30",
-        "v": 1.514
-      },
-      {
-        "t": "2026-12-23 10:00",
-        "v": 1.114
-      },
-      {
-        "t": "2026-12-23 10:30",
-        "v": 0.73
-      },
-      {
-        "t": "2026-12-23 11:00",
-        "v": 0.383
-      },
-      {
-        "t": "2026-12-23 11:30",
-        "v": 0.093
-      },
-      {
-        "t": "2026-12-23 12:00",
-        "v": -0.123
-      },
-      {
-        "t": "2026-12-23 12:30",
-        "v": -0.254
-      },
-      {
-        "t": "2026-12-23 13:00",
-        "v": -0.293
-      },
-      {
-        "t": "2026-12-23 13:30",
-        "v": -0.241
-      },
-      {
-        "t": "2026-12-23 14:00",
-        "v": -0.107
-      },
-      {
-        "t": "2026-12-23 14:30",
-        "v": 0.1
-      },
-      {
-        "t": "2026-12-23 15:00",
-        "v": 0.362
-      },
-      {
-        "t": "2026-12-23 15:30",
-        "v": 0.662
-      },
-      {
-        "t": "2026-12-23 16:00",
-        "v": 0.975
-      },
-      {
-        "t": "2026-12-23 16:30",
-        "v": 1.279
-      },
-      {
-        "t": "2026-12-23 17:00",
-        "v": 1.549
-      },
-      {
-        "t": "2026-12-23 17:30",
-        "v": 1.766
-      },
-      {
-        "t": "2026-12-23 18:00",
-        "v": 1.913
-      },
-      {
-        "t": "2026-12-23 18:30",
-        "v": 1.979
-      },
-      {
-        "t": "2026-12-23 19:00",
-        "v": 1.958
-      },
-      {
-        "t": "2026-12-23 19:30",
-        "v": 1.849
-      },
-      {
-        "t": "2026-12-23 20:00",
-        "v": 1.66
-      },
-      {
-        "t": "2026-12-23 20:30",
-        "v": 1.404
-      },
-      {
-        "t": "2026-12-23 21:00",
-        "v": 1.099
-      },
-      {
-        "t": "2026-12-23 21:30",
-        "v": 0.765
-      },
-      {
-        "t": "2026-12-23 22:00",
-        "v": 0.426
-      },
-      {
-        "t": "2026-12-23 22:30",
-        "v": 0.105
-      },
-      {
-        "t": "2026-12-23 23:00",
-        "v": -0.175
-      },
-      {
-        "t": "2026-12-23 23:30",
-        "v": -0.394
-      },
       {
         "t": "2026-12-24 00:00",
         "v": -0.539
@@ -2604,6 +2397,198 @@
       {
         "t": "2026-12-24 23:30",
         "v": 0.052
+      },
+      {
+        "t": "2026-12-25 00:00",
+        "v": -0.229
+      },
+      {
+        "t": "2026-12-25 00:30",
+        "v": -0.446
+      },
+      {
+        "t": "2026-12-25 01:00",
+        "v": -0.584
+      },
+      {
+        "t": "2026-12-25 01:30",
+        "v": -0.633
+      },
+      {
+        "t": "2026-12-25 02:00",
+        "v": -0.584
+      },
+      {
+        "t": "2026-12-25 02:30",
+        "v": -0.432
+      },
+      {
+        "t": "2026-12-25 03:00",
+        "v": -0.186
+      },
+      {
+        "t": "2026-12-25 03:30",
+        "v": 0.141
+      },
+      {
+        "t": "2026-12-25 04:00",
+        "v": 0.529
+      },
+      {
+        "t": "2026-12-25 04:30",
+        "v": 0.957
+      },
+      {
+        "t": "2026-12-25 05:00",
+        "v": 1.402
+      },
+      {
+        "t": "2026-12-25 05:30",
+        "v": 1.837
+      },
+      {
+        "t": "2026-12-25 06:00",
+        "v": 2.238
+      },
+      {
+        "t": "2026-12-25 06:30",
+        "v": 2.583
+      },
+      {
+        "t": "2026-12-25 07:00",
+        "v": 2.852
+      },
+      {
+        "t": "2026-12-25 07:30",
+        "v": 3.03
+      },
+      {
+        "t": "2026-12-25 08:00",
+        "v": 3.107
+      },
+      {
+        "t": "2026-12-25 08:30",
+        "v": 3.08
+      },
+      {
+        "t": "2026-12-25 09:00",
+        "v": 2.955
+      },
+      {
+        "t": "2026-12-25 09:30",
+        "v": 2.738
+      },
+      {
+        "t": "2026-12-25 10:00",
+        "v": 2.443
+      },
+      {
+        "t": "2026-12-25 10:30",
+        "v": 2.085
+      },
+      {
+        "t": "2026-12-25 11:00",
+        "v": 1.685
+      },
+      {
+        "t": "2026-12-25 11:30",
+        "v": 1.267
+      },
+      {
+        "t": "2026-12-25 12:00",
+        "v": 0.854
+      },
+      {
+        "t": "2026-12-25 12:30",
+        "v": 0.47
+      },
+      {
+        "t": "2026-12-25 13:00",
+        "v": 0.137
+      },
+      {
+        "t": "2026-12-25 13:30",
+        "v": -0.127
+      },
+      {
+        "t": "2026-12-25 14:00",
+        "v": -0.305
+      },
+      {
+        "t": "2026-12-25 14:30",
+        "v": -0.388
+      },
+      {
+        "t": "2026-12-25 15:00",
+        "v": -0.374
+      },
+      {
+        "t": "2026-12-25 15:30",
+        "v": -0.268
+      },
+      {
+        "t": "2026-12-25 16:00",
+        "v": -0.08
+      },
+      {
+        "t": "2026-12-25 16:30",
+        "v": 0.177
+      },
+      {
+        "t": "2026-12-25 17:00",
+        "v": 0.483
+      },
+      {
+        "t": "2026-12-25 17:30",
+        "v": 0.817
+      },
+      {
+        "t": "2026-12-25 18:00",
+        "v": 1.154
+      },
+      {
+        "t": "2026-12-25 18:30",
+        "v": 1.469
+      },
+      {
+        "t": "2026-12-25 19:00",
+        "v": 1.739
+      },
+      {
+        "t": "2026-12-25 19:30",
+        "v": 1.944
+      },
+      {
+        "t": "2026-12-25 20:00",
+        "v": 2.07
+      },
+      {
+        "t": "2026-12-25 20:30",
+        "v": 2.107
+      },
+      {
+        "t": "2026-12-25 21:00",
+        "v": 2.052
+      },
+      {
+        "t": "2026-12-25 21:30",
+        "v": 1.908
+      },
+      {
+        "t": "2026-12-25 22:00",
+        "v": 1.687
+      },
+      {
+        "t": "2026-12-25 22:30",
+        "v": 1.402
+      },
+      {
+        "t": "2026-12-25 23:00",
+        "v": 1.074
+      },
+      {
+        "t": "2026-12-25 23:30",
+        "v": 0.724
       }
     ]
   },
@@ -2657,5 +2642,5 @@
       "grid_y": 53
     }
   },
-  "refresh_state": "alerts-only"
+  "refresh_state": "live"
 }

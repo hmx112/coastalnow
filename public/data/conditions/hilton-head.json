@@ -2,59 +2,35 @@
   "schema_version": 1,
   "location": "hilton-head",
   "timezone": "America/New_York",
-  "generated_at_utc": "2026-12-24T10:54:31+00:00",
+  "generated_at_utc": "2026-12-24T12:32:19+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-24T10:54:31+00:00"
+      "fetched_at_utc": "2026-12-24T12:32:19+00:00"
     },
     "forecast": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-24T10:43:19+00:00"
+      "fetched_at_utc": "2026-12-24T12:32:19+00:00"
     },
     "marine": {
       "source": "NWS forecastGridData",
       "status": "ok",
-      "fetched_at_utc": "2026-12-24T10:43:19+00:00"
+      "fetched_at_utc": "2026-12-24T12:32:19+00:00"
     },
     "tide": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-24T00:25:14+00:00"
+      "fetched_at_utc": "2026-12-24T12:31:24+00:00"
     },
     "water_temperature": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "unavailable",
-      "fetched_at_utc": "2026-12-24T10:43:19+00:00"
+      "fetched_at_utc": "2026-12-24T12:32:19+00:00"
     }
   },
   "hourly": [
-    {
-      "time": "2026-12-24T05:00:00-05:00",
-      "wind_mph": 22.0,
-      "gust_mph": 32.222,
-      "wind_direction_deg": 180.0,
-      "precip_probability_pct": 31.0,
-      "air_temperature_f": 64.0,
-      "wave_height_ft": 4.0,
-      "wave_period_s": 7.0,
-      "water_temperature_f": null,
-      "condition_text": "Chance Showers And Thunderstorms"
-    },
-    {
-      "time": "2026-12-24T06:00:00-05:00",
-      "wind_mph": 21.0,
-      "gust_mph": 29.92,
-      "wind_direction_deg": 180.0,
-      "precip_probability_pct": 34.0,
-      "air_temperature_f": 64.0,
-      "wave_height_ft": 5.0,
-      "wave_period_s": 7.0,
-      "water_temperature_f": null,
-      "condition_text": "Chance Showers And Thunderstorms"
-    },
     {
       "time": "2026-12-24T07:00:00-05:00",
       "wind_mph": 18.0,
@@ -1902,38 +1878,62 @@
       "wave_period_s": null,
       "water_temperature_f": null,
       "condition_text": "Mostly Sunny"
+    },
+    {
+      "time": "2026-12-30T17:00:00-05:00",
+      "wind_mph": 7.0,
+      "gust_mph": 13.809,
+      "wind_direction_deg": 0.0,
+      "precip_probability_pct": 0.0,
+      "air_temperature_f": 52.0,
+      "wave_height_ft": 2.0,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Mostly Sunny"
+    },
+    {
+      "time": "2026-12-30T18:00:00-05:00",
+      "wind_mph": 7.0,
+      "gust_mph": 13.809,
+      "wind_direction_deg": 0.0,
+      "precip_probability_pct": 0.0,
+      "air_temperature_f": 50.0,
+      "wave_height_ft": 2.0,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Partly Cloudy"
     }
   ],
   "alerts": {
     "status": "ok",
     "items": [
       {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f606a4eb5f1540ca8b5550fe46d944dee31943a8.001.1",
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.22b0c74ea7c11c4cafc2c16c09fe369cd0b619fd.001.1",
         "event": "High Surf Advisory",
         "severity": "Minor",
         "certainty": "Likely",
         "urgency": "Expected",
-        "effective": "2026-12-24T01:41:00-05:00",
-        "onset": "2026-12-24T01:41:00-05:00",
-        "expires": "2026-12-24T09:45:00-05:00",
+        "effective": "2026-12-24T06:38:00-05:00",
+        "onset": "2026-12-24T06:38:00-05:00",
+        "expires": "2026-12-24T13:00:00-05:00",
         "ends": "2026-12-24T13:00:00-05:00",
-        "headline": "High Surf Advisory issued December 24 at 1:41AM EST until December 24 at 1:00PM EST by NWS Charleston SC",
-        "description": "* WHAT...Large breaking waves of 4 to 6 feet expected in the\nsurf zone.\n\n* WHERE...Beaufort, Coastal Colleton, and Charleston Counties.\n\n* WHEN...Until 1 PM EST Thursday.\n\n* IMPACTS...Dangerous swimming and surfing conditions and\nlocalized beach erosion.",
+        "headline": "High Surf Advisory issued December 24 at 6:38AM EST until December 24 at 1:00PM EST by NWS Charleston SC",
+        "description": "* WHAT...Large breaking waves of 4 to 6 feet in the surf zone.\n\n* WHERE...Beaufort, Coastal Colleton and Charleston Counties.\n\n* WHEN...Until 1 PM EST this afternoon.\n\n* IMPACTS...Dangerous swimming and surfing conditions and\nlocalized beach erosion.",
         "instruction": "Inexperienced swimmers should remain out of the water due to\ndangerous surf conditions.",
         "sender_name": "NWS Charleston SC"
       },
       {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.14cfc049f6db979cf01ff9ad4895e5d30b66895e.006.1",
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.239287a954824dec4bcd539aa99a9a11750c6f3a.006.1",
         "event": "Small Craft Advisory",
         "severity": "Minor",
         "certainty": "Likely",
         "urgency": "Expected",
-        "effective": "2026-12-24T01:42:00-05:00",
-        "onset": "2026-12-24T01:42:00-05:00",
-        "expires": "2026-12-24T09:45:00-05:00",
+        "effective": "2026-12-24T06:38:00-05:00",
+        "onset": "2026-12-24T06:38:00-05:00",
+        "expires": "2026-12-24T14:45:00-05:00",
         "ends": "2026-12-25T15:00:00-05:00",
-        "headline": "Small Craft Advisory issued December 24 at 1:42AM EST until December 25 at 3:00PM EST by NWS Charleston SC",
-        "description": "* WHAT...West winds 20 to 30 kt and seas 5 to 8 ft.\n\n* WHERE...Edisto Beach to Savannah out 20 NM.\n\n* WHEN...Until 3 PM EST Friday.\n\n* IMPACTS...Conditions will be hazardous to small craft.",
+        "headline": "Small Craft Advisory issued December 24 at 6:38AM EST until December 25 at 3:00PM EST by NWS Charleston SC",
+        "description": "* WHAT...West winds 20 to 30 kt and seas 4 to 7 ft.\n\n* WHERE...Edisto Beach to Savannah out 20 NM.\n\n* WHEN...Until 3 PM EST Friday.\n\n* IMPACTS...Conditions will be hazardous to small craft.",
         "instruction": "Inexperienced mariners, especially those operating smaller\nvessels, should avoid navigating in hazardous conditions.",
         "sender_name": "NWS Charleston SC"
       }
@@ -1968,32 +1968,12 @@
     "prediction_mode": "harmonic",
     "curve_source": "noaa_interval",
     "range": {
-      "start": "2026-12-23",
-      "end": "2026-12-29"
+      "start": "2026-12-24",
+      "end": "2026-12-30"
     },
-    "generated_at_utc": "2026-12-24T00:25:14+00:00",
-    "generated_at_local": "2026-12-23T19:25:14-05:00",
+    "generated_at_utc": "2026-12-24T12:31:24+00:00",
+    "generated_at_local": "2026-12-24T07:31:24-05:00",
     "hilo": [
-      {
-        "t": "2026-12-23 01:00",
-        "v": -0.695,
-        "type": "L"
-      },
-      {
-        "t": "2026-12-23 07:17",
-        "v": 8.381,
-        "type": "H"
-      },
-      {
-        "t": "2026-12-23 13:44",
-        "v": -0.376,
-        "type": "L"
-      },
-      {
-        "t": "2026-12-23 19:36",
-        "v": 7.033,
-        "type": "H"
-      },
       {
         "t": "2026-12-24 01:54",
         "v": -0.9,
@@ -2128,201 +2108,29 @@
         "t": "2026-12-30 19:52",
         "v": 0.238,
         "type": "L"
+      },
+      {
+        "t": "2026-12-31 02:16",
+        "v": 6.592,
+        "type": "H"
+      },
+      {
+        "t": "2026-12-31 08:24",
+        "v": 0.759,
+        "type": "L"
+      },
+      {
+        "t": "2026-12-31 14:33",
+        "v": 6.162,
+        "type": "H"
+      },
+      {
+        "t": "2026-12-31 20:44",
+        "v": 0.376,
+        "type": "L"
       }
     ],
     "curve": [
-      {
-        "t": "2026-12-23 00:00",
-        "v": -0.11
-      },
-      {
-        "t": "2026-12-23 00:30",
-        "v": -0.539
-      },
-      {
-        "t": "2026-12-23 01:00",
-        "v": -0.695
-      },
-      {
-        "t": "2026-12-23 01:30",
-        "v": -0.533
-      },
-      {
-        "t": "2026-12-23 02:00",
-        "v": -0.045
-      },
-      {
-        "t": "2026-12-23 02:30",
-        "v": 0.728
-      },
-      {
-        "t": "2026-12-23 03:00",
-        "v": 1.711
-      },
-      {
-        "t": "2026-12-23 03:30",
-        "v": 2.81
-      },
-      {
-        "t": "2026-12-23 04:00",
-        "v": 3.938
-      },
-      {
-        "t": "2026-12-23 04:30",
-        "v": 5.024
-      },
-      {
-        "t": "2026-12-23 05:00",
-        "v": 6.02
-      },
-      {
-        "t": "2026-12-23 05:30",
-        "v": 6.884
-      },
-      {
-        "t": "2026-12-23 06:00",
-        "v": 7.58
-      },
-      {
-        "t": "2026-12-23 06:30",
-        "v": 8.075
-      },
-      {
-        "t": "2026-12-23 07:00",
-        "v": 8.339
-      },
-      {
-        "t": "2026-12-23 07:30",
-        "v": 8.36
-      },
-      {
-        "t": "2026-12-23 08:00",
-        "v": 8.136
-      },
-      {
-        "t": "2026-12-23 08:30",
-        "v": 7.685
-      },
-      {
-        "t": "2026-12-23 09:00",
-        "v": 7.035
-      },
-      {
-        "t": "2026-12-23 09:30",
-        "v": 6.224
-      },
-      {
-        "t": "2026-12-23 10:00",
-        "v": 5.296
-      },
-      {
-        "t": "2026-12-23 10:30",
-        "v": 4.295
-      },
-      {
-        "t": "2026-12-23 11:00",
-        "v": 3.268
-      },
-      {
-        "t": "2026-12-23 11:30",
-        "v": 2.263
-      },
-      {
-        "t": "2026-12-23 12:00",
-        "v": 1.334
-      },
-      {
-        "t": "2026-12-23 12:30",
-        "v": 0.544
-      },
-      {
-        "t": "2026-12-23 13:00",
-        "v": -0.037
-      },
-      {
-        "t": "2026-12-23 13:30",
-        "v": -0.342
-      },
-      {
-        "t": "2026-12-23 14:00",
-        "v": -0.328
-      },
-      {
-        "t": "2026-12-23 14:30",
-        "v": 0.008
-      },
-      {
-        "t": "2026-12-23 15:00",
-        "v": 0.625
-      },
-      {
-        "t": "2026-12-23 15:30",
-        "v": 1.447
-      },
-      {
-        "t": "2026-12-23 16:00",
-        "v": 2.384
-      },
-      {
-        "t": "2026-12-23 16:30",
-        "v": 3.357
-      },
-      {
-        "t": "2026-12-23 17:00",
-        "v": 4.299
-      },
-      {
-        "t": "2026-12-23 17:30",
-        "v": 5.161
-      },
-      {
-        "t": "2026-12-23 18:00",
-        "v": 5.902
-      },
-      {
-        "t": "2026-12-23 18:30",
-        "v": 6.482
-      },
-      {
-        "t": "2026-12-23 19:00",
-        "v": 6.866
-      },
-      {
-        "t": "2026-12-23 19:30",
-        "v": 7.029
-      },
-      {
-        "t": "2026-12-23 20:00",
-        "v": 6.96
-      },
-      {
-        "t": "2026-12-23 20:30",
-        "v": 6.667
-      },
-      {
-        "t": "2026-12-23 21:00",
-        "v": 6.17
-      },
-      {
-        "t": "2026-12-23 21:30",
-        "v": 5.499
-      },
-      {
-        "t": "2026-12-23 22:00",
-        "v": 4.693
-      },
-      {
-        "t": "2026-12-23 22:30",
-        "v": 3.796
-      },
-      {
-        "t": "2026-12-23 23:00",
-        "v": 2.851
-      },
-      {
-        "t": "2026-12-23 23:30",
-        "v": 1.906
-      },
       {
         "t": "2026-12-24 00:00",
         "v": 1.01
@@ -2514,6 +2322,198 @@
       {
         "t": "2026-12-24 23:30",
         "v": 3.647
+      },
+      {
+        "t": "2026-12-25 00:00",
+        "v": 2.673
+      },
+      {
+        "t": "2026-12-25 00:30",
+        "v": 1.709
+      },
+      {
+        "t": "2026-12-25 01:00",
+        "v": 0.806
+      },
+      {
+        "t": "2026-12-25 01:30",
+        "v": 0.022
+      },
+      {
+        "t": "2026-12-25 02:00",
+        "v": -0.578
+      },
+      {
+        "t": "2026-12-25 02:30",
+        "v": -0.926
+      },
+      {
+        "t": "2026-12-25 03:00",
+        "v": -0.963
+      },
+      {
+        "t": "2026-12-25 03:30",
+        "v": -0.66
+      },
+      {
+        "t": "2026-12-25 04:00",
+        "v": -0.031
+      },
+      {
+        "t": "2026-12-25 04:30",
+        "v": 0.872
+      },
+      {
+        "t": "2026-12-25 05:00",
+        "v": 1.963
+      },
+      {
+        "t": "2026-12-25 05:30",
+        "v": 3.151
+      },
+      {
+        "t": "2026-12-25 06:00",
+        "v": 4.349
+      },
+      {
+        "t": "2026-12-25 06:30",
+        "v": 5.487
+      },
+      {
+        "t": "2026-12-25 07:00",
+        "v": 6.505
+      },
+      {
+        "t": "2026-12-25 07:30",
+        "v": 7.355
+      },
+      {
+        "t": "2026-12-25 08:00",
+        "v": 7.997
+      },
+      {
+        "t": "2026-12-25 08:30",
+        "v": 8.4
+      },
+      {
+        "t": "2026-12-25 09:00",
+        "v": 8.551
+      },
+      {
+        "t": "2026-12-25 09:30",
+        "v": 8.446
+      },
+      {
+        "t": "2026-12-25 10:00",
+        "v": 8.099
+      },
+      {
+        "t": "2026-12-25 10:30",
+        "v": 7.531
+      },
+      {
+        "t": "2026-12-25 11:00",
+        "v": 6.773
+      },
+      {
+        "t": "2026-12-25 11:30",
+        "v": 5.865
+      },
+      {
+        "t": "2026-12-25 12:00",
+        "v": 4.853
+      },
+      {
+        "t": "2026-12-25 12:30",
+        "v": 3.786
+      },
+      {
+        "t": "2026-12-25 13:00",
+        "v": 2.715
+      },
+      {
+        "t": "2026-12-25 13:30",
+        "v": 1.691
+      },
+      {
+        "t": "2026-12-25 14:00",
+        "v": 0.776
+      },
+      {
+        "t": "2026-12-25 14:30",
+        "v": 0.038
+      },
+      {
+        "t": "2026-12-25 15:00",
+        "v": -0.45
+      },
+      {
+        "t": "2026-12-25 15:30",
+        "v": -0.629
+      },
+      {
+        "t": "2026-12-25 16:00",
+        "v": -0.468
+      },
+      {
+        "t": "2026-12-25 16:30",
+        "v": 0.018
+      },
+      {
+        "t": "2026-12-25 17:00",
+        "v": 0.773
+      },
+      {
+        "t": "2026-12-25 17:30",
+        "v": 1.712
+      },
+      {
+        "t": "2026-12-25 18:00",
+        "v": 2.741
+      },
+      {
+        "t": "2026-12-25 18:30",
+        "v": 3.777
+      },
+      {
+        "t": "2026-12-25 19:00",
+        "v": 4.753
+      },
+      {
+        "t": "2026-12-25 19:30",
+        "v": 5.614
+      },
+      {
+        "t": "2026-12-25 20:00",
+        "v": 6.317
+      },
+      {
+        "t": "2026-12-25 20:30",
+        "v": 6.828
+      },
+      {
+        "t": "2026-12-25 21:00",
+        "v": 7.123
+      },
+      {
+        "t": "2026-12-25 21:30",
+        "v": 7.189
+      },
+      {
+        "t": "2026-12-25 22:00",
+        "v": 7.025
+      },
+      {
+        "t": "2026-12-25 22:30",
+        "v": 6.645
+      },
+      {
+        "t": "2026-12-25 23:00",
+        "v": 6.071
+      },
+      {
+        "t": "2026-12-25 23:30",
+        "v": 5.333
       }
     ]
   },
@@ -2567,5 +2567,5 @@
       "grid_y": 44
     }
   },
-  "refresh_state": "alerts-only"
+  "refresh_state": "live"
 }
