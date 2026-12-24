@@ -2,12 +2,12 @@
   "schema_version": 1,
   "location": "folly-beach",
   "timezone": "America/New_York",
-  "generated_at_utc": "2026-12-24T01:35:49+00:00",
+  "generated_at_utc": "2026-12-24T03:40:07+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-24T01:35:49+00:00"
+      "fetched_at_utc": "2026-12-24T03:40:07+00:00"
     },
     "forecast": {
       "source": "NWS",
@@ -1908,6 +1908,21 @@
     "status": "ok",
     "items": [
       {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fea2d696e5ceed426b4e386634448ed230888b0b.001.1",
+        "event": "Flash Flood Warning",
+        "severity": "Severe",
+        "certainty": "Likely",
+        "urgency": "Immediate",
+        "effective": "2026-12-23T21:33:00-05:00",
+        "onset": "2026-12-23T21:33:00-05:00",
+        "expires": "2026-12-24T03:30:00-05:00",
+        "ends": "2026-12-24T03:30:00-05:00",
+        "headline": "Flash Flood Warning issued December 23 at 9:33PM EST until December 24 at 3:30AM EST by NWS Charleston SC",
+        "description": "FFWCHS\n\nThe National Weather Service in Charleston has issued a\n\n* Flash Flood Warning for...\nCharleston County in southeastern South Carolina...\n\n* Until 330 AM EST.\n\n* At 933 PM EST, Doppler radar indicated thunderstorms producing\nheavy rain across the warned area. Between 0.5 and 1 inch of rain\nhas fallen. Additional rainfall amounts of 1 to 2 inches are\npossible in the warned area. Flash flooding is ongoing or expected\nto begin shortly.\n\nHAZARD...Flash flooding caused by thunderstorms.\n\nSOURCE...Radar indicated.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nNorth Charleston, Mount Pleasant, James Island, Downtown\nCharleston, Fort Sumter, West Ashley, Daniel Island, Johns Island,\nHollywood and Isle Of Palms.\n\nAn area of very heavy rainfall will move into the Charleston metro\nover the next 30 to 60 minutes. Hourly rainfall rates of 1 to 2\ninches per hour are expected across areas including Johns Island,\nJames Island, West Ashley, Downtown Charleston, and Mount Pleasant.\nFlooding of roadways is expected, with some roads and intersections\nlikely becoming impassable.",
+        "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nReport flooding directly to the Charleston National Weather Service\nat 1-888-383-2024 or email your reports to nws.charlestonsc@noaa.gov.",
+        "sender_name": "NWS Charleston SC"
+      },
+      {
         "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d5cb864e3eb031bffe560762ad63120df8401517.005.1",
         "event": "Small Craft Advisory",
         "severity": "Minor",
@@ -2567,5 +2582,5 @@
       "grid_y": 70
     }
   },
-  "refresh_state": "live"
+  "refresh_state": "alerts-only"
 }
