@@ -2,47 +2,35 @@
   "schema_version": 1,
   "location": "virginia-beach",
   "timezone": "America/New_York",
-  "generated_at_utc": "2026-12-25T18:53:05+00:00",
+  "generated_at_utc": "2026-12-25T19:54:31+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-25T18:53:05+00:00"
+      "fetched_at_utc": "2026-12-25T19:54:31+00:00"
     },
     "forecast": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-25T18:53:05+00:00"
+      "fetched_at_utc": "2026-12-25T19:54:31+00:00"
     },
     "marine": {
       "source": "NWS forecastGridData",
       "status": "ok",
-      "fetched_at_utc": "2026-12-25T18:53:05+00:00"
+      "fetched_at_utc": "2026-12-25T19:54:31+00:00"
     },
     "tide": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-25T12:17:06+00:00"
+      "fetched_at_utc": "2026-12-25T19:52:47+00:00"
     },
     "water_temperature": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "unavailable",
-      "fetched_at_utc": "2026-12-25T18:53:05+00:00"
+      "fetched_at_utc": "2026-12-25T19:54:31+00:00"
     }
   },
   "hourly": [
-    {
-      "time": "2026-12-25T13:00:00-05:00",
-      "wind_mph": 21.0,
-      "gust_mph": 32.222,
-      "wind_direction_deg": 270.0,
-      "precip_probability_pct": 0.0,
-      "air_temperature_f": 42.0,
-      "wave_height_ft": 5.0,
-      "wave_period_s": 11.0,
-      "water_temperature_f": null,
-      "condition_text": "Mostly Sunny"
-    },
     {
       "time": "2026-12-25T14:00:00-05:00",
       "wind_mph": 20.0,
@@ -1902,24 +1890,51 @@
       "wave_period_s": null,
       "water_temperature_f": null,
       "condition_text": "Partly Cloudy"
+    },
+    {
+      "time": "2027-01-01T01:00:00-05:00",
+      "wind_mph": 5.0,
+      "gust_mph": 10.357,
+      "wind_direction_deg": 315.0,
+      "precip_probability_pct": 2.0,
+      "air_temperature_f": 38.0,
+      "wave_height_ft": 3.0,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Partly Cloudy"
     }
   ],
   "alerts": {
     "status": "ok",
     "items": [
       {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.192e4659d255c4bfb50891e77ab0741028482bb6.005.1",
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.09e88acd5ff91fa015c4bd63dc481fa4e1a364df.005.2",
+        "event": "Gale Watch",
+        "severity": "Moderate",
+        "certainty": "Possible",
+        "urgency": "Future",
+        "effective": "2026-12-25T14:38:00-05:00",
+        "onset": "2026-12-28T01:00:00-05:00",
+        "expires": "2026-12-25T22:45:00-05:00",
+        "ends": "2026-12-28T19:00:00-05:00",
+        "headline": "Gale Watch issued December 25 at 2:38PM EST until December 28 at 7:00PM EST by NWS Wakefield VA",
+        "description": "* WHAT...For the Small Craft Advisory, west winds 20 to 25 kt\nwith gusts up to 30 kt and seas 4 to 7 ft. For the Gale Watch,\nwest winds 30 to 35 kt with gusts up to 40 kt and seas 6 to 9 ft\npossible.\n\n* WHERE...Coastal Waters from Cape Charles Light to Virginia-\nNorth Carolina border out 20 NM and Coastal waters from NC VA\nborder to Currituck Beach Light NC out 20 NM.\n\n* WHEN...For the Small Craft Advisory, until 4 AM EST Saturday.\nFor the Gale Watch, from late Sunday night through Monday\nevening.\n\n* IMPACTS...Strong winds can cause hazardous seas which could\ncapsize or damage vessels and reduce visibility.",
+        "instruction": "Mariners should consider altering plans to avoid possible\nhazardous conditions.  Remain in port, seek safe harbor, alter\ncourse, and/or secure the vessel for severe wind and seas.",
+        "sender_name": "NWS Wakefield VA"
+      },
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.09e88acd5ff91fa015c4bd63dc481fa4e1a364df.005.1",
         "event": "Small Craft Advisory",
         "severity": "Minor",
         "certainty": "Likely",
         "urgency": "Expected",
-        "effective": "2026-12-25T13:31:00-05:00",
-        "onset": "2026-12-25T13:31:00-05:00",
-        "expires": "2026-12-25T21:45:00-05:00",
+        "effective": "2026-12-25T14:38:00-05:00",
+        "onset": "2026-12-25T14:38:00-05:00",
+        "expires": "2026-12-25T22:45:00-05:00",
         "ends": "2026-12-26T04:00:00-05:00",
-        "headline": "Small Craft Advisory issued December 25 at 1:31PM EST until December 26 at 4:00AM EST by NWS Wakefield VA",
-        "description": "* WHAT...West winds 20 to 25 kt with gusts up to 30 kt and seas 6\nto 9 ft.\n\n* WHERE...Coastal Waters from Cape Charles Light to Virginia-\nNorth Carolina border out 20 NM and Coastal waters from NC VA\nborder to Currituck Beach Light NC out 20 NM.\n\n* WHEN...Until 4 AM EST Saturday.\n\n* IMPACTS...Conditions will be hazardous to small craft.",
-        "instruction": "Inexperienced mariners, especially those operating smaller\nvessels, should avoid navigating in hazardous conditions.",
+        "headline": "Small Craft Advisory issued December 25 at 2:38PM EST until December 26 at 4:00AM EST by NWS Wakefield VA",
+        "description": "* WHAT...For the Small Craft Advisory, west winds 20 to 25 kt\nwith gusts up to 30 kt and seas 4 to 7 ft. For the Gale Watch,\nwest winds 30 to 35 kt with gusts up to 40 kt and seas 6 to 9 ft\npossible.\n\n* WHERE...Coastal Waters from Cape Charles Light to Virginia-\nNorth Carolina border out 20 NM and Coastal waters from NC VA\nborder to Currituck Beach Light NC out 20 NM.\n\n* WHEN...For the Small Craft Advisory, until 4 AM EST Saturday.\nFor the Gale Watch, from late Sunday night through Monday\nevening.\n\n* IMPACTS...Strong winds can cause hazardous seas which could\ncapsize or damage vessels and reduce visibility.",
+        "instruction": "Mariners should consider altering plans to avoid possible\nhazardous conditions.  Remain in port, seek safe harbor, alter\ncourse, and/or secure the vessel for severe wind and seas.",
         "sender_name": "NWS Wakefield VA"
       }
     ]
@@ -1956,8 +1971,8 @@
       "start": "2026-12-25",
       "end": "2026-12-31"
     },
-    "generated_at_utc": "2026-12-25T12:17:06+00:00",
-    "generated_at_local": "2026-12-25T07:17:06-05:00",
+    "generated_at_utc": "2026-12-25T19:52:47+00:00",
+    "generated_at_local": "2026-12-25T14:52:47-05:00",
     "hilo": [
       {
         "t": "2026-12-24 00:50",

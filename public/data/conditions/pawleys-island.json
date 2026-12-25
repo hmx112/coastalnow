@@ -2,47 +2,35 @@
   "schema_version": 1,
   "location": "pawleys-island",
   "timezone": "America/New_York",
-  "generated_at_utc": "2026-12-25T18:52:29+00:00",
+  "generated_at_utc": "2026-12-25T19:53:53+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-25T18:52:29+00:00"
+      "fetched_at_utc": "2026-12-25T19:53:53+00:00"
     },
     "forecast": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-25T18:52:29+00:00"
+      "fetched_at_utc": "2026-12-25T19:53:53+00:00"
     },
     "marine": {
       "source": "NWS forecastGridData",
       "status": "ok",
-      "fetched_at_utc": "2026-12-25T18:52:29+00:00"
+      "fetched_at_utc": "2026-12-25T19:53:53+00:00"
     },
     "tide": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-25T12:17:04+00:00"
+      "fetched_at_utc": "2026-12-25T19:52:43+00:00"
     },
     "water_temperature": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "unavailable",
-      "fetched_at_utc": "2026-12-25T18:52:29+00:00"
+      "fetched_at_utc": "2026-12-25T19:53:53+00:00"
     }
   },
   "hourly": [
-    {
-      "time": "2026-12-25T13:00:00-05:00",
-      "wind_mph": 16.0,
-      "gust_mph": 24.166,
-      "wind_direction_deg": 270.0,
-      "precip_probability_pct": 0.0,
-      "air_temperature_f": 44.0,
-      "wave_height_ft": 4.0,
-      "wave_period_s": 10.0,
-      "water_temperature_f": null,
-      "condition_text": "Sunny"
-    },
     {
       "time": "2026-12-25T14:00:00-05:00",
       "wind_mph": 15.0,
@@ -1902,24 +1890,51 @@
       "wave_period_s": null,
       "water_temperature_f": null,
       "condition_text": "Mostly Clear"
+    },
+    {
+      "time": "2027-01-01T01:00:00-05:00",
+      "wind_mph": 3.0,
+      "gust_mph": 10.357,
+      "wind_direction_deg": 0.0,
+      "precip_probability_pct": 7.0,
+      "air_temperature_f": 41.0,
+      "wave_height_ft": null,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Mostly Clear"
     }
   ],
   "alerts": {
     "status": "ok",
     "items": [
       {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2cbef4dbf5362aa8eb551eab0f499008dfb03bc1.001.1",
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5a7d2474b10827a9e5b13afa157a6bc51b50c77e.001.2",
         "event": "Small Craft Advisory",
         "severity": "Minor",
         "certainty": "Likely",
         "urgency": "Expected",
-        "effective": "2026-12-25T13:40:00-05:00",
-        "onset": "2026-12-25T13:40:00-05:00",
+        "effective": "2026-12-25T13:54:00-05:00",
+        "onset": "2026-12-25T13:54:00-05:00",
         "expires": "2026-12-25T19:00:00-05:00",
         "ends": "2026-12-25T19:00:00-05:00",
-        "headline": "Small Craft Advisory issued December 25 at 1:40PM EST until December 25 at 7:00PM EST by NWS Wilmington NC",
-        "description": "* WHAT...Northwest winds 10 to 20 kt with gusts up to 25 kt and\nseas 4 to 6 ft.\n\n* WHERE...Southeast North Carolina and Northeast South Carolina\ncoastal waters out 20 NM.\n\n* WHEN...Until 7 PM EST this evening.\n\n* IMPACTS...Conditions will be hazardous to small craft.",
-        "instruction": "Inexperienced mariners, especially those operating smaller\nvessels, should avoid navigating in hazardous conditions.",
+        "headline": "Small Craft Advisory issued December 25 at 1:54PM EST until December 25 at 7:00PM EST by NWS Wilmington NC",
+        "description": "* WHAT...For the Low Water Advisory, abnormally low water levels\nas low as -2 feet MLLW. For the Small Craft Advisory, seas 4 to\n6 ft.\n\n* WHERE...Northeast South Carolina coastal waters out 20 NM.\n\n* WHEN...For the Low Water Advisory, until 4 PM EST this\nafternoon. For the Small Craft Advisory, until 7 PM EST this\nevening.\n\n* IMPACTS...Conditions will be hazardous to small craft. Below\nnormal water levels will result in hazardous navigating\nconditions.",
+        "instruction": "Inexperienced mariners, especially those operating smaller\nvessels, should avoid navigating in hazardous conditions.\n\nMariners should navigate shallow waters with extreme caution due\nto below normal water levels.",
+        "sender_name": "NWS Wilmington NC"
+      },
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5a7d2474b10827a9e5b13afa157a6bc51b50c77e.001.1",
+        "event": "Low Water Advisory",
+        "severity": "Minor",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "effective": "2026-12-25T13:54:00-05:00",
+        "onset": "2026-12-25T13:54:00-05:00",
+        "expires": "2026-12-25T19:00:00-05:00",
+        "ends": "2026-12-25T16:00:00-05:00",
+        "headline": "Low Water Advisory issued December 25 at 1:54PM EST until December 25 at 4:00PM EST by NWS Wilmington NC",
+        "description": "* WHAT...For the Low Water Advisory, abnormally low water levels\nas low as -2 feet MLLW. For the Small Craft Advisory, seas 4 to\n6 ft.\n\n* WHERE...Northeast South Carolina coastal waters out 20 NM.\n\n* WHEN...For the Low Water Advisory, until 4 PM EST this\nafternoon. For the Small Craft Advisory, until 7 PM EST this\nevening.\n\n* IMPACTS...Conditions will be hazardous to small craft. Below\nnormal water levels will result in hazardous navigating\nconditions.",
+        "instruction": "Inexperienced mariners, especially those operating smaller\nvessels, should avoid navigating in hazardous conditions.\n\nMariners should navigate shallow waters with extreme caution due\nto below normal water levels.",
         "sender_name": "NWS Wilmington NC"
       },
       {
@@ -1971,8 +1986,8 @@
       "start": "2026-12-25",
       "end": "2026-12-31"
     },
-    "generated_at_utc": "2026-12-25T12:17:04+00:00",
-    "generated_at_local": "2026-12-25T07:17:04-05:00",
+    "generated_at_utc": "2026-12-25T19:52:43+00:00",
+    "generated_at_local": "2026-12-25T14:52:43-05:00",
     "hilo": [
       {
         "t": "2026-12-25 01:45",
