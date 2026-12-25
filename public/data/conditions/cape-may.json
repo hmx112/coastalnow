@@ -2,59 +2,35 @@
   "schema_version": 1,
   "location": "cape-may",
   "timezone": "America/New_York",
-  "generated_at_utc": "2026-12-25T11:02:13+00:00",
+  "generated_at_utc": "2026-12-25T12:22:20+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-25T11:02:13+00:00"
+      "fetched_at_utc": "2026-12-25T12:22:20+00:00"
     },
     "forecast": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-25T10:52:00+00:00"
+      "fetched_at_utc": "2026-12-25T12:22:20+00:00"
     },
     "marine": {
       "source": "NWS forecastGridData",
       "status": "ok",
-      "fetched_at_utc": "2026-12-25T10:52:00+00:00"
+      "fetched_at_utc": "2026-12-25T12:22:20+00:00"
     },
     "tide": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-25T00:17:35+00:00"
+      "fetched_at_utc": "2026-12-25T12:17:06+00:00"
     },
     "water_temperature": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "unavailable",
-      "fetched_at_utc": "2026-12-25T10:52:00+00:00"
+      "fetched_at_utc": "2026-12-25T12:22:20+00:00"
     }
   },
   "hourly": [
-    {
-      "time": "2026-12-25T05:00:00-05:00",
-      "wind_mph": 30.0,
-      "gust_mph": 37.976,
-      "wind_direction_deg": 315.0,
-      "precip_probability_pct": 92.0,
-      "air_temperature_f": 41.0,
-      "wave_height_ft": 8.0,
-      "wave_period_s": null,
-      "water_temperature_f": null,
-      "condition_text": "Light Rain"
-    },
-    {
-      "time": "2026-12-25T06:00:00-05:00",
-      "wind_mph": 25.0,
-      "gust_mph": 37.976,
-      "wind_direction_deg": 315.0,
-      "precip_probability_pct": 85.0,
-      "air_temperature_f": 40.0,
-      "wave_height_ft": 8.0,
-      "wave_period_s": null,
-      "water_temperature_f": null,
-      "condition_text": "Rain And Snow"
-    },
     {
       "time": "2026-12-25T07:00:00-05:00",
       "wind_mph": 25.0,
@@ -1902,38 +1878,47 @@
       "wave_period_s": null,
       "water_temperature_f": null,
       "condition_text": "Mostly Sunny"
+    },
+    {
+      "time": "2026-12-31T17:00:00-05:00",
+      "wind_mph": 10.0,
+      "gust_mph": 17.262,
+      "wind_direction_deg": 315.0,
+      "precip_probability_pct": 1.0,
+      "air_temperature_f": 42.0,
+      "wave_height_ft": 2.0,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Mostly Sunny"
+    },
+    {
+      "time": "2026-12-31T18:00:00-05:00",
+      "wind_mph": 10.0,
+      "gust_mph": 14.96,
+      "wind_direction_deg": 315.0,
+      "precip_probability_pct": 1.0,
+      "air_temperature_f": 41.0,
+      "wave_height_ft": 2.0,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Partly Cloudy"
     }
   ],
   "alerts": {
     "status": "ok",
     "items": [
       {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c9febcbff5fa4f0984af5207d2bda81eac76ae1e.002.1",
-        "event": "Flood Watch",
-        "severity": "Severe",
-        "certainty": "Possible",
-        "urgency": "Future",
-        "effective": "2026-12-24T23:12:00-05:00",
-        "onset": "2026-12-24T23:12:00-05:00",
-        "expires": "2026-12-25T07:00:00-05:00",
-        "ends": "2026-12-25T07:00:00-05:00",
-        "headline": "Flood Watch issued December 24 at 11:12PM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
-        "description": "* WHAT...Flooding caused by excessive rainfall continues to be\npossible.\n\n* WHERE...Portions of northern Delaware, including the following\narea, New Castle, New Jersey, including the following areas,\nAtlantic, Atlantic Coastal Cape May, Camden, Cape May, Coastal\nAtlantic, Coastal Ocean, Cumberland, Eastern Monmouth, Gloucester,\nHunterdon, Mercer, Middlesex, Morris, Northwestern Burlington,\nOcean, Salem, Somerset, Southeastern Burlington, Sussex, Warren and\nWestern Monmouth, and Pennsylvania, including the following areas,\nBerks, Carbon, Delaware, Eastern Chester, Eastern Montgomery,\nLehigh, Lower Bucks, Monroe, Northampton, Philadelphia, Upper\nBucks, Western Chester and Western Montgomery.\n\n* WHEN...Until 7 AM EST Friday.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nCreeks and streams may rise out of their banks. Flooding may occur\nin poor drainage and urban areas. Low-water crossings may be\nflooded.\n\n* ADDITIONAL DETAILS...\n- A widespread 2 to 4 inches of rain has fallen across the area,\nand an additional 0.5 to 1 inches of rain is expected overnight\ninto early Christmas morning. Several areas of flooding are\nongoing, and additional rainfall and associated runoff will\nmaintain or worsen some of the flooding through tonight.\n- http://www.weather.gov/safety/flood",
-        "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.\n\nDo not drive through flooded roadways, and do not drive around\nbarricades.",
-        "sender_name": "NWS Mount Holly NJ"
-      },
-      {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8fd79eb75cd1c7faee84b8dc69ec7b3a8df4c16d.001.2",
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a0e24bb57f3e6ad4f101a0b9669066a2c4b834bb.002.1",
         "event": "Gale Warning",
         "severity": "Moderate",
         "certainty": "Likely",
         "urgency": "Expected",
-        "effective": "2026-12-25T01:49:00-05:00",
-        "onset": "2026-12-25T06:00:00-05:00",
-        "expires": "2026-12-25T17:00:00-05:00",
+        "effective": "2026-12-25T06:48:00-05:00",
+        "onset": "2026-12-25T06:48:00-05:00",
+        "expires": "2026-12-25T18:00:00-05:00",
         "ends": "2026-12-25T19:00:00-05:00",
-        "headline": "Gale Warning issued December 25 at 1:49AM EST until December 25 at 7:00PM EST by NWS Mount Holly NJ",
-        "description": "* WHAT...For the Small Craft Advisory, northwest winds 15 to 25\nkt with gusts up to 35 kt and seas 9 to 11 ft. For the Gale\nWarning, west winds 20 to 25 kt with gusts up to 35 kt and\nseas 7 to 11 ft expected.\n\n* WHERE...Portions of Atlantic coastal waters.\n\n* WHEN...For the Small Craft Advisory, until 6 AM EST early this\nmorning. For the Gale Warning, from 6 AM this morning to 7 PM\nEST this evening.\n\n* IMPACTS...Strong winds will cause hazardous seas which could\ncapsize or damage vessels and reduce visibility.",
+        "headline": "Gale Warning issued December 25 at 6:48AM EST until December 25 at 7:00PM EST by NWS Mount Holly NJ",
+        "description": "* WHAT...West winds 20 to 25 kt with gusts up to 35 kt and seas\n7 to 11 ft.\n\n* WHERE...Portions of Atlantic coastal waters.\n\n* WHEN...Until 7 PM EST this evening.\n\n* IMPACTS...Strong winds will cause hazardous seas which could\ncapsize or damage vessels and reduce visibility.",
         "instruction": "Mariners should alter plans to avoid these hazardous conditions.\nRemain in port, seek safe harbor, alter course, and/or secure the\nvessel for hazardous conditions.",
         "sender_name": "NWS Mount Holly NJ"
       }
@@ -1968,32 +1953,12 @@
     "prediction_mode": "hilo-derived",
     "curve_source": "derived_from_noaa_hilo",
     "range": {
-      "start": "2026-12-24",
-      "end": "2026-12-30"
+      "start": "2026-12-25",
+      "end": "2026-12-31"
     },
-    "generated_at_utc": "2026-12-25T00:17:35+00:00",
-    "generated_at_local": "2026-12-24T19:17:35-05:00",
+    "generated_at_utc": "2026-12-25T12:17:06+00:00",
+    "generated_at_local": "2026-12-25T07:17:06-05:00",
     "hilo": [
-      {
-        "t": "2026-12-23 00:03",
-        "v": -0.629,
-        "type": "L"
-      },
-      {
-        "t": "2026-12-23 06:46",
-        "v": 5.855,
-        "type": "H"
-      },
-      {
-        "t": "2026-12-23 13:12",
-        "v": -0.664,
-        "type": "L"
-      },
-      {
-        "t": "2026-12-23 19:18",
-        "v": 4.062,
-        "type": "H"
-      },
       {
         "t": "2026-12-24 00:57",
         "v": -0.782,
@@ -2148,201 +2113,29 @@
         "t": "2026-12-31 20:05",
         "v": 0.006,
         "type": "L"
+      },
+      {
+        "t": "2027-01-01 02:47",
+        "v": 4.293,
+        "type": "H"
+      },
+      {
+        "t": "2027-01-01 08:53",
+        "v": 0.448,
+        "type": "L"
+      },
+      {
+        "t": "2027-01-01 15:01",
+        "v": 3.422,
+        "type": "H"
+      },
+      {
+        "t": "2027-01-01 20:59",
+        "v": 0.142,
+        "type": "L"
       }
     ],
     "curve": [
-      {
-        "t": "2026-12-24 00:00",
-        "v": -0.452
-      },
-      {
-        "t": "2026-12-24 00:30",
-        "v": -0.707
-      },
-      {
-        "t": "2026-12-24 01:00",
-        "v": -0.781
-      },
-      {
-        "t": "2026-12-24 01:30",
-        "v": -0.671
-      },
-      {
-        "t": "2026-12-24 02:00",
-        "v": -0.382
-      },
-      {
-        "t": "2026-12-24 02:30",
-        "v": 0.069
-      },
-      {
-        "t": "2026-12-24 03:00",
-        "v": 0.658
-      },
-      {
-        "t": "2026-12-24 03:30",
-        "v": 1.353
-      },
-      {
-        "t": "2026-12-24 04:00",
-        "v": 2.116
-      },
-      {
-        "t": "2026-12-24 04:30",
-        "v": 2.907
-      },
-      {
-        "t": "2026-12-24 05:00",
-        "v": 3.682
-      },
-      {
-        "t": "2026-12-24 05:30",
-        "v": 4.399
-      },
-      {
-        "t": "2026-12-24 06:00",
-        "v": 5.02
-      },
-      {
-        "t": "2026-12-24 06:30",
-        "v": 5.51
-      },
-      {
-        "t": "2026-12-24 07:00",
-        "v": 5.844
-      },
-      {
-        "t": "2026-12-24 07:30",
-        "v": 6.003
-      },
-      {
-        "t": "2026-12-24 08:00",
-        "v": 5.973
-      },
-      {
-        "t": "2026-12-24 08:30",
-        "v": 5.741
-      },
-      {
-        "t": "2026-12-24 09:00",
-        "v": 5.318
-      },
-      {
-        "t": "2026-12-24 09:30",
-        "v": 4.729
-      },
-      {
-        "t": "2026-12-24 10:00",
-        "v": 4.011
-      },
-      {
-        "t": "2026-12-24 10:30",
-        "v": 3.208
-      },
-      {
-        "t": "2026-12-24 11:00",
-        "v": 2.366
-      },
-      {
-        "t": "2026-12-24 11:30",
-        "v": 1.539
-      },
-      {
-        "t": "2026-12-24 12:00",
-        "v": 0.775
-      },
-      {
-        "t": "2026-12-24 12:30",
-        "v": 0.121
-      },
-      {
-        "t": "2026-12-24 13:00",
-        "v": -0.383
-      },
-      {
-        "t": "2026-12-24 13:30",
-        "v": -0.707
-      },
-      {
-        "t": "2026-12-24 14:00",
-        "v": -0.831
-      },
-      {
-        "t": "2026-12-24 14:30",
-        "v": -0.767
-      },
-      {
-        "t": "2026-12-24 15:00",
-        "v": -0.546
-      },
-      {
-        "t": "2026-12-24 15:30",
-        "v": -0.183
-      },
-      {
-        "t": "2026-12-24 16:00",
-        "v": 0.299
-      },
-      {
-        "t": "2026-12-24 16:30",
-        "v": 0.869
-      },
-      {
-        "t": "2026-12-24 17:00",
-        "v": 1.491
-      },
-      {
-        "t": "2026-12-24 17:30",
-        "v": 2.124
-      },
-      {
-        "t": "2026-12-24 18:00",
-        "v": 2.728
-      },
-      {
-        "t": "2026-12-24 18:30",
-        "v": 3.265
-      },
-      {
-        "t": "2026-12-24 19:00",
-        "v": 3.698
-      },
-      {
-        "t": "2026-12-24 19:30",
-        "v": 4.002
-      },
-      {
-        "t": "2026-12-24 20:00",
-        "v": 4.156
-      },
-      {
-        "t": "2026-12-24 20:30",
-        "v": 4.146
-      },
-      {
-        "t": "2026-12-24 21:00",
-        "v": 3.947
-      },
-      {
-        "t": "2026-12-24 21:30",
-        "v": 3.571
-      },
-      {
-        "t": "2026-12-24 22:00",
-        "v": 3.046
-      },
-      {
-        "t": "2026-12-24 22:30",
-        "v": 2.415
-      },
-      {
-        "t": "2026-12-24 23:00",
-        "v": 1.725
-      },
-      {
-        "t": "2026-12-24 23:30",
-        "v": 1.031
-      },
       {
         "t": "2026-12-25 00:00",
         "v": 0.386
@@ -2534,6 +2327,198 @@
       {
         "t": "2026-12-25 23:30",
         "v": 2.327
+      },
+      {
+        "t": "2026-12-26 00:00",
+        "v": 1.631
+      },
+      {
+        "t": "2026-12-26 00:30",
+        "v": 0.943
+      },
+      {
+        "t": "2026-12-26 01:00",
+        "v": 0.317
+      },
+      {
+        "t": "2026-12-26 01:30",
+        "v": -0.199
+      },
+      {
+        "t": "2026-12-26 02:00",
+        "v": -0.564
+      },
+      {
+        "t": "2026-12-26 02:30",
+        "v": -0.751
+      },
+      {
+        "t": "2026-12-26 03:00",
+        "v": -0.746
+      },
+      {
+        "t": "2026-12-26 03:30",
+        "v": -0.56
+      },
+      {
+        "t": "2026-12-26 04:00",
+        "v": -0.203
+      },
+      {
+        "t": "2026-12-26 04:30",
+        "v": 0.304
+      },
+      {
+        "t": "2026-12-26 05:00",
+        "v": 0.933
+      },
+      {
+        "t": "2026-12-26 05:30",
+        "v": 1.651
+      },
+      {
+        "t": "2026-12-26 06:00",
+        "v": 2.417
+      },
+      {
+        "t": "2026-12-26 06:30",
+        "v": 3.189
+      },
+      {
+        "t": "2026-12-26 07:00",
+        "v": 3.925
+      },
+      {
+        "t": "2026-12-26 07:30",
+        "v": 4.585
+      },
+      {
+        "t": "2026-12-26 08:00",
+        "v": 5.132
+      },
+      {
+        "t": "2026-12-26 08:30",
+        "v": 5.536
+      },
+      {
+        "t": "2026-12-26 09:00",
+        "v": 5.775
+      },
+      {
+        "t": "2026-12-26 09:30",
+        "v": 5.835
+      },
+      {
+        "t": "2026-12-26 10:00",
+        "v": 5.7
+      },
+      {
+        "t": "2026-12-26 10:30",
+        "v": 5.369
+      },
+      {
+        "t": "2026-12-26 11:00",
+        "v": 4.863
+      },
+      {
+        "t": "2026-12-26 11:30",
+        "v": 4.214
+      },
+      {
+        "t": "2026-12-26 12:00",
+        "v": 3.46
+      },
+      {
+        "t": "2026-12-26 12:30",
+        "v": 2.648
+      },
+      {
+        "t": "2026-12-26 13:00",
+        "v": 1.828
+      },
+      {
+        "t": "2026-12-26 13:30",
+        "v": 1.049
+      },
+      {
+        "t": "2026-12-26 14:00",
+        "v": 0.36
+      },
+      {
+        "t": "2026-12-26 14:30",
+        "v": -0.198
+      },
+      {
+        "t": "2026-12-26 15:00",
+        "v": -0.589
+      },
+      {
+        "t": "2026-12-26 15:30",
+        "v": -0.791
+      },
+      {
+        "t": "2026-12-26 16:00",
+        "v": -0.797
+      },
+      {
+        "t": "2026-12-26 16:30",
+        "v": -0.64
+      },
+      {
+        "t": "2026-12-26 17:00",
+        "v": -0.336
+      },
+      {
+        "t": "2026-12-26 17:30",
+        "v": 0.096
+      },
+      {
+        "t": "2026-12-26 18:00",
+        "v": 0.629
+      },
+      {
+        "t": "2026-12-26 18:30",
+        "v": 1.23
+      },
+      {
+        "t": "2026-12-26 19:00",
+        "v": 1.863
+      },
+      {
+        "t": "2026-12-26 19:30",
+        "v": 2.486
+      },
+      {
+        "t": "2026-12-26 20:00",
+        "v": 3.063
+      },
+      {
+        "t": "2026-12-26 20:30",
+        "v": 3.556
+      },
+      {
+        "t": "2026-12-26 21:00",
+        "v": 3.935
+      },
+      {
+        "t": "2026-12-26 21:30",
+        "v": 4.177
+      },
+      {
+        "t": "2026-12-26 22:00",
+        "v": 4.267
+      },
+      {
+        "t": "2026-12-26 22:30",
+        "v": 4.185
+      },
+      {
+        "t": "2026-12-26 23:00",
+        "v": 3.923
+      },
+      {
+        "t": "2026-12-26 23:30",
+        "v": 3.5
       }
     ]
   },
@@ -2587,5 +2572,5 @@
       "grid_y": 34
     }
   },
-  "refresh_state": "alerts-only"
+  "refresh_state": "live"
 }
