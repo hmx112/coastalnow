@@ -2,12 +2,12 @@
   "schema_version": 1,
   "location": "pawleys-island",
   "timezone": "America/New_York",
-  "generated_at_utc": "2026-12-25T01:29:11+00:00",
+  "generated_at_utc": "2026-12-25T03:20:06+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-25T01:29:11+00:00"
+      "fetched_at_utc": "2026-12-25T03:20:06+00:00"
     },
     "forecast": {
       "source": "NWS",
@@ -1908,6 +1908,21 @@
     "status": "ok",
     "items": [
       {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8dbce3b03709939ec6eb59cb03a8661900d57557.001.1",
+        "event": "Marine Weather Statement",
+        "severity": "Minor",
+        "certainty": "Observed",
+        "urgency": "Expected",
+        "effective": "2026-12-24T22:12:00-05:00",
+        "onset": "2026-12-24T22:12:00-05:00",
+        "expires": "2026-12-25T04:00:00-05:00",
+        "ends": null,
+        "headline": "Marine Weather Statement issued December 24 at 10:12PM EST by NWS Wilmington NC",
+        "description": "Abnormally low water levels are expected Thursday night around\nlow tide, around 2 AM and 3 AM EST. Strong offshore wind combined\nwith astronomically low tides will lead to water levels falling\nto one to one and a half feet below MLLW. Low water levels can\nlead to difficult navigation and stronger currents in tidal creeks\nand waterways.",
+        "instruction": "",
+        "sender_name": "NWS Wilmington NC"
+      },
+      {
         "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.25e743632e7da83e2ae3d980c9d65b3ab9efe159.002.1",
         "event": "Small Craft Advisory",
         "severity": "Minor",
@@ -2552,5 +2567,5 @@
       "grid_y": 33
     }
   },
-  "refresh_state": "live"
+  "refresh_state": "alerts-only"
 }
