@@ -2,22 +2,22 @@
   "schema_version": 1,
   "location": "cape-may",
   "timezone": "America/New_York",
-  "generated_at_utc": "2026-12-25T17:57:04+00:00",
+  "generated_at_utc": "2026-12-25T18:53:06+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-25T17:57:04+00:00"
+      "fetched_at_utc": "2026-12-25T18:53:06+00:00"
     },
     "forecast": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-25T17:57:04+00:00"
+      "fetched_at_utc": "2026-12-25T18:53:06+00:00"
     },
     "marine": {
       "source": "NWS forecastGridData",
       "status": "ok",
-      "fetched_at_utc": "2026-12-25T17:57:04+00:00"
+      "fetched_at_utc": "2026-12-25T18:53:06+00:00"
     },
     "tide": {
       "source": "NOAA/NOS/CO-OPS",
@@ -27,22 +27,10 @@
     "water_temperature": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "unavailable",
-      "fetched_at_utc": "2026-12-25T17:57:04+00:00"
+      "fetched_at_utc": "2026-12-25T18:53:06+00:00"
     }
   },
   "hourly": [
-    {
-      "time": "2026-12-25T12:00:00-05:00",
-      "wind_mph": 30.0,
-      "gust_mph": 39.127,
-      "wind_direction_deg": 270.0,
-      "precip_probability_pct": 0.0,
-      "air_temperature_f": 39.0,
-      "wave_height_ft": 7.0,
-      "wave_period_s": null,
-      "water_temperature_f": null,
-      "condition_text": "Partly Sunny"
-    },
     {
       "time": "2026-12-25T13:00:00-05:00",
       "wind_mph": 30.0,
@@ -1902,23 +1890,50 @@
       "wave_period_s": null,
       "water_temperature_f": null,
       "condition_text": "Partly Cloudy"
+    },
+    {
+      "time": "2027-01-01T00:00:00-05:00",
+      "wind_mph": 10.0,
+      "gust_mph": 13.809,
+      "wind_direction_deg": 0.0,
+      "precip_probability_pct": 1.0,
+      "air_temperature_f": 39.0,
+      "wave_height_ft": 2.0,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Partly Cloudy"
     }
   ],
   "alerts": {
     "status": "ok",
     "items": [
       {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ca6d8289fb726ac8236f629ebf1dae1dfc081b29.004.1",
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a5bb129ec82b9fe2b92dfe82fa86a8121af71fcd.002.2",
+        "event": "Gale Watch",
+        "severity": "Moderate",
+        "certainty": "Possible",
+        "urgency": "Future",
+        "effective": "2026-12-25T13:33:00-05:00",
+        "onset": "2026-12-28T01:00:00-05:00",
+        "expires": "2026-12-26T04:00:00-05:00",
+        "ends": "2026-12-29T01:00:00-05:00",
+        "headline": "Gale Watch issued December 25 at 1:33PM EST until December 29 at 1:00AM EST by NWS Mount Holly NJ",
+        "description": "* WHAT...For the Gale Warning, west winds 20 to 25 kt with gusts\nup to 35 kt and seas 6 to 9 ft. For the Gale Watch, west winds\n25 to 35 kt with gusts up to 45 kt and seas 7 to 10 ft\npossible.\n\n* WHERE...Coastal waters from Little Egg Inlet to Great Egg\nInlet NJ out 20 NM, Coastal waters from Great Egg Inlet to\nCape May NJ out 20 NM, Coastal waters from Cape May NJ to Cape\nHenlopen DE out 20 NM and Coastal waters from Cape Henlopen to\nFenwick Island DE out 20 NM.\n\n* WHEN...For the Gale Warning, until 7 PM EST this evening. For\nthe Gale Watch, from late Sunday night through late Monday\nnight.\n\n* IMPACTS...Strong winds will cause hazardous seas which could\ncapsize or damage vessels and reduce visibility.",
+        "instruction": "Mariners should alter plans to avoid these hazardous conditions.\nRemain in port, seek safe harbor, alter course, and/or secure the\nvessel for hazardous conditions.",
+        "sender_name": "NWS Mount Holly NJ"
+      },
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a5bb129ec82b9fe2b92dfe82fa86a8121af71fcd.002.1",
         "event": "Gale Warning",
         "severity": "Moderate",
         "certainty": "Likely",
         "urgency": "Expected",
-        "effective": "2026-12-25T12:45:00-05:00",
-        "onset": "2026-12-25T12:45:00-05:00",
-        "expires": "2026-12-25T19:00:00-05:00",
+        "effective": "2026-12-25T13:33:00-05:00",
+        "onset": "2026-12-25T13:33:00-05:00",
+        "expires": "2026-12-26T04:00:00-05:00",
         "ends": "2026-12-25T19:00:00-05:00",
-        "headline": "Gale Warning issued December 25 at 12:45PM EST until December 25 at 7:00PM EST by NWS Mount Holly NJ",
-        "description": "* WHAT...West winds 20 to 25 kt with gusts up to 35 kt and seas\n7 to 10 ft.\n\n* WHERE...Coastal waters from Little Egg Inlet to Great Egg\nInlet NJ out 20 NM, Coastal waters from Great Egg Inlet to\nCape May NJ out 20 NM, Coastal waters from Cape May NJ to Cape\nHenlopen DE out 20 NM and Coastal waters from Cape Henlopen to\nFenwick Island DE out 20 NM.\n\n* WHEN...Until 7 PM EST this evening.\n\n* IMPACTS...Strong winds will cause hazardous seas which could\ncapsize or damage vessels and reduce visibility.",
+        "headline": "Gale Warning issued December 25 at 1:33PM EST until December 25 at 7:00PM EST by NWS Mount Holly NJ",
+        "description": "* WHAT...For the Gale Warning, west winds 20 to 25 kt with gusts\nup to 35 kt and seas 6 to 9 ft. For the Gale Watch, west winds\n25 to 35 kt with gusts up to 45 kt and seas 7 to 10 ft\npossible.\n\n* WHERE...Coastal waters from Little Egg Inlet to Great Egg\nInlet NJ out 20 NM, Coastal waters from Great Egg Inlet to\nCape May NJ out 20 NM, Coastal waters from Cape May NJ to Cape\nHenlopen DE out 20 NM and Coastal waters from Cape Henlopen to\nFenwick Island DE out 20 NM.\n\n* WHEN...For the Gale Warning, until 7 PM EST this evening. For\nthe Gale Watch, from late Sunday night through late Monday\nnight.\n\n* IMPACTS...Strong winds will cause hazardous seas which could\ncapsize or damage vessels and reduce visibility.",
         "instruction": "Mariners should alter plans to avoid these hazardous conditions.\nRemain in port, seek safe harbor, alter course, and/or secure the\nvessel for hazardous conditions.",
         "sender_name": "NWS Mount Holly NJ"
       }
@@ -2572,5 +2587,5 @@
       "grid_y": 34
     }
   },
-  "refresh_state": "alerts-only-full-refresh"
+  "refresh_state": "live"
 }

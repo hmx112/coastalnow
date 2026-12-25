@@ -3,8 +3,8 @@
   "activity": "fishing",
   "location": "myrtle-beach",
   "scorer_version": "fishing-v1",
-  "generated_at_utc": "2026-12-25T17:55:52+00:00",
-  "input_snapshot_generated_at_utc": "2026-12-25T17:55:52+00:00",
+  "generated_at_utc": "2026-12-25T18:52:13+00:00",
+  "input_snapshot_generated_at_utc": "2026-12-25T18:52:13+00:00",
   "freshness": {
     "alerts": "fresh",
     "forecast": "fresh",
@@ -19,7 +19,8 @@
     "best_window": null,
     "ranking_eligible": false,
     "reasons": [
-      "small-craft-advisory"
+      "small-craft-advisory",
+      "marine-weather-statement"
     ]
   },
   "tomorrow": {
@@ -41,33 +42,6 @@
   "hourly": {
     "today": [
       {
-        "time": "2026-12-25T12:00:00-05:00",
-        "components": {
-          "tide": 95.0,
-          "wind": 80,
-          "wave": 100,
-          "weather": 100,
-          "time_of_day": 85,
-          "solunar": 69.3,
-          "water_temperature": 75
-        },
-        "raw_quality_score": 90.2,
-        "final_score": null,
-        "hard_stop": true,
-        "safety_status": "NOT RECOMMENDED",
-        "safety_cap": 100.0,
-        "safety_penalty": 0,
-        "confidence": "High",
-        "available": true,
-        "ranking_eligible": false,
-        "reasons": [
-          "favorable-tide-movement",
-          "light-wind",
-          "manageable-sea-state",
-          "small-craft-advisory"
-        ]
-      },
-      {
         "time": "2026-12-25T13:00:00-05:00",
         "components": {
           "tide": 70.6,
@@ -79,18 +53,17 @@
           "water_temperature": 75
         },
         "raw_quality_score": 82.9,
-        "final_score": null,
-        "hard_stop": true,
-        "safety_status": "NOT RECOMMENDED",
+        "final_score": 82.9,
+        "hard_stop": false,
+        "safety_status": "normal",
         "safety_cap": 100.0,
         "safety_penalty": 0,
         "confidence": "High",
         "available": true,
-        "ranking_eligible": false,
+        "ranking_eligible": true,
         "reasons": [
           "light-wind",
-          "manageable-sea-state",
-          "small-craft-advisory"
+          "manageable-sea-state"
         ]
       },
       {
@@ -116,7 +89,8 @@
         "reasons": [
           "light-wind",
           "manageable-sea-state",
-          "small-craft-advisory"
+          "small-craft-advisory",
+          "marine-weather-statement"
         ]
       },
       {
@@ -142,7 +116,8 @@
         "reasons": [
           "light-wind",
           "manageable-sea-state",
-          "small-craft-advisory"
+          "small-craft-advisory",
+          "marine-weather-statement"
         ]
       },
       {
@@ -168,7 +143,8 @@
         "reasons": [
           "light-wind",
           "manageable-sea-state",
-          "small-craft-advisory"
+          "small-craft-advisory",
+          "marine-weather-statement"
         ]
       },
       {
