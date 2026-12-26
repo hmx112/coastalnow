@@ -2,47 +2,35 @@
   "schema_version": 1,
   "location": "cape-may",
   "timezone": "America/New_York",
-  "generated_at_utc": "2026-12-26T17:46:31+00:00",
+  "generated_at_utc": "2026-12-26T18:55:37+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T17:46:31+00:00"
+      "fetched_at_utc": "2026-12-26T18:55:37+00:00"
     },
     "forecast": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T17:46:31+00:00"
+      "fetched_at_utc": "2026-12-26T18:55:37+00:00"
     },
     "marine": {
       "source": "NWS forecastGridData",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T17:46:31+00:00"
+      "fetched_at_utc": "2026-12-26T18:55:37+00:00"
     },
     "tide": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T11:43:06+00:00"
+      "fetched_at_utc": "2026-12-26T18:53:59+00:00"
     },
     "water_temperature": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "unavailable",
-      "fetched_at_utc": "2026-12-26T17:46:31+00:00"
+      "fetched_at_utc": "2026-12-26T18:55:37+00:00"
     }
   },
   "hourly": [
-    {
-      "time": "2026-12-26T12:00:00-05:00",
-      "wind_mph": 15.0,
-      "gust_mph": 18.412,
-      "wind_direction_deg": 225.0,
-      "precip_probability_pct": 0.0,
-      "air_temperature_f": 45.0,
-      "wave_height_ft": 3.0,
-      "wave_period_s": null,
-      "water_temperature_f": null,
-      "condition_text": "Mostly Sunny"
-    },
     {
       "time": "2026-12-26T13:00:00-05:00",
       "wind_mph": 15.0,
@@ -1902,39 +1890,66 @@
       "wave_period_s": null,
       "water_temperature_f": null,
       "condition_text": "Partly Cloudy"
+    },
+    {
+      "time": "2027-01-02T00:00:00-05:00",
+      "wind_mph": 10.0,
+      "gust_mph": 16.111,
+      "wind_direction_deg": 315.0,
+      "precip_probability_pct": 9.0,
+      "air_temperature_f": 40.0,
+      "wave_height_ft": 2.0,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Partly Cloudy"
     }
   ],
   "alerts": {
     "status": "ok",
     "items": [
       {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a4632815489215f249c0ee17c7ed72115c5359fb.001.1",
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f56282a35ea0b83cad27aa4f665bdc761c825239.001.1",
         "event": "Flood Watch",
         "severity": "Severe",
         "certainty": "Possible",
         "urgency": "Future",
-        "effective": "2026-12-26T01:34:00-05:00",
+        "effective": "2026-12-26T13:11:00-05:00",
         "onset": "2026-12-27T19:00:00-05:00",
-        "expires": "2026-12-26T16:00:00-05:00",
+        "expires": "2026-12-27T01:15:00-05:00",
         "ends": "2026-12-29T01:00:00-05:00",
-        "headline": "Flood Watch issued December 26 at 1:34AM EST until December 29 at 1:00AM EST by NWS Mount Holly NJ",
-        "description": "* WHAT...Flooding caused by excessive rainfall is possible.\n\n* WHERE...Portions of Delaware, including the following areas,\nDelaware Beaches, Inland Sussex, Kent and New Castle, northeast\nMaryland, including the following areas, Caroline, Kent MD, Queen\nAnnes and Talbot, New Jersey, including the following areas,\nAtlantic, Atlantic Coastal Cape May, Camden, Cape May, Coastal\nAtlantic, Coastal Ocean, Cumberland, Eastern Monmouth, Gloucester,\nHunterdon, Mercer, Middlesex, Morris, Northwestern Burlington,\nOcean, Salem, Somerset, Southeastern Burlington, Sussex, Warren and\nWestern Monmouth, and Pennsylvania, including the following areas,\nBerks, Carbon, Delaware, Eastern Chester, Eastern Montgomery,\nLehigh, Lower Bucks, Monroe, Northampton, Philadelphia, Upper\nBucks, Western Chester and Western Montgomery.\n\n* WHEN...From Sunday evening through late Monday night.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nCreeks and streams may rise out of their banks. Flooding may occur\nin poor drainage and urban areas. Low-water crossings may be\nflooded. Area creeks and streams are running high and could flood\nwith more heavy rain.\n\n* ADDITIONAL DETAILS...\n- Strong low pressure will lift north through the region Sunday\nnight through Monday night. Another round of heavy rainfall with\n2 to 4 inches of rain is possible with locally higher amounts.\n- http://www.weather.gov/safety/flood",
+        "headline": "Flood Watch issued December 26 at 1:11PM EST until December 29 at 1:00AM EST by NWS Mount Holly NJ",
+        "description": "* WHAT...Flooding caused by excessive rainfall continues to be\npossible.\n\n* WHERE...Portions of Delaware, including the following areas,\nDelaware Beaches, Inland Sussex, Kent and New Castle, northeast\nMaryland, including the following areas, Caroline, Kent MD, Queen\nAnnes and Talbot, New Jersey, including the following areas,\nAtlantic, Atlantic Coastal Cape May, Camden, Cape May, Coastal\nAtlantic, Coastal Ocean, Cumberland, Eastern Monmouth, Gloucester,\nHunterdon, Mercer, Middlesex, Morris, Northwestern Burlington,\nOcean, Salem, Somerset, Southeastern Burlington, Sussex, Warren and\nWestern Monmouth, and Pennsylvania, including the following areas,\nBerks, Carbon, Delaware, Eastern Chester, Eastern Montgomery,\nLehigh, Lower Bucks, Monroe, Northampton, Philadelphia, Upper\nBucks, Western Chester and Western Montgomery.\n\n* WHEN...From Sunday evening through late Monday night.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nCreeks and streams may rise out of their banks. Flooding may occur\nin poor drainage and urban areas. Low-water crossings may be\nflooded. Area creeks and streams are running high and could flood\nwith more heavy rain.\n\n* ADDITIONAL DETAILS...\n- Strong low pressure will lift north through the region Sunday\nnight through Monday night. Another round of heavy rainfall with\n2 to 4 inches of rain is possible with locally higher amounts.\n- http://www.weather.gov/safety/flood",
         "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
         "sender_name": "NWS Mount Holly NJ"
       },
       {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.64f9f97bd66ba8a32ba07dbcdfb8da7c29ca034a.001.2",
-        "event": "Gale Watch",
-        "severity": "Moderate",
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fdbde750fc1fc983830877450cf767a80514a760.001.1",
+        "event": "High Wind Watch",
+        "severity": "Severe",
         "certainty": "Possible",
         "urgency": "Future",
-        "effective": "2026-12-26T11:45:00-05:00",
+        "effective": "2026-12-26T13:10:00-05:00",
+        "onset": "2026-12-28T06:00:00-05:00",
+        "expires": "2026-12-27T02:15:00-05:00",
+        "ends": "2026-12-28T19:00:00-05:00",
+        "headline": "High Wind Watch issued December 26 at 1:10PM EST until December 28 at 7:00PM EST by NWS Mount Holly NJ",
+        "description": "* WHAT...North winds 20 to 30 mph with gusts up to 60 mph possible.\n\n* WHERE...Portions of central, northern, and southern Delaware,\nnortheast Maryland, central, northern, and southern New Jersey, and\nsoutheast Pennsylvania.\n\n* WHEN...From Monday morning through Monday evening.\n\n* IMPACTS...Damaging winds could blow down trees and power lines.\nWidespread power outages are possible. Travel could be difficult,\nespecially for high profile vehicles.\n\n* ADDITIONAL DETAILS...Soils are very saturated from previous\nrainfall. As much as 2 to 4 inches of additional rainfall are\nexpected with this storm. As a result, trees will be uprooted more\neasily than is typical, leading to increased wind impacts across\nthe area.",
+        "instruction": "Monitor the latest forecasts and warnings for updates.",
+        "sender_name": "NWS Mount Holly NJ"
+      },
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bfc1745b70f7e39e51adb24d0b81a3ab00aca81a.001.2",
+        "event": "Storm Watch",
+        "severity": "Severe",
+        "certainty": "Possible",
+        "urgency": "Future",
+        "effective": "2026-12-26T13:14:00-05:00",
         "onset": "2026-12-28T01:00:00-05:00",
-        "expires": "2026-12-27T04:00:00-05:00",
+        "expires": "2026-12-27T02:15:00-05:00",
         "ends": "2026-12-29T01:00:00-05:00",
-        "headline": "Gale Watch issued December 26 at 11:45AM EST until December 29 at 1:00AM EST by NWS Mount Holly NJ",
-        "description": "* WHAT...North winds 25 to 35 kt with gusts up to 45 kt and seas\n10 to 15 ft possible.\n\n* WHERE...Coastal waters from Sandy Hook to Cape May NJ out 20\nNM.\n\n* WHEN...From late Sunday night through late Monday night.\n\n* IMPACTS...Strong winds can cause hazardous seas which could\ncapsize or damage vessels and reduce visibility.",
-        "instruction": "Mariners should consider altering plans to avoid possible\nhazardous conditions.  Remain in port, seek safe harbor, alter\ncourse, and/or secure the vessel for severe wind and seas.",
+        "headline": "Storm Watch issued December 26 at 1:14PM EST until December 29 at 1:00AM EST by NWS Mount Holly NJ",
+        "description": "* WHAT...North winds 25 to 35 kt with gusts up to 50 kt and seas\n9 to 14 ft possible.\n\n* WHERE...Portions of Atlantic coastal waters.\n\n* WHEN...From late Sunday night through late Monday night.\n\n* IMPACTS...Storm force winds and hazardous seas could capsize\nor damage vessels and reduce visibility.",
+        "instruction": "Mariners should prepare to remain in port, alter course, and/or\nsecure the vessel before the onset of severe conditions.",
         "sender_name": "NWS Mount Holly NJ"
       }
     ]
@@ -1971,8 +1986,8 @@
       "start": "2026-12-26",
       "end": "2027-01-01"
     },
-    "generated_at_utc": "2026-12-26T11:43:06+00:00",
-    "generated_at_local": "2026-12-26T06:43:06-05:00",
+    "generated_at_utc": "2026-12-26T18:53:59+00:00",
+    "generated_at_local": "2026-12-26T13:53:58-05:00",
     "hilo": [
       {
         "t": "2026-12-25 01:51",
