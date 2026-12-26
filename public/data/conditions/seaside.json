@@ -2,22 +2,22 @@
   "schema_version": 1,
   "location": "seaside",
   "timezone": "America/Los_Angeles",
-  "generated_at_utc": "2026-12-26T16:38:51+00:00",
+  "generated_at_utc": "2026-12-26T17:46:26+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T16:38:51+00:00"
+      "fetched_at_utc": "2026-12-26T17:46:26+00:00"
     },
     "forecast": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T16:38:51+00:00"
+      "fetched_at_utc": "2026-12-26T17:46:26+00:00"
     },
     "marine": {
       "source": "NWS forecastGridData",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T16:38:51+00:00"
+      "fetched_at_utc": "2026-12-26T17:46:26+00:00"
     },
     "tide": {
       "source": "NOAA/NOS/CO-OPS",
@@ -27,22 +27,10 @@
     "water_temperature": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "unavailable",
-      "fetched_at_utc": "2026-12-26T16:38:51+00:00"
+      "fetched_at_utc": "2026-12-26T17:46:26+00:00"
     }
   },
   "hourly": [
-    {
-      "time": "2026-12-26T08:00:00-08:00",
-      "wind_mph": 13.0,
-      "gust_mph": 25.317,
-      "wind_direction_deg": 202.5,
-      "precip_probability_pct": 55.0,
-      "air_temperature_f": 46.0,
-      "wave_height_ft": 16.0,
-      "wave_period_s": 15.0,
-      "water_temperature_f": null,
-      "condition_text": "Showers And Thunderstorms Likely"
-    },
     {
       "time": "2026-12-26T09:00:00-08:00",
       "wind_mph": 15.0,
@@ -1902,6 +1890,18 @@
       "wave_period_s": 12.0,
       "water_temperature_f": null,
       "condition_text": "Chance Light Rain"
+    },
+    {
+      "time": "2027-01-01T20:00:00-08:00",
+      "wind_mph": 2.0,
+      "gust_mph": 9.206,
+      "wind_direction_deg": 180.0,
+      "precip_probability_pct": 48.0,
+      "air_temperature_f": 44.0,
+      "wave_height_ft": 15.0,
+      "wave_period_s": 12.0,
+      "water_temperature_f": null,
+      "condition_text": "Chance Light Rain"
     }
   ],
   "alerts": {
@@ -1938,17 +1938,32 @@
         "sender_name": "NWS Portland OR"
       },
       {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.54e7d15984102c99b6a6401ff089641ef542f433.001.1",
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1ef020724681232fc447a45f59e3ae61b9f24aae.001.2",
+        "event": "Hazardous Seas Warning",
+        "severity": "Moderate",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "effective": "2026-12-26T08:39:00-08:00",
+        "onset": "2026-12-26T19:00:00-08:00",
+        "expires": "2026-12-27T00:45:00-08:00",
+        "ends": "2026-12-27T04:00:00-08:00",
+        "headline": "Hazardous Seas Warning issued December 26 at 8:39AM PST until December 27 at 4:00AM PST by NWS Portland OR",
+        "description": "* WHAT...For the Gale Warning, seas 19 to 24 ft at 16 seconds\nand southwest winds 20 to 30 kt with gusts up to 35 kt. For\nthe Hazardous Seas Warning, very steep and hazardous seas 18\nto 23 ft at 16 seconds and southwest winds 20 to 30 kt\nexpected.\n\n* WHERE...Inner Coastal Waters from Cape Shoalwater to Florence\nout 10 NM.\n\n* WHEN...Gale Warning, until 7 PM PST this evening. Hazardous\nSeas Warning, from 7 PM this evening to 4 AM PST Sunday.\n\n* IMPACTS...Strong winds will cause hazardous seas which could\ncapsize or damage vessels and reduce visibility.",
+        "instruction": "A Gale Warning means winds of 34 to 47 knots are imminent or\noccurring. Operating a vessel in gale conditions requires\nexperience and properly equipped vessels. It is highly\nrecommended that mariners without the proper experience seek safe\nharbor prior to the onset of gale conditions.",
+        "sender_name": "NWS Portland OR"
+      },
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1ef020724681232fc447a45f59e3ae61b9f24aae.001.1",
         "event": "Gale Warning",
         "severity": "Moderate",
         "certainty": "Likely",
         "urgency": "Expected",
-        "effective": "2026-12-26T07:36:00-08:00",
-        "onset": "2026-12-26T07:36:00-08:00",
-        "expires": "2026-12-26T16:00:00-08:00",
+        "effective": "2026-12-26T08:39:00-08:00",
+        "onset": "2026-12-26T08:39:00-08:00",
+        "expires": "2026-12-27T00:45:00-08:00",
         "ends": "2026-12-26T19:00:00-08:00",
-        "headline": "Gale Warning issued December 26 at 7:36AM PST until December 26 at 7:00PM PST by NWS Portland OR",
-        "description": "* WHAT...Seas 19 to 24 ft at 16 seconds and southwest winds 20\nto 30 kt with gusts up to 35 kt.\n\n* WHERE...Inner Coastal Waters from Cape Shoalwater to Florence\nout 10 NM.\n\n* WHEN...Until 7 PM PST this evening.\n\n* IMPACTS...Strong winds will cause hazardous seas which could\ncapsize or damage vessels and reduce visibility.",
+        "headline": "Gale Warning issued December 26 at 8:39AM PST until December 26 at 7:00PM PST by NWS Portland OR",
+        "description": "* WHAT...For the Gale Warning, seas 19 to 24 ft at 16 seconds\nand southwest winds 20 to 30 kt with gusts up to 35 kt. For\nthe Hazardous Seas Warning, very steep and hazardous seas 18\nto 23 ft at 16 seconds and southwest winds 20 to 30 kt\nexpected.\n\n* WHERE...Inner Coastal Waters from Cape Shoalwater to Florence\nout 10 NM.\n\n* WHEN...Gale Warning, until 7 PM PST this evening. Hazardous\nSeas Warning, from 7 PM this evening to 4 AM PST Sunday.\n\n* IMPACTS...Strong winds will cause hazardous seas which could\ncapsize or damage vessels and reduce visibility.",
         "instruction": "A Gale Warning means winds of 34 to 47 knots are imminent or\noccurring. Operating a vessel in gale conditions requires\nexperience and properly equipped vessels. It is highly\nrecommended that mariners without the proper experience seek safe\nharbor prior to the onset of gale conditions.",
         "sender_name": "NWS Portland OR"
       }
@@ -2602,5 +2617,5 @@
       "grid_y": 134
     }
   },
-  "refresh_state": "alerts-only-full-refresh"
+  "refresh_state": "live"
 }
