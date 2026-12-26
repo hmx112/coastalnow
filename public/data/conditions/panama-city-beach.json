@@ -2,12 +2,12 @@
   "schema_version": 1,
   "location": "panama-city-beach",
   "timezone": "America/Chicago",
-  "generated_at_utc": "2026-12-26T01:25:13+00:00",
+  "generated_at_utc": "2026-12-26T03:19:02+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T01:25:13+00:00"
+      "fetched_at_utc": "2026-12-26T03:19:02+00:00"
     },
     "forecast": {
       "source": "NWS",
@@ -1908,6 +1908,21 @@
     "status": "ok",
     "items": [
       {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0767d09efe5f7114525a6a78bf18ac66d702186d.002.1",
+        "event": "Freeze Warning",
+        "severity": "Severe",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "effective": "2026-12-25T21:15:00-05:00",
+        "onset": "2026-12-25T23:00:00-05:00",
+        "expires": "2026-12-26T09:00:00-05:00",
+        "ends": "2026-12-26T09:00:00-05:00",
+        "headline": "Freeze Warning issued December 25 at 9:15PM EST until December 26 at 9:00AM EST by NWS Tallahassee FL",
+        "description": "* WHAT...Sub-freezing temperatures as low as 28 expected.\n\n* WHERE...Coastal Bay, Coastal Dixie, Coastal Franklin, Coastal\nJefferson, Coastal Taylor, Coastal Wakulla, Coastal Gulf, and South\nWalton Counties.\n\n* WHEN...Until 9 AM EST /8 AM CST/ Saturday.\n\n* IMPACTS...Frost and freeze conditions could kill crops, other\nsensitive vegetation and possibly damage unprotected outdoor\nplumbing.",
+        "instruction": "Take steps now to protect tender plants from the cold.",
+        "sender_name": "NWS Tallahassee FL"
+      },
+      {
         "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0c9d080e1400bc27d9db862499941e494f26b5cc.002.1",
         "event": "Freeze Watch",
         "severity": "Severe",
@@ -1920,36 +1935,6 @@
         "headline": "The Freeze Watch has been replaced. Please see the latest information from NWS Tallahassee FL on this developing situation.",
         "description": "The Freeze Watch has been replaced. Please see the latest information from NWS Tallahassee FL on this developing situation.",
         "instruction": "Take steps now to protect tender plants from the cold.",
-        "sender_name": "NWS Tallahassee FL"
-      },
-      {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0c9d080e1400bc27d9db862499941e494f26b5cc.002.2",
-        "event": "Freeze Warning",
-        "severity": "Severe",
-        "certainty": "Likely",
-        "urgency": "Expected",
-        "effective": "2026-12-25T13:59:00-05:00",
-        "onset": "2026-12-25T23:00:00-05:00",
-        "expires": "2026-12-25T22:00:00-05:00",
-        "ends": "2026-12-26T09:00:00-05:00",
-        "headline": "Freeze Warning issued December 25 at 1:59PM EST until December 26 at 9:00AM EST by NWS Tallahassee FL",
-        "description": "* WHAT...Sub-freezing temperatures as low as 28 expected.\n\n* WHERE...Coastal Bay, Coastal Dixie, Coastal Franklin, Coastal\nJefferson, Coastal Taylor, Coastal Wakulla, Coastal Gulf, and South\nWalton Counties.\n\n* WHEN...From 11 PM EST /10 PM CST/ this evening to 9 AM EST /8 AM\nCST/ Saturday.\n\n* IMPACTS...Frost and freeze conditions could kill crops, other\nsensitive vegetation and possibly damage unprotected outdoor\nplumbing.",
-        "instruction": "Take steps now to protect tender plants from the cold.",
-        "sender_name": "NWS Tallahassee FL"
-      },
-      {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ebceffe331e146f8d405b6eac0c9fe734dc6eaf4.001.1",
-        "event": "Rip Current Statement",
-        "severity": "Moderate",
-        "certainty": "Likely",
-        "urgency": "Expected",
-        "effective": "2026-12-25T02:10:00-05:00",
-        "onset": "2026-12-25T02:10:00-05:00",
-        "expires": "2026-12-25T22:00:00-05:00",
-        "ends": "2026-12-25T22:00:00-05:00",
-        "headline": "Rip Current Statement issued December 25 at 2:10AM EST until December 25 at 10:00PM EST by NWS Tallahassee FL",
-        "description": "* WHAT...Dangerous rip currents.\n\n* WHERE...Walton, Bay, Gulf and Franklin County Beaches.\n\n* WHEN...Through this evening.\n\n* IMPACTS...Rip currents can sweep even the best swimmers away\nfrom shore into deeper water.",
-        "instruction": "Inexperienced swimmers should remain out of the water due to\ndangerous surf conditions.\n\nSwim near a lifeguard. If caught in a rip current, relax and\nfloat. Don't swim against the current. If able, swim in a\ndirection following the shoreline. If unable to escape, face the\nshore and call or wave for help.",
         "sender_name": "NWS Tallahassee FL"
       }
     ]
@@ -2517,5 +2502,5 @@
       "grid_y": 69
     }
   },
-  "refresh_state": "live"
+  "refresh_state": "alerts-only"
 }
