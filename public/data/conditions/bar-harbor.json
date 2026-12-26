@@ -2,12 +2,12 @@
   "schema_version": 1,
   "location": "bar-harbor",
   "timezone": "America/New_York",
-  "generated_at_utc": "2026-12-26T18:55:01+00:00",
+  "generated_at_utc": "2026-12-26T20:23:15+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T18:55:01+00:00"
+      "fetched_at_utc": "2026-12-26T20:23:15+00:00"
     },
     "forecast": {
       "source": "NWS",
@@ -1908,33 +1908,48 @@
     "status": "ok",
     "items": [
       {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7385bc9b5c892e4036653d29d71865f0aeb1563c.001.3",
-        "event": "Gale Watch",
-        "severity": "Moderate",
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3a4dc443c4ad8b3c09bc1a14cee60df7855d240b.001.1",
+        "event": "Flood Watch",
+        "severity": "Severe",
         "certainty": "Possible",
         "urgency": "Future",
-        "effective": "2026-12-26T05:48:00-05:00",
+        "effective": "2026-12-26T14:37:00-05:00",
         "onset": "2026-12-28T07:00:00-05:00",
-        "expires": "2026-12-26T16:00:00-05:00",
+        "expires": "2026-12-26T22:45:00-05:00",
         "ends": "2026-12-29T13:00:00-05:00",
-        "headline": "Gale Watch issued December 26 at 5:48AM EST until December 29 at 1:00PM EST by NWS Caribou ME",
-        "description": "* WHAT...For the Small Craft Advisory, west winds 15 to 25 kt\nwith gusts up to 30 kt and seas 9 to 14 ft. For the Gale\nWatch, southeast winds 30 to 40 kt with gusts up to 50 kt and\nseas 12 to 17 ft possible.\n\n* WHERE...Coastal Waters from Eastport, ME to Schoodic Point, ME\nout 25 NM, Coastal Waters from Schoodic Point, ME to\nStonington, ME out 25 NM and Intra Coastal Waters from\nSchoodic Point, ME to Stonington, ME.\n\n* WHEN...For the Small Craft Advisory, until 1 PM EST Sunday.\nFor the Gale Watch, from Monday morning through Tuesday\nafternoon.\n\n* IMPACTS...Strong winds can cause hazardous seas which could\ncapsize or damage vessels and reduce visibility.",
-        "instruction": "Mariners should consider altering plans to avoid possible\nhazardous conditions.  Remain in port, seek safe harbor, alter\ncourse, and/or secure the vessel for severe wind and seas.",
+        "headline": "Flood Watch issued December 26 at 2:37PM EST until December 29 at 1:00PM EST by NWS Caribou ME",
+        "description": "* WHAT...Flooding caused by excessive rainfall is possible.\n\n* WHERE...Portions of Coastal DownEast, Interior DownEast, and\nPenobscot Valley Maine, including the following areas, in Coastal\nDownEast Maine, Coastal Hancock and Coastal Washington. In Interior\nDownEast Maine, Central Washington and Interior Hancock. In\nPenobscot Valley Maine, Southern Penobscot.\n\n* WHEN...From Monday morning through Tuesday afternoon.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nArea creeks and streams are running high and could flood with more\nheavy rain.\n\n* ADDITIONAL DETAILS...\n- 2 to 3 inches of rain with locally higher amounts are expected\nlate Monday through Tuesday morning. Heaviest rainfall rates will\nbe overnight. Recent rainfall has saturated soils and greatly\nreduced storage capacity of streams and rivers. The primary risks\nfor flooding are on small rivers, streams, and creeks. Please\nkeep an eye on the situation and listen for possible warnings.\n- For flood safety visit www.weather.gov/safety/flood",
+        "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
         "sender_name": "NWS Caribou ME"
       },
       {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7385bc9b5c892e4036653d29d71865f0aeb1563c.001.2",
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e8bb3718d65eccc73c3ba9319f9f69a408f90579.001.3",
+        "event": "Storm Watch",
+        "severity": "Severe",
+        "certainty": "Possible",
+        "urgency": "Future",
+        "effective": "2026-12-26T14:25:00-05:00",
+        "onset": "2026-12-28T13:00:00-05:00",
+        "expires": "2026-12-26T22:30:00-05:00",
+        "ends": "2026-12-29T01:00:00-05:00",
+        "headline": "Storm Watch issued December 26 at 2:25PM EST until December 29 at 1:00AM EST by NWS Caribou ME",
+        "description": "* WHAT...For the Small Craft Advisory, west winds 15 to 25 kt\nwith gusts up to 35 kt and seas 6 to 11 ft. For the Storm\nWatch, east winds 35 to 45 kt with gusts up to 55 kt and seas\n12 to 17 ft possible.\n\n* WHERE...Coastal Waters from Eastport, ME to Schoodic Point, ME\nout 25 NM, Coastal Waters from Schoodic Point, ME to\nStonington, ME out 25 NM and Intra Coastal Waters from\nSchoodic Point, ME to Stonington, ME.\n\n* WHEN...For the Small Craft Advisory, until 1 PM EST Sunday.\nFor the Storm Watch, from Monday afternoon through late Monday\nnight.\n\n* IMPACTS...Storm force winds and hazardous seas could capsize or\ndamage vessels and reduce visibility.",
+        "instruction": "Mariners should prepare to remain in port, alter course, and/or\nsecure the vessel before the onset of severe conditions.",
+        "sender_name": "NWS Caribou ME"
+      },
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e8bb3718d65eccc73c3ba9319f9f69a408f90579.001.1",
         "event": "Small Craft Advisory",
         "severity": "Minor",
         "certainty": "Likely",
         "urgency": "Expected",
-        "effective": "2026-12-26T05:48:00-05:00",
-        "onset": "2026-12-26T05:48:00-05:00",
-        "expires": "2026-12-26T16:00:00-05:00",
+        "effective": "2026-12-26T14:25:00-05:00",
+        "onset": "2026-12-26T14:25:00-05:00",
+        "expires": "2026-12-26T22:30:00-05:00",
         "ends": "2026-12-27T13:00:00-05:00",
-        "headline": "Small Craft Advisory issued December 26 at 5:48AM EST until December 27 at 1:00PM EST by NWS Caribou ME",
-        "description": "* WHAT...For the Small Craft Advisory, west winds 15 to 25 kt\nwith gusts up to 30 kt and seas 9 to 14 ft. For the Gale\nWatch, southeast winds 30 to 40 kt with gusts up to 50 kt and\nseas 12 to 17 ft possible.\n\n* WHERE...Coastal Waters from Eastport, ME to Schoodic Point, ME\nout 25 NM, Coastal Waters from Schoodic Point, ME to\nStonington, ME out 25 NM and Intra Coastal Waters from\nSchoodic Point, ME to Stonington, ME.\n\n* WHEN...For the Small Craft Advisory, until 1 PM EST Sunday.\nFor the Gale Watch, from Monday morning through Tuesday\nafternoon.\n\n* IMPACTS...Strong winds can cause hazardous seas which could\ncapsize or damage vessels and reduce visibility.",
-        "instruction": "Mariners should consider altering plans to avoid possible\nhazardous conditions.  Remain in port, seek safe harbor, alter\ncourse, and/or secure the vessel for severe wind and seas.",
+        "headline": "Small Craft Advisory issued December 26 at 2:25PM EST until December 27 at 1:00PM EST by NWS Caribou ME",
+        "description": "* WHAT...For the Small Craft Advisory, west winds 15 to 25 kt\nwith gusts up to 35 kt and seas 6 to 11 ft. For the Storm\nWatch, east winds 35 to 45 kt with gusts up to 55 kt and seas\n12 to 17 ft possible.\n\n* WHERE...Coastal Waters from Eastport, ME to Schoodic Point, ME\nout 25 NM, Coastal Waters from Schoodic Point, ME to\nStonington, ME out 25 NM and Intra Coastal Waters from\nSchoodic Point, ME to Stonington, ME.\n\n* WHEN...For the Small Craft Advisory, until 1 PM EST Sunday.\nFor the Storm Watch, from Monday afternoon through late Monday\nnight.\n\n* IMPACTS...Storm force winds and hazardous seas could capsize or\ndamage vessels and reduce visibility.",
+        "instruction": "Mariners should prepare to remain in port, alter course, and/or\nsecure the vessel before the onset of severe conditions.",
         "sender_name": "NWS Caribou ME"
       }
     ]
@@ -2562,5 +2577,5 @@
       "grid_y": 58
     }
   },
-  "refresh_state": "live"
+  "refresh_state": "alerts-only"
 }

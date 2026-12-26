@@ -2,12 +2,12 @@
   "schema_version": 1,
   "location": "ocracoke",
   "timezone": "America/New_York",
-  "generated_at_utc": "2026-12-26T18:54:37+00:00",
+  "generated_at_utc": "2026-12-26T20:23:09+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T18:54:37+00:00"
+      "fetched_at_utc": "2026-12-26T20:23:09+00:00"
     },
     "forecast": {
       "source": "NWS",
@@ -1908,6 +1908,36 @@
     "status": "ok",
     "items": [
       {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7e3f5d6aa2a5b1cc398e6839c8b4b254bd1dd4c0.001.2",
+        "event": "Coastal Flood Advisory",
+        "severity": "Minor",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "effective": "2026-12-26T14:54:00-05:00",
+        "onset": "2026-12-27T19:00:00-05:00",
+        "expires": "2026-12-27T03:00:00-05:00",
+        "ends": "2026-12-28T19:00:00-05:00",
+        "headline": "Coastal Flood Advisory issued December 26 at 2:54PM EST until December 28 at 7:00PM EST by NWS Newport/Morehead City NC",
+        "description": "* WHAT...For the High Surf Advisory, large breaking waves of 7 to\n10 feet expected in the surf zone. For the Coastal Flood\nAdvisory, up to one to two feet of inundation above ground level\nexpected in low-lying areas near shorelines and tidal\nwaterways.\n\n* WHERE...Northern Outer Banks, Ocracoke Island and Hatteras\nIsland.\n\n* WHEN...For the High Surf Advisory, from 5 PM Sunday to 10 AM\nEST Monday. For the Coastal Flood Advisory, from 7 PM Sunday\nto 7 PM EST Monday.\n\n* IMPACTS...Up to 1 to 2 feet of inundation above ground level is\npossible in low-lying areas near shorelines and tidal waterways\nresulting in a low threat of property damage. Some roads and low\nlying property including parking lots, parks, lawns, and homes\nadjacent to the waterfront will experience shallow flooding.\nOcean overwash may impact vulnerable portions of NC 12 on\nHatteras and Ocracoke Islands, mainly around times of high tide.\nPortions of NC12 remain closed from Pony Pens to Ferry\nTerminal. Dangerous swimming and surfing conditions and\nlocalized beach erosion.\n\n* ADDITIONAL DETAILS...The greatest concern is for soundside\nflooding once winds become more westerly as the low departs in\nthe early morning hours Monday. However, vulnerable locations on\nOcracoke and Hatteras Islands may see some ocean overwash\nconcerns from the quickly building seas starting Sunday night.",
+        "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.\n\nInexperienced swimmers should remain out of the water due to\ndangerous surf conditions.",
+        "sender_name": "NWS Newport/Morehead City NC"
+      },
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7e3f5d6aa2a5b1cc398e6839c8b4b254bd1dd4c0.001.1",
+        "event": "High Surf Advisory",
+        "severity": "Minor",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "effective": "2026-12-26T14:54:00-05:00",
+        "onset": "2026-12-27T17:00:00-05:00",
+        "expires": "2026-12-27T03:00:00-05:00",
+        "ends": "2026-12-28T10:00:00-05:00",
+        "headline": "High Surf Advisory issued December 26 at 2:54PM EST until December 28 at 10:00AM EST by NWS Newport/Morehead City NC",
+        "description": "* WHAT...For the High Surf Advisory, large breaking waves of 7 to\n10 feet expected in the surf zone. For the Coastal Flood\nAdvisory, up to one to two feet of inundation above ground level\nexpected in low-lying areas near shorelines and tidal\nwaterways.\n\n* WHERE...Northern Outer Banks, Ocracoke Island and Hatteras\nIsland.\n\n* WHEN...For the High Surf Advisory, from 5 PM Sunday to 10 AM\nEST Monday. For the Coastal Flood Advisory, from 7 PM Sunday\nto 7 PM EST Monday.\n\n* IMPACTS...Up to 1 to 2 feet of inundation above ground level is\npossible in low-lying areas near shorelines and tidal waterways\nresulting in a low threat of property damage. Some roads and low\nlying property including parking lots, parks, lawns, and homes\nadjacent to the waterfront will experience shallow flooding.\nOcean overwash may impact vulnerable portions of NC 12 on\nHatteras and Ocracoke Islands, mainly around times of high tide.\nPortions of NC12 remain closed from Pony Pens to Ferry\nTerminal. Dangerous swimming and surfing conditions and\nlocalized beach erosion.\n\n* ADDITIONAL DETAILS...The greatest concern is for soundside\nflooding once winds become more westerly as the low departs in\nthe early morning hours Monday. However, vulnerable locations on\nOcracoke and Hatteras Islands may see some ocean overwash\nconcerns from the quickly building seas starting Sunday night.",
+        "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.\n\nInexperienced swimmers should remain out of the water due to\ndangerous surf conditions.",
+        "sender_name": "NWS Newport/Morehead City NC"
+      },
+      {
         "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4429d252efeea47af706ba448b8c8705ede2b772.001.1",
         "event": "Flood Watch",
         "severity": "Severe",
@@ -2582,5 +2612,5 @@
       "grid_y": 78
     }
   },
-  "refresh_state": "live"
+  "refresh_state": "alerts-only"
 }
