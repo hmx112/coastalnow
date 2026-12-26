@@ -2,47 +2,35 @@
   "schema_version": 1,
   "location": "santa-cruz",
   "timezone": "America/Los_Angeles",
-  "generated_at_utc": "2026-12-26T10:33:08+00:00",
+  "generated_at_utc": "2026-12-26T11:43:11+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T10:33:08+00:00"
+      "fetched_at_utc": "2026-12-26T11:43:11+00:00"
     },
     "forecast": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T10:20:52+00:00"
+      "fetched_at_utc": "2026-12-26T11:43:11+00:00"
     },
     "marine": {
       "source": "NWS forecastGridData",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T10:20:52+00:00"
+      "fetched_at_utc": "2026-12-26T11:43:11+00:00"
     },
     "tide": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T00:03:41+00:00"
+      "fetched_at_utc": "2026-12-26T11:43:02+00:00"
     },
     "water_temperature": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "unavailable",
-      "fetched_at_utc": "2026-12-26T10:20:52+00:00"
+      "fetched_at_utc": "2026-12-26T11:43:11+00:00"
     }
   },
   "hourly": [
-    {
-      "time": "2026-12-26T02:00:00-08:00",
-      "wind_mph": 9.0,
-      "gust_mph": 25.317,
-      "wind_direction_deg": 157.5,
-      "precip_probability_pct": 54.0,
-      "air_temperature_f": 50.0,
-      "wave_height_ft": 5.0,
-      "wave_period_s": 16.0,
-      "water_temperature_f": null,
-      "condition_text": "Chance Light Rain"
-    },
     {
       "time": "2026-12-26T03:00:00-08:00",
       "wind_mph": 9.0,
@@ -1902,6 +1890,18 @@
       "wave_period_s": null,
       "water_temperature_f": null,
       "condition_text": "Light Rain"
+    },
+    {
+      "time": "2027-01-01T14:00:00-08:00",
+      "wind_mph": 12.0,
+      "gust_mph": 33.373,
+      "wind_direction_deg": 225.0,
+      "precip_probability_pct": 93.0,
+      "air_temperature_f": 56.0,
+      "wave_height_ft": 8.0,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Light Rain"
     }
   ],
   "alerts": {
@@ -1920,36 +1920,6 @@
         "headline": "Gale Warning issued December 26 at 2:03AM PST until December 26 at 3:00PM PST by NWS San Francisco CA",
         "description": "* WHAT...For the Small Craft Advisory, southeast winds 15 to 20\nkt. For the Gale Warning, south winds 20 to 30 kt with gusts\nup to 45 kt and seas 8 to 10 ft expected.\n\n* WHERE...Monterey Bay.\n\n* WHEN...For the Small Craft Advisory, until 3 AM PST early this\nmorning. For the Gale Warning, until 3 PM PST this afternoon.\n\n* IMPACTS...Strong winds will cause hazardous seas which could\ncapsize or damage vessels and reduce visibility.",
         "instruction": "Mariners should alter plans to avoid these hazardous conditions.\nRemain in port, seek safe harbor, alter course, and/or secure the\nvessel for hazardous conditions.",
-        "sender_name": "NWS San Francisco CA"
-      },
-      {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6b71570be804552821aeaa9bbfaf13a9b141f618.007.1",
-        "event": "Small Craft Advisory",
-        "severity": "Minor",
-        "certainty": "Likely",
-        "urgency": "Expected",
-        "effective": "2026-12-26T02:03:00-08:00",
-        "onset": "2026-12-26T02:03:00-08:00",
-        "expires": "2026-12-26T10:15:00-08:00",
-        "ends": "2026-12-26T03:00:00-08:00",
-        "headline": "Small Craft Advisory issued December 26 at 2:03AM PST until December 26 at 3:00AM PST by NWS San Francisco CA",
-        "description": "* WHAT...For the Small Craft Advisory, southeast winds 15 to 20\nkt. For the Gale Warning, south winds 20 to 30 kt with gusts\nup to 45 kt and seas 8 to 10 ft expected.\n\n* WHERE...Monterey Bay.\n\n* WHEN...For the Small Craft Advisory, until 3 AM PST early this\nmorning. For the Gale Warning, until 3 PM PST this afternoon.\n\n* IMPACTS...Strong winds will cause hazardous seas which could\ncapsize or damage vessels and reduce visibility.",
-        "instruction": "Mariners should alter plans to avoid these hazardous conditions.\nRemain in port, seek safe harbor, alter course, and/or secure the\nvessel for hazardous conditions.",
-        "sender_name": "NWS San Francisco CA"
-      },
-      {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.610e0dca36ae29b675522fb20e7857a8fbc2f8a2.001.1",
-        "event": "Marine Weather Statement",
-        "severity": "Minor",
-        "certainty": "Observed",
-        "urgency": "Expected",
-        "effective": "2026-12-25T19:30:00-08:00",
-        "onset": "2026-12-25T19:30:00-08:00",
-        "expires": "2026-12-26T03:30:00-08:00",
-        "ends": null,
-        "headline": "Marine Weather Statement issued December 25 at 7:30PM PST by NWS San Francisco CA",
-        "description": "Thunderstorms are occurring along a cold front 200 miles west of\nthe coastal waters. This will arrive as soon as 11 PM with\nthunderstorms chances persisting through tomorrow night. Any storm\nthat develops will be capable of producing lightning, small hail,\nheavy rainfall with reduced visibility, rough seas, and\nwaterspouts.",
-        "instruction": "",
         "sender_name": "NWS San Francisco CA"
       },
       {
@@ -2043,32 +2013,12 @@
     "prediction_mode": "hilo-derived",
     "curve_source": "derived_from_noaa_hilo",
     "range": {
-      "start": "2026-12-25",
-      "end": "2026-12-31"
+      "start": "2026-12-26",
+      "end": "2027-01-01"
     },
-    "generated_at_utc": "2026-12-26T00:03:41+00:00",
-    "generated_at_local": "2026-12-25T16:03:40-08:00",
+    "generated_at_utc": "2026-12-26T11:43:02+00:00",
+    "generated_at_local": "2026-12-26T03:43:02-08:00",
     "hilo": [
-      {
-        "t": "2026-12-24 03:01",
-        "v": 2.803,
-        "type": "L"
-      },
-      {
-        "t": "2026-12-24 09:21",
-        "v": 6.818,
-        "type": "H"
-      },
-      {
-        "t": "2026-12-24 16:55",
-        "v": -1.815,
-        "type": "L"
-      },
-      {
-        "t": "2026-12-24 23:55",
-        "v": 3.918,
-        "type": "H"
-      },
       {
         "t": "2026-12-25 03:59",
         "v": 2.745,
@@ -2223,201 +2173,24 @@
         "t": "2027-01-01 23:09",
         "v": 2.427,
         "type": "L"
+      },
+      {
+        "t": "2027-01-02 05:59",
+        "v": 5.504,
+        "type": "H"
+      },
+      {
+        "t": "2027-01-02 13:34",
+        "v": 0.072,
+        "type": "L"
+      },
+      {
+        "t": "2027-01-02 20:31",
+        "v": 3.227,
+        "type": "H"
       }
     ],
     "curve": [
-      {
-        "t": "2026-12-25 00:00",
-        "v": 3.917
-      },
-      {
-        "t": "2026-12-25 00:30",
-        "v": 3.859
-      },
-      {
-        "t": "2026-12-25 01:00",
-        "v": 3.724
-      },
-      {
-        "t": "2026-12-25 01:30",
-        "v": 3.531
-      },
-      {
-        "t": "2026-12-25 02:00",
-        "v": 3.309
-      },
-      {
-        "t": "2026-12-25 02:30",
-        "v": 3.09
-      },
-      {
-        "t": "2026-12-25 03:00",
-        "v": 2.906
-      },
-      {
-        "t": "2026-12-25 03:30",
-        "v": 2.785
-      },
-      {
-        "t": "2026-12-25 04:00",
-        "v": 2.745
-      },
-      {
-        "t": "2026-12-25 04:30",
-        "v": 2.811
-      },
-      {
-        "t": "2026-12-25 05:00",
-        "v": 2.996
-      },
-      {
-        "t": "2026-12-25 05:30",
-        "v": 3.288
-      },
-      {
-        "t": "2026-12-25 06:00",
-        "v": 3.669
-      },
-      {
-        "t": "2026-12-25 06:30",
-        "v": 4.115
-      },
-      {
-        "t": "2026-12-25 07:00",
-        "v": 4.597
-      },
-      {
-        "t": "2026-12-25 07:30",
-        "v": 5.084
-      },
-      {
-        "t": "2026-12-25 08:00",
-        "v": 5.547
-      },
-      {
-        "t": "2026-12-25 08:30",
-        "v": 5.955
-      },
-      {
-        "t": "2026-12-25 09:00",
-        "v": 6.282
-      },
-      {
-        "t": "2026-12-25 09:30",
-        "v": 6.508
-      },
-      {
-        "t": "2026-12-25 10:00",
-        "v": 6.618
-      },
-      {
-        "t": "2026-12-25 10:30",
-        "v": 6.595
-      },
-      {
-        "t": "2026-12-25 11:00",
-        "v": 6.397
-      },
-      {
-        "t": "2026-12-25 11:30",
-        "v": 6.026
-      },
-      {
-        "t": "2026-12-25 12:00",
-        "v": 5.5
-      },
-      {
-        "t": "2026-12-25 12:30",
-        "v": 4.842
-      },
-      {
-        "t": "2026-12-25 13:00",
-        "v": 4.079
-      },
-      {
-        "t": "2026-12-25 13:30",
-        "v": 3.246
-      },
-      {
-        "t": "2026-12-25 14:00",
-        "v": 2.379
-      },
-      {
-        "t": "2026-12-25 14:30",
-        "v": 1.516
-      },
-      {
-        "t": "2026-12-25 15:00",
-        "v": 0.695
-      },
-      {
-        "t": "2026-12-25 15:30",
-        "v": -0.05
-      },
-      {
-        "t": "2026-12-25 16:00",
-        "v": -0.684
-      },
-      {
-        "t": "2026-12-25 16:30",
-        "v": -1.18
-      },
-      {
-        "t": "2026-12-25 17:00",
-        "v": -1.517
-      },
-      {
-        "t": "2026-12-25 17:30",
-        "v": -1.68
-      },
-      {
-        "t": "2026-12-25 18:00",
-        "v": -1.669
-      },
-      {
-        "t": "2026-12-25 18:30",
-        "v": -1.512
-      },
-      {
-        "t": "2026-12-25 19:00",
-        "v": -1.22
-      },
-      {
-        "t": "2026-12-25 19:30",
-        "v": -0.809
-      },
-      {
-        "t": "2026-12-25 20:00",
-        "v": -0.298
-      },
-      {
-        "t": "2026-12-25 20:30",
-        "v": 0.287
-      },
-      {
-        "t": "2026-12-25 21:00",
-        "v": 0.917
-      },
-      {
-        "t": "2026-12-25 21:30",
-        "v": 1.559
-      },
-      {
-        "t": "2026-12-25 22:00",
-        "v": 2.182
-      },
-      {
-        "t": "2026-12-25 22:30",
-        "v": 2.755
-      },
-      {
-        "t": "2026-12-25 23:00",
-        "v": 3.248
-      },
-      {
-        "t": "2026-12-25 23:30",
-        "v": 3.637
-      },
       {
         "t": "2026-12-26 00:00",
         "v": 3.903
@@ -2609,6 +2382,198 @@
       {
         "t": "2026-12-26 23:30",
         "v": 3.18
+      },
+      {
+        "t": "2026-12-27 00:00",
+        "v": 3.616
+      },
+      {
+        "t": "2026-12-27 00:30",
+        "v": 3.942
+      },
+      {
+        "t": "2026-12-27 01:00",
+        "v": 4.143
+      },
+      {
+        "t": "2026-12-27 01:30",
+        "v": 4.208
+      },
+      {
+        "t": "2026-12-27 02:00",
+        "v": 4.158
+      },
+      {
+        "t": "2026-12-27 02:30",
+        "v": 4.021
+      },
+      {
+        "t": "2026-12-27 03:00",
+        "v": 3.813
+      },
+      {
+        "t": "2026-12-27 03:30",
+        "v": 3.556
+      },
+      {
+        "t": "2026-12-27 04:00",
+        "v": 3.279
+      },
+      {
+        "t": "2026-12-27 04:30",
+        "v": 3.015
+      },
+      {
+        "t": "2026-12-27 05:00",
+        "v": 2.793
+      },
+      {
+        "t": "2026-12-27 05:30",
+        "v": 2.637
+      },
+      {
+        "t": "2026-12-27 06:00",
+        "v": 2.566
+      },
+      {
+        "t": "2026-12-27 06:30",
+        "v": 2.592
+      },
+      {
+        "t": "2026-12-27 07:00",
+        "v": 2.723
+      },
+      {
+        "t": "2026-12-27 07:30",
+        "v": 2.95
+      },
+      {
+        "t": "2026-12-27 08:00",
+        "v": 3.257
+      },
+      {
+        "t": "2026-12-27 08:30",
+        "v": 3.622
+      },
+      {
+        "t": "2026-12-27 09:00",
+        "v": 4.019
+      },
+      {
+        "t": "2026-12-27 09:30",
+        "v": 4.42
+      },
+      {
+        "t": "2026-12-27 10:00",
+        "v": 4.797
+      },
+      {
+        "t": "2026-12-27 10:30",
+        "v": 5.122
+      },
+      {
+        "t": "2026-12-27 11:00",
+        "v": 5.372
+      },
+      {
+        "t": "2026-12-27 11:30",
+        "v": 5.529
+      },
+      {
+        "t": "2026-12-27 12:00",
+        "v": 5.583
+      },
+      {
+        "t": "2026-12-27 12:30",
+        "v": 5.507
+      },
+      {
+        "t": "2026-12-27 13:00",
+        "v": 5.284
+      },
+      {
+        "t": "2026-12-27 13:30",
+        "v": 4.924
+      },
+      {
+        "t": "2026-12-27 14:00",
+        "v": 4.444
+      },
+      {
+        "t": "2026-12-27 14:30",
+        "v": 3.866
+      },
+      {
+        "t": "2026-12-27 15:00",
+        "v": 3.217
+      },
+      {
+        "t": "2026-12-27 15:30",
+        "v": 2.529
+      },
+      {
+        "t": "2026-12-27 16:00",
+        "v": 1.833
+      },
+      {
+        "t": "2026-12-27 16:30",
+        "v": 1.162
+      },
+      {
+        "t": "2026-12-27 17:00",
+        "v": 0.547
+      },
+      {
+        "t": "2026-12-27 17:30",
+        "v": 0.018
+      },
+      {
+        "t": "2026-12-27 18:00",
+        "v": -0.4
+      },
+      {
+        "t": "2026-12-27 18:30",
+        "v": -0.689
+      },
+      {
+        "t": "2026-12-27 19:00",
+        "v": -0.834
+      },
+      {
+        "t": "2026-12-27 19:30",
+        "v": -0.832
+      },
+      {
+        "t": "2026-12-27 20:00",
+        "v": -0.698
+      },
+      {
+        "t": "2026-12-27 20:30",
+        "v": -0.44
+      },
+      {
+        "t": "2026-12-27 21:00",
+        "v": -0.072
+      },
+      {
+        "t": "2026-12-27 21:30",
+        "v": 0.388
+      },
+      {
+        "t": "2026-12-27 22:00",
+        "v": 0.918
+      },
+      {
+        "t": "2026-12-27 22:30",
+        "v": 1.491
+      },
+      {
+        "t": "2026-12-27 23:00",
+        "v": 2.078
+      },
+      {
+        "t": "2026-12-27 23:30",
+        "v": 2.651
       }
     ]
   },
@@ -2662,5 +2627,5 @@
       "grid_y": 66
     }
   },
-  "refresh_state": "alerts-only"
+  "refresh_state": "live"
 }
