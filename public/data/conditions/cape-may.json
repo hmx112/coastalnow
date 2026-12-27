@@ -2,12 +2,12 @@
   "schema_version": 1,
   "location": "cape-may",
   "timezone": "America/New_York",
-  "generated_at_utc": "2026-12-27T19:54:48+00:00",
+  "generated_at_utc": "2026-12-27T23:13:36+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-27T19:54:48+00:00"
+      "fetched_at_utc": "2026-12-27T23:13:36+00:00"
     },
     "forecast": {
       "source": "NWS",
@@ -1908,6 +1908,21 @@
     "status": "ok",
     "items": [
       {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e6c633aaa71bff8daaba05254fc723a4c1c8eeda.003.2",
+        "event": "Coastal Flood Warning",
+        "severity": "Severe",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "effective": "2026-12-27T14:57:00-05:00",
+        "onset": "2026-12-28T09:00:00-05:00",
+        "expires": "2026-12-28T06:00:00-05:00",
+        "ends": "2026-12-28T17:00:00-05:00",
+        "headline": "Coastal Flood Warning issued December 27 at 2:57PM EST until December 28 at 5:00PM EST by NWS Mount Holly NJ",
+        "description": "* WHAT...One to two feet of inundation above ground level\nexpected in low-lying areas near shorelines and tidal\nwaterways.\n\n* WHERE...Atlantic, Cape May, Atlantic Coastal Cape May, Coastal\nAtlantic and Southeastern Burlington.\n\n* WHEN...From 9 AM to 5 PM EST Monday.\n\n* IMPACTS...At this level, widespread roadway flooding occurs in\ncoastal and bayside communities and along inland tidal\nwaterways. Many roads become impassable. Some damage to\nvulnerable structures may begin to occur.\n\n* ADDITIONAL DETAILS...Significant beach erosion and breaching of\ndunes are possible.",
+        "instruction": "A Coastal Flood Warning means that moderate or major tidal\nflooding is occurring or imminent. Be prepared for rising water\nlevels and take appropriate action to protect life and property.\nFollow the recommendations of local emergency management\nofficials.\n\nDo not drive your vehicle through flood waters. The water may be\ndeeper than you think it is. You will be putting yourself in\ndanger and your vehicle may be damaged, leading to costly\nrepairs.\n\nVisit the National Water Prediction Service at\nhttps://water.noaa.gov/wfo/phi for additional water level and\nflood impact information for your local tide gauge.",
+        "sender_name": "NWS Mount Holly NJ"
+      },
+      {
         "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d533baf2c7111aa78cc5f8df066910fc71e13266.001.1",
         "event": "Flood Watch",
         "severity": "Severe",
@@ -1935,21 +1950,6 @@
         "headline": "High Wind Warning issued December 27 at 1:10PM EST until December 28 at 7:00PM EST by NWS Mount Holly NJ",
         "description": "* WHAT...Northeast winds 25 to 35 mph with gusts up to 60 mph\nexpected.\n\n* WHERE...Eastern Monmouth, Atlantic Coastal Cape May, Coastal\nAtlantic, and Coastal Ocean Counties.\n\n* WHEN...From 4 AM to 7 PM EST Monday.\n\n* IMPACTS...Damaging winds will blow down trees and power lines.\nWidespread power outages are expected. Travel will be difficult,\nespecially for high profile vehicles.\n\n* ADDITIONAL DETAILS...Soils are very saturated from previous\nrainfall. As much as 2 to 4 inches of additional rainfall are\nexpected with this storm. As a result, trees will be uprooted more\neasily than is typical, leading to increased wind impacts across\nthe area.",
         "instruction": "People are urged to secure loose objects that could be blown around\nor damaged by the wind.",
-        "sender_name": "NWS Mount Holly NJ"
-      },
-      {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e7fa36f66578f2ba7bfa2d00c4fb9ea89d047037.003.1",
-        "event": "Coastal Flood Watch",
-        "severity": "Moderate",
-        "certainty": "Possible",
-        "urgency": "Future",
-        "effective": "2026-12-27T02:58:00-05:00",
-        "onset": "2026-12-28T08:00:00-05:00",
-        "expires": "2026-12-27T18:00:00-05:00",
-        "ends": "2026-12-28T16:00:00-05:00",
-        "headline": "Coastal Flood Watch issued December 27 at 2:58AM EST until December 28 at 4:00PM EST by NWS Mount Holly NJ",
-        "description": "* WHAT...One to two feet of inundation above ground level\npossible in low-lying areas near shorelines and tidal\nwaterways.\n\n* WHERE...Atlantic, Cape May, Atlantic Coastal Cape May, Coastal\nAtlantic and Southeastern Burlington.\n\n* WHEN...From Monday morning through Monday afternoon.\n\n* IMPACTS...At this level, widespread roadway flooding occurs in\ncoastal and bayside communities and along inland tidal\nwaterways. Many roads become impassable. Some damage to\nvulnerable structures may begin to occur.\n\n* ADDITIONAL DETAILS...Significant beach erosion and breaching\nof dunes are possible.",
-        "instruction": "A Coastal Flood Watch means that conditions favorable for\nflooding are expected to develop.\n\nBe prepared to begin taking appropriate action to protect life\nand property. Follow the recommendations of local emergency\nmanagement officials. Be sure to check the latest forecast from\ntime to time in case a warning is issued or any new information\nbecomes available.\n\nVisit the National Water Prediction Service at\nhttps://water.noaa.gov/wfo/phi for additional water level and\nflood impact information for your local tide gauge.",
         "sender_name": "NWS Mount Holly NJ"
       },
       {
@@ -2617,5 +2617,5 @@
       "grid_y": 34
     }
   },
-  "refresh_state": "live"
+  "refresh_state": "alerts-only"
 }

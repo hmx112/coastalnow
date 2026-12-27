@@ -3,8 +3,8 @@
   "activity": "surfing",
   "location": "virginia-beach",
   "scorer_version": "surfing-v1",
-  "generated_at_utc": "2026-12-27T19:54:47+00:00",
-  "input_snapshot_generated_at_utc": "2026-12-27T19:54:47+00:00",
+  "generated_at_utc": "2026-12-27T23:13:35+00:00",
+  "input_snapshot_generated_at_utc": "2026-12-27T23:13:35+00:00",
   "freshness": {
     "alerts": "fresh",
     "forecast": "fresh",
@@ -13,19 +13,19 @@
     "marine": "fresh"
   },
   "today": {
-    "status": "normal",
-    "score": 92.5,
-    "rating": "Excellent",
+    "status": "NOT RECOMMENDED",
+    "score": null,
+    "rating": null,
     "confidence": "High",
-    "best_window": {
-      "start": "2026-12-27T14:00:00-05:00",
-      "end": "2026-12-27T17:00:00-05:00"
-    },
-    "ranking_eligible": true,
+    "best_window": null,
+    "ranking_eligible": false,
     "reasons": [
       "moderate-wave-height",
       "organized-wave-period",
-      "lighter-wind"
+      "stronger-wind",
+      "wet-weather",
+      "flood-watch",
+      "small-craft-advisory"
     ]
   },
   "tomorrow": {
@@ -46,102 +46,6 @@
   },
   "hourly": {
     "today": [
-      {
-        "time": "2026-12-27T14:00:00-05:00",
-        "components": {
-          "wave_height": 100,
-          "wave_period": 100,
-          "wind": 70,
-          "weather": 100,
-          "daylight": 100
-        },
-        "raw_quality_score": 92.5,
-        "final_score": 92.5,
-        "hard_stop": false,
-        "safety_status": "normal",
-        "safety_cap": 100.0,
-        "safety_penalty": 0,
-        "confidence": "High",
-        "available": true,
-        "ranking_eligible": true,
-        "reasons": [
-          "moderate-wave-height",
-          "organized-wave-period",
-          "lighter-wind"
-        ]
-      },
-      {
-        "time": "2026-12-27T15:00:00-05:00",
-        "components": {
-          "wave_height": 100,
-          "wave_period": 100,
-          "wind": 70,
-          "weather": 100,
-          "daylight": 100
-        },
-        "raw_quality_score": 92.5,
-        "final_score": 92.5,
-        "hard_stop": false,
-        "safety_status": "normal",
-        "safety_cap": 100.0,
-        "safety_penalty": 0,
-        "confidence": "High",
-        "available": true,
-        "ranking_eligible": true,
-        "reasons": [
-          "moderate-wave-height",
-          "organized-wave-period",
-          "lighter-wind"
-        ]
-      },
-      {
-        "time": "2026-12-27T16:00:00-05:00",
-        "components": {
-          "wave_height": 100,
-          "wave_period": 100,
-          "wind": 70,
-          "weather": 100,
-          "daylight": 100
-        },
-        "raw_quality_score": 92.5,
-        "final_score": 92.5,
-        "hard_stop": false,
-        "safety_status": "normal",
-        "safety_cap": 100.0,
-        "safety_penalty": 0,
-        "confidence": "High",
-        "available": true,
-        "ranking_eligible": true,
-        "reasons": [
-          "moderate-wave-height",
-          "organized-wave-period",
-          "lighter-wind"
-        ]
-      },
-      {
-        "time": "2026-12-27T17:00:00-05:00",
-        "components": {
-          "wave_height": 100,
-          "wave_period": 100,
-          "wind": 70,
-          "weather": 100,
-          "daylight": 100
-        },
-        "raw_quality_score": 92.5,
-        "final_score": 92.5,
-        "hard_stop": false,
-        "safety_status": "normal",
-        "safety_cap": 100.0,
-        "safety_penalty": 0,
-        "confidence": "High",
-        "available": true,
-        "ranking_eligible": true,
-        "reasons": [
-          "moderate-wave-height",
-          "organized-wave-period",
-          "lighter-wind"
-        ]
-      },
       {
         "time": "2026-12-27T18:00:00-05:00",
         "components": {
@@ -405,8 +309,8 @@
         "reasons": [
           "stronger-wind",
           "wet-weather",
-          "flood-watch",
           "high-surf-advisory",
+          "flood-watch",
           "small-craft-advisory",
           "wave-exposure-caution"
         ]
@@ -432,9 +336,9 @@
         "reasons": [
           "stronger-wind",
           "wet-weather",
+          "high-surf-advisory",
           "high-wind-warning",
           "flood-watch",
-          "high-surf-advisory",
           "small-craft-advisory",
           "storm-warning",
           "wave-exposure-caution"
@@ -461,9 +365,9 @@
         "reasons": [
           "stronger-wind",
           "wet-weather",
+          "high-surf-advisory",
           "high-wind-warning",
           "flood-watch",
-          "high-surf-advisory",
           "storm-warning",
           "wave-exposure-caution"
         ]
@@ -489,9 +393,9 @@
         "reasons": [
           "stronger-wind",
           "wet-weather",
+          "high-surf-advisory",
           "high-wind-warning",
           "flood-watch",
-          "high-surf-advisory",
           "storm-warning",
           "wave-exposure-caution"
         ]
@@ -517,9 +421,9 @@
         "reasons": [
           "stronger-wind",
           "wet-weather",
+          "high-surf-advisory",
           "high-wind-warning",
           "flood-watch",
-          "high-surf-advisory",
           "storm-warning",
           "wind-cap-59",
           "wave-exposure-cap-69"
@@ -546,9 +450,9 @@
         "reasons": [
           "stronger-wind",
           "wet-weather",
+          "high-surf-advisory",
           "high-wind-warning",
           "flood-watch",
-          "high-surf-advisory",
           "storm-warning",
           "wind-cap-59",
           "wave-exposure-cap-69"
@@ -575,9 +479,10 @@
         "reasons": [
           "stronger-wind",
           "wet-weather",
+          "coastal-flood-advisory",
+          "high-surf-advisory",
           "high-wind-warning",
           "flood-watch",
-          "high-surf-advisory",
           "storm-warning",
           "wind-cap-59",
           "wave-exposure-cap-69"
@@ -604,9 +509,10 @@
         "reasons": [
           "stronger-wind",
           "wet-weather",
+          "coastal-flood-advisory",
+          "high-surf-advisory",
           "high-wind-warning",
           "flood-watch",
-          "high-surf-advisory",
           "storm-warning",
           "wind-cap-39",
           "wave-exposure-cap-69"
@@ -633,9 +539,10 @@
         "reasons": [
           "stronger-wind",
           "wet-weather",
+          "coastal-flood-advisory",
+          "high-surf-advisory",
           "high-wind-warning",
           "flood-watch",
-          "high-surf-advisory",
           "storm-warning",
           "wind-hard-stop",
           "wave-exposure-cap-69"
@@ -662,9 +569,10 @@
         "reasons": [
           "stronger-wind",
           "wet-weather",
+          "coastal-flood-advisory",
+          "high-surf-advisory",
           "high-wind-warning",
           "flood-watch",
-          "high-surf-advisory",
           "storm-warning",
           "wind-hard-stop",
           "wave-exposure-cap-69"
@@ -692,9 +600,10 @@
           "organized-wave-period",
           "stronger-wind",
           "wet-weather",
+          "coastal-flood-advisory",
+          "high-surf-advisory",
           "high-wind-warning",
           "flood-watch",
-          "high-surf-advisory",
           "storm-warning",
           "wind-hard-stop",
           "wave-exposure-cap-69"
@@ -722,8 +631,9 @@
           "organized-wave-period",
           "stronger-wind",
           "wet-weather",
-          "high-wind-warning",
+          "coastal-flood-advisory",
           "high-surf-advisory",
+          "high-wind-warning",
           "storm-warning",
           "wind-hard-stop",
           "wave-exposure-cap-69"
@@ -751,8 +661,8 @@
           "organized-wave-period",
           "stronger-wind",
           "wet-weather",
-          "high-wind-warning",
           "high-surf-advisory",
+          "high-wind-warning",
           "storm-warning",
           "wind-cap-39",
           "wave-exposure-cap-69"
@@ -779,8 +689,8 @@
         "reasons": [
           "organized-wave-period",
           "stronger-wind",
-          "high-wind-warning",
           "high-surf-advisory",
+          "high-wind-warning",
           "storm-warning",
           "wind-cap-39",
           "wave-exposure-cap-69"
@@ -807,8 +717,8 @@
         "reasons": [
           "organized-wave-period",
           "stronger-wind",
-          "high-wind-warning",
           "high-surf-advisory",
+          "high-wind-warning",
           "storm-warning",
           "wind-cap-39",
           "wave-exposure-cap-69"
@@ -835,8 +745,8 @@
         "reasons": [
           "organized-wave-period",
           "stronger-wind",
-          "high-wind-warning",
           "high-surf-advisory",
+          "high-wind-warning",
           "storm-warning",
           "wind-cap-39",
           "wave-exposure-cap-69"
@@ -862,8 +772,8 @@
         "ranking_eligible": false,
         "reasons": [
           "stronger-wind",
-          "high-wind-warning",
           "high-surf-advisory",
+          "high-wind-warning",
           "storm-warning",
           "wind-cap-39",
           "wave-exposure-cap-69"

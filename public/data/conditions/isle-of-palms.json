@@ -2,12 +2,12 @@
   "schema_version": 1,
   "location": "isle-of-palms",
   "timezone": "America/New_York",
-  "generated_at_utc": "2026-12-27T19:54:25+00:00",
+  "generated_at_utc": "2026-12-27T23:13:24+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-27T19:54:25+00:00"
+      "fetched_at_utc": "2026-12-27T23:13:24+00:00"
     },
     "forecast": {
       "source": "NWS",
@@ -1908,6 +1908,21 @@
     "status": "ok",
     "items": [
       {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8750c09a0f6a0014ffe2879f5d638b82e47fcc16.001.1",
+        "event": "Special Marine Warning",
+        "severity": "Severe",
+        "certainty": "Likely",
+        "urgency": "Immediate",
+        "effective": "2026-12-27T17:22:00-05:00",
+        "onset": "2026-12-27T17:22:00-05:00",
+        "expires": "2026-12-27T18:45:00-05:00",
+        "ends": "2026-12-27T18:45:00-05:00",
+        "headline": "Special Marine Warning issued December 27 at 5:22PM EST until December 27 at 6:45PM EST by NWS Charleston SC",
+        "description": "SMWCHS\n\nThe National Weather Service in Charleston has issued a\n\n* Special Marine Warning for...\nWaters from South Santee River to Edisto Beach out 60 NM...\n\n* Until 645 PM EST.\n\n* At 522 PM EST, strong thunderstorms were located along a line from\n33 NM north of Bulls Bay to near Edisto Offshore Reef, moving\nnortheast at 45 knots.\n\nHAZARD...Wind gusts to 34 knots.\n\nSOURCE...Radar indicated.\n\nIMPACT...Small craft could be damaged in briefly higher winds and\nsuddenly higher waves.\n\n* Locations impacted include...\nY-73 Reef, Capers Mid Shelf, Comanche Reef, Doug Mellichamp Reef,\nEdisto Buoy, Jimmy Leland Tug, Capers Reef, Joe Shuford Reef,\nCharleston Sixty, Bull Breakers, Hector Reef, Cape Romain Reef,\nBulls Bay, Rattlesnake Shoal and Capers Island Buoy.",
+        "instruction": "Move to safe harbor until hazardous weather passes.",
+        "sender_name": "NWS Charleston SC"
+      },
+      {
         "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.43230028ef3c3b601f166873ca1377e73c987ea9.003.1",
         "event": "Small Craft Advisory",
         "severity": "Minor",
@@ -2572,5 +2587,5 @@
       "grid_y": 76
     }
   },
-  "refresh_state": "live"
+  "refresh_state": "alerts-only"
 }
