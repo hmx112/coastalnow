@@ -2,22 +2,22 @@
   "schema_version": 1,
   "location": "virginia-beach",
   "timezone": "America/New_York",
-  "generated_at_utc": "2026-12-27T19:05:45+00:00",
+  "generated_at_utc": "2026-12-27T19:54:47+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-27T19:05:45+00:00"
+      "fetched_at_utc": "2026-12-27T19:54:47+00:00"
     },
     "forecast": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-27T18:56:59+00:00"
+      "fetched_at_utc": "2026-12-27T19:54:47+00:00"
     },
     "marine": {
       "source": "NWS forecastGridData",
       "status": "ok",
-      "fetched_at_utc": "2026-12-27T18:56:59+00:00"
+      "fetched_at_utc": "2026-12-27T19:54:47+00:00"
     },
     "tide": {
       "source": "NOAA/NOS/CO-OPS",
@@ -27,7 +27,7 @@
     "water_temperature": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "unavailable",
-      "fetched_at_utc": "2026-12-27T18:56:59+00:00"
+      "fetched_at_utc": "2026-12-27T19:54:47+00:00"
     }
   },
   "hourly": [
@@ -1908,18 +1908,18 @@
     "status": "ok",
     "items": [
       {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.47c0baa41d7c7740ca2c82748ebf42b788d77400.001.1",
-        "event": "High Wind Watch",
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.14ef9755eeae24faa604617b008979e7f15d6f52.001.2",
+        "event": "High Wind Warning",
         "severity": "Severe",
-        "certainty": "Possible",
-        "urgency": "Future",
-        "effective": "2026-12-27T11:52:00-05:00",
-        "onset": "2026-12-28T01:00:00-05:00",
-        "expires": "2026-12-27T20:00:00-05:00",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "effective": "2026-12-27T14:24:00-05:00",
+        "onset": "2026-12-28T04:00:00-05:00",
+        "expires": "2026-12-28T01:00:00-05:00",
         "ends": "2026-12-28T19:00:00-05:00",
-        "headline": "High Wind Watch issued December 27 at 11:52AM EST until December 28 at 7:00PM EST by NWS Wakefield VA",
-        "description": "* WHAT...North to northwest winds 25 to 35 mph with gusts of 50 mph\nor greater possible. Strongest winds will be near the shorelines of\nthe Atlantic and Chesapeake Bay.\n\n* WHERE...Portions of southeast Maryland and eastern and southeast\nVirginia.\n\n* WHEN...From late tonight through Monday evening.\n\n* IMPACTS...Damaging winds could blow down trees and power lines.\nWidespread power outages are possible. Travel could be difficult,\nespecially for high profile vehicles.",
-        "instruction": "Monitor the latest forecasts and warnings for updates.",
+        "headline": "High Wind Warning issued December 27 at 2:24PM EST until December 28 at 7:00PM EST by NWS Wakefield VA",
+        "description": "* WHAT...North to northwest winds 25 to 35 mph with gusts up to 55\nmph expected.\n\n* WHERE...Northampton and Accomack Counties, and Virginia Beach.\n\n* WHEN...From 4 AM to 7 PM EST Monday.\n\n* IMPACTS...Damaging winds will blow down trees and power lines.\nWidespread power outages are expected. Travel will be difficult,\nespecially for high profile vehicles.",
+        "instruction": "People are urged to secure loose objects that could be blown around\nor damaged by the wind.",
         "sender_name": "NWS Wakefield VA"
       },
       {
@@ -2632,5 +2632,5 @@
       "grid_y": 54
     }
   },
-  "refresh_state": "alerts-only"
+  "refresh_state": "live"
 }

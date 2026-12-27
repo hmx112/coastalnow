@@ -2,22 +2,22 @@
   "schema_version": 1,
   "location": "ocean-city",
   "timezone": "America/New_York",
-  "generated_at_utc": "2026-12-27T19:05:44+00:00",
+  "generated_at_utc": "2026-12-27T19:54:46+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-27T19:05:44+00:00"
+      "fetched_at_utc": "2026-12-27T19:54:46+00:00"
     },
     "forecast": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-27T18:56:58+00:00"
+      "fetched_at_utc": "2026-12-27T19:54:46+00:00"
     },
     "marine": {
       "source": "NWS forecastGridData",
       "status": "ok",
-      "fetched_at_utc": "2026-12-27T18:56:58+00:00"
+      "fetched_at_utc": "2026-12-27T19:54:46+00:00"
     },
     "tide": {
       "source": "NOAA/NOS/CO-OPS",
@@ -27,7 +27,7 @@
     "water_temperature": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "unavailable",
-      "fetched_at_utc": "2026-12-27T18:56:58+00:00"
+      "fetched_at_utc": "2026-12-27T19:54:46+00:00"
     }
   },
   "hourly": [
@@ -1908,18 +1908,18 @@
     "status": "ok",
     "items": [
       {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.47c0baa41d7c7740ca2c82748ebf42b788d77400.001.1",
-        "event": "High Wind Watch",
-        "severity": "Severe",
-        "certainty": "Possible",
-        "urgency": "Future",
-        "effective": "2026-12-27T11:52:00-05:00",
-        "onset": "2026-12-28T01:00:00-05:00",
-        "expires": "2026-12-27T20:00:00-05:00",
-        "ends": "2026-12-28T19:00:00-05:00",
-        "headline": "High Wind Watch issued December 27 at 11:52AM EST until December 28 at 7:00PM EST by NWS Wakefield VA",
-        "description": "* WHAT...North to northwest winds 25 to 35 mph with gusts of 50 mph\nor greater possible. Strongest winds will be near the shorelines of\nthe Atlantic and Chesapeake Bay.\n\n* WHERE...Portions of southeast Maryland and eastern and southeast\nVirginia.\n\n* WHEN...From late tonight through Monday evening.\n\n* IMPACTS...Damaging winds could blow down trees and power lines.\nWidespread power outages are possible. Travel could be difficult,\nespecially for high profile vehicles.",
-        "instruction": "Monitor the latest forecasts and warnings for updates.",
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.14ef9755eeae24faa604617b008979e7f15d6f52.002.2",
+        "event": "Wind Advisory",
+        "severity": "Moderate",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "effective": "2026-12-27T14:24:00-05:00",
+        "onset": "2026-12-28T04:00:00-05:00",
+        "expires": "2026-12-28T01:00:00-05:00",
+        "ends": "2026-12-28T22:00:00-05:00",
+        "headline": "Wind Advisory issued December 27 at 2:24PM EST until December 28 at 10:00PM EST by NWS Wakefield VA",
+        "description": "* WHAT...North winds 20 to 30 mph with gusts up to 50 mph expected.\n\n* WHERE...Dorchester, Worcester, Somerset, and Wicomico Counties.\n\n* WHEN...From 4 AM to 10 PM EST Monday.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.",
+        "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.",
         "sender_name": "NWS Wakefield VA"
       },
       {
@@ -2612,5 +2612,5 @@
       "grid_y": 124
     }
   },
-  "refresh_state": "alerts-only"
+  "refresh_state": "live"
 }

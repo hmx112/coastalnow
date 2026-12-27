@@ -2,22 +2,22 @@
   "schema_version": 1,
   "location": "corolla",
   "timezone": "America/New_York",
-  "generated_at_utc": "2026-12-27T19:05:31+00:00",
+  "generated_at_utc": "2026-12-27T19:54:21+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-27T19:05:31+00:00"
+      "fetched_at_utc": "2026-12-27T19:54:21+00:00"
     },
     "forecast": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-27T18:56:00+00:00"
+      "fetched_at_utc": "2026-12-27T19:54:21+00:00"
     },
     "marine": {
       "source": "NWS forecastGridData",
       "status": "ok",
-      "fetched_at_utc": "2026-12-27T18:56:00+00:00"
+      "fetched_at_utc": "2026-12-27T19:54:21+00:00"
     },
     "tide": {
       "source": "NOAA/NOS/CO-OPS",
@@ -27,7 +27,7 @@
     "water_temperature": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "unavailable",
-      "fetched_at_utc": "2026-12-27T18:56:00+00:00"
+      "fetched_at_utc": "2026-12-27T19:54:21+00:00"
     }
   },
   "hourly": [
@@ -1908,6 +1908,21 @@
     "status": "ok",
     "items": [
       {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.14ef9755eeae24faa604617b008979e7f15d6f52.004.1",
+        "event": "Wind Advisory",
+        "severity": "Moderate",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "effective": "2026-12-27T14:24:00-05:00",
+        "onset": "2026-12-28T03:00:00-05:00",
+        "expires": "2026-12-28T01:00:00-05:00",
+        "ends": "2026-12-28T16:00:00-05:00",
+        "headline": "Wind Advisory issued December 27 at 2:24PM EST until December 28 at 4:00PM EST by NWS Wakefield VA",
+        "description": "* WHAT...Northwest winds 20 to 30 mph with gusts up to 45 mph\nexpected.\n\n* WHERE...Portions of northeast North Carolina and central, east\ncentral, north central, south central, and southeast Virginia.\n\n* WHEN...From 3 AM to 4 PM EST Monday.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.",
+        "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.",
+        "sender_name": "NWS Wakefield VA"
+      },
+      {
         "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.07f2d64545349beb9a39f32822d1b7480fd3bc78.001.1",
         "event": "Flood Watch",
         "severity": "Severe",
@@ -2597,5 +2612,5 @@
       "grid_y": 33
     }
   },
-  "refresh_state": "alerts-only"
+  "refresh_state": "live"
 }
