@@ -124,7 +124,7 @@ def _load_locations():
             (search_context or {}).get("meta_description")
             or (
                 f'See today’s high tide and low tide times for {item["name"]}, {item["state"]}, '
-                'with a tide chart, 7-day tide schedule, and NOAA source details.'
+                'with tomorrow’s predictions, a tide chart, 7-day tide schedule, and NOAA source details.'
             )
         )
         locations[slug] = {

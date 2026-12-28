@@ -277,9 +277,9 @@ def render_surfing_location(location: dict, result: dict, snapshot: dict, *, hea
         disclaimer += " Conditions are not break-specific."
     html = _fill(template, {
         "TITLE": escape(
-            "Ocean City, Maryland Surf Conditions | CoastalNow"
+            "Ocean City, Maryland Surf Forecast Today | CoastalNow"
             if location["slug"] == "ocean-city"
-            else f'{location["name"]} Surf Conditions & Best Times | CoastalNow'
+            else f'{location["name"]} Surf Forecast Today & Tomorrow | CoastalNow'
         ),
         "DESCRIPTION": escape(surfing_meta_description(location), quote=True),
         "HEAD_EXTRA": head_extra,
@@ -417,8 +417,8 @@ def render_surfing_hub(locations: dict[str, dict], results: dict[str, dict], *, 
         f'<span class="{"active" if day_key == "tomorrow" else ""}">Tomorrow</span></div>'
     )
     return _fill(template, {
-        "TITLE": "Surf Conditions Across U.S. Pilot Locations | CoastalNow",
-        "DESCRIPTION": "Compare Surf Conditions Scores and wave, wind, weather and tide context across CoastalNow Surfing pilot locations.",
+        "TITLE": "U.S. Surf Forecasts Today & Tomorrow | CoastalNow",
+        "DESCRIPTION": "Compare regional U.S. surf forecasts, wave height, period, wind, tides and marine alerts for today and tomorrow. Not break-specific.",
         "HEAD_EXTRA": head_extra,
         "LOGO": LOGO,
         "RANKED_COUNT": str(len(ranked)),

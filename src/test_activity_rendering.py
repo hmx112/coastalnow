@@ -77,7 +77,7 @@ class ActivityRenderingTests(unittest.TestCase):
 
     def test_location_page_contains_decision_information_and_bidirectional_links(self):
         html = render_fishing_location(self.san_diego, self.result, self.snapshot)
-        self.assertIn("San Diego Fishing Conditions Today", html)
+        self.assertIn("San Diego Fishing Forecast &amp; Tides Today", html)
         self.assertIn("87", html)
         self.assertIn("Good", html)
         self.assertIn("Best Fishing Time", html)

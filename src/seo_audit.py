@@ -91,7 +91,7 @@ def audit_location_page(public_root: Path, location: dict) -> dict[str, object]:
                 )
             ),
             "breadcrumb_json_ld": "BreadcrumbList" in html,
-            "state_link": bool(re.search(r'href=["\']\.\./index\.html["\']', html)),
+            "state_link": bool(re.search(r'href=["\'](?:\.\./index\.html|/tides/[^/"\']+/)["\']', html)),
             "nearby_link_count": len(re.findall(r'class=["\']place["\']', html)),
             "today_tide_events": (
                 'class="tide-list"' in html

@@ -44,7 +44,7 @@ class AnswerFirstTideSeoTests(unittest.TestCase):
             html,
         )
         self.assertIn(
-            '<meta name="description" content="See today’s high tide and low tide times for Huntington Beach, California, with a tide chart, 7-day tide schedule, and NOAA source details.">',
+            '<meta name="description" content="See today’s high tide and low tide times for Huntington Beach, California, with tomorrow’s predictions, a tide chart, 7-day tide schedule, and NOAA source details.">',
             html,
         )
 

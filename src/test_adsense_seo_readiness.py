@@ -122,12 +122,13 @@ class AdsenseSeoReadinessTests(unittest.TestCase):
 
     def test_directory_footer_exposes_methodology_and_trust_pages(self):
         pages = build_directory_pages()
+        from build_site import normalize_internal_page_links
         for relative, html in pages.items():
             with self.subTest(page=relative):
-                self.assertIn("methodology/index.html", html)
-                self.assertIn("about/index.html", html)
-                self.assertIn("privacy/index.html", html)
-                self.assertIn("contact/index.html", html)
+                normalized = normalize_internal_page_links(html, relative, ROOT)
+                for slug in ("methodology", "about", "privacy", "contact"):
+                    self.assertIn(f'href="/{slug}/"', normalized)
+                    self.assertIn(f'href="/{slug}/"', self._read(relative))
 
     def test_tide_and_activity_footers_expose_methodology(self):
         tide_html = self._read(LOCATIONS["oceanside"]["page_path"])
