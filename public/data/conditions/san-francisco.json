@@ -2,12 +2,12 @@
   "schema_version": 1,
   "location": "san-francisco",
   "timezone": "America/Los_Angeles",
-  "generated_at_utc": "2026-12-28T22:45:31+00:00",
+  "generated_at_utc": "2026-12-28T22:55:45+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-28T22:45:31+00:00"
+      "fetched_at_utc": "2026-12-28T22:55:45+00:00"
     },
     "forecast": {
       "source": "NWS",
@@ -1908,6 +1908,21 @@
     "status": "ok",
     "items": [
       {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.63c75ec0bcfc91e42bb086137b22c213d6163d57.001.1",
+        "event": "Flood Watch",
+        "severity": "Severe",
+        "certainty": "Possible",
+        "urgency": "Future",
+        "effective": "2026-12-28T14:48:00-08:00",
+        "onset": "2026-12-29T13:00:00-08:00",
+        "expires": "2026-12-29T15:00:00-08:00",
+        "ends": "2027-01-02T04:00:00-08:00",
+        "headline": "Flood Watch issued December 28 at 2:48PM PST until January 2 at 4:00AM PST by NWS San Francisco CA",
+        "description": "* WHAT...Flooding caused by excessive rainfall remains possible.\n\n* WHERE...The Bay Area and Central Coast.\n\n* WHEN...From Tuesday afternoon through late Friday night.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nFlooding may occur in poor drainage and urban areas. Low-water\ncrossings may be flooded.\n\n* ADDITIONAL DETAILS...\n- Multiple rounds of moderate to heavy rainfall are expected across\nall portions of the Bay Area and Central Coast from Tuesday\nafternoon through late Friday night. Rain totals of 5 to 8 inches\nare possible for many locations over that time frame, with\nlocally higher amounts up to 10 inches or more for heaviest\nimpacted coastal ranges. Rises in creeks and mainstream rivers\nare expected to lead to additional flooding concerns.\nIncreasingly saturated soils may lead to flash flooding,\nlandslides and debris flows, especially for the Pickett, Timber\nand Plaskett Fire burn scars.\n- http://www.weather.gov/safety/flood",
+        "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
+        "sender_name": "NWS San Francisco CA"
+      },
+      {
         "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1adabf1c299019b56c7c7af25672125ac8187107.001.4",
         "event": "Coastal Flood Advisory",
         "severity": "Minor",
@@ -1995,21 +2010,6 @@
         "headline": "High Wind Warning issued December 28 at 10:57AM PST until December 30 at 1:00AM PST by NWS San Francisco CA",
         "description": "* WHAT...South winds 20 to 30 mph with gusts of 60 to 70 mph\nexpected.\n\n* WHERE...The Bay Area, Monterey Bay and the Big Sur Coast, The Santa\nCruz Mountains, San Francisco Peninsula Coast, Eastern Santa Clara\nHills, and Northern Salinas Valley/Hollister Valley and Carmel\nValley.\n\n* WHEN...From 1 PM Tuesday to 1 AM PST Wednesday.\n\n* IMPACTS...Damaging winds will blow down trees and power lines,\ncausing property damage and widespread power outages. Travel will\nbecome hazardous, especially for high-profile vehicles. The\ncombination of wind and moist soils will increase the risk for\ndowned trees.",
         "instruction": "People are urged to secure loose objects that could be blown around\nor damaged by the wind. Be prepared for possible power outages.\nEnsure that critical electronic devices are charged and to use\nportable generators appropriately.\n\nWinds this strong can make driving extremely difficult, especially\nfor high profile vehicles such as tractor trailers or RVs. Use extra\ncaution and consider delaying unnecessary travel until winds subside.",
-        "sender_name": "NWS San Francisco CA"
-      },
-      {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e600b9e9e86904b702aa5224f47960cde5db9139.002.1",
-        "event": "Flood Watch",
-        "severity": "Severe",
-        "certainty": "Possible",
-        "urgency": "Future",
-        "effective": "2026-12-27T10:41:00-08:00",
-        "onset": "2026-12-29T13:00:00-08:00",
-        "expires": "2026-12-28T15:00:00-08:00",
-        "ends": "2027-01-02T04:00:00-08:00",
-        "headline": "Flood Watch issued December 27 at 10:41AM PST until January 2 at 4:00AM PST by NWS San Francisco CA",
-        "description": "* WHAT...Flooding caused by excessive rainfall continues to be\npossible.\n\n* WHERE...The Bay Area and Central Coast.\n\n* WHEN...From Tuesday afternoon through late Friday night.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nFlooding may occur in poor drainage and urban areas. Low-water\ncrossings may be flooded.\n\n* ADDITIONAL DETAILS...\n- Multiple rounds of moderate to heavy rainfall are expected across\nall portions of the Bay Area and Central Coast from Tuesday\nafternoon through late Friday night. 5\" to 8\" are possible for\nmany locations over that time frame, with locally higher amounts\nup to 10+\" for heaviest impacted coastal ranges. Rises in creeks\nand mainstream rivers are expected to lead to additional flooding\nconcerns. Increasingly saturated soils may lead to flash\nflooding, landslides and debris flows, especially for the\nPickett, Timber and Plaskett Fire burn scars.\n- http://www.weather.gov/safety/flood",
-        "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
         "sender_name": "NWS San Francisco CA"
       },
       {
@@ -2687,5 +2687,5 @@
       "grid_y": 106
     }
   },
-  "refresh_state": "live"
+  "refresh_state": "alerts-only"
 }
