@@ -108,7 +108,21 @@ def surf_spot_guide_html(location: dict) -> str:
     """Produce factual, attributable, location-specific context (never a score)."""
     guide = EXPANSION_SURF_SPOTS.get(location.get("slug"))
     if not guide:
-        return ""
+        from activities.registry import ACTIVITIES, activity_enabled_for_location
+        if not activity_enabled_for_location(ACTIVITIES["surfing"], location.get("slug", "")):
+            return ""
+        if not location.get("station") or not location.get("station_name"):
+            return ""
+        from locations import coverage_disclosure
+        source = coverage_disclosure(location) or f'Tide predictions use NOAA station {location["station_name"]}.'
+        return (
+            '<section class="section activity-panel surf-station-guide">'
+            f'<h2>Regional surf forecast coverage for {escape(location["name"])}</h2>'
+            f'<p>{escape(source)}</p>'
+            '<p>Wave height, wave period and wind are regional NWS forecast values, not real-time measurements at an individual break. '
+            'Check beach access, observed conditions and official warnings before entering the water.</p>'
+            '<p><a href="https://www.weather.gov/" rel="noopener noreferrer">Official National Weather Service forecast and alerts</a></p></section>'
+        )
     return (
         '<section class="section activity-panel surf-local-guide" aria-label="Local surfing context">'
         '<div class="section-head"><div><p class="eyebrow">LOCAL SURF CONTEXT</p>'
@@ -128,12 +142,8 @@ def surf_spot_guide_html(location: dict) -> str:
 
 def surfing_meta_description(location: dict) -> str:
     guide = EXPANSION_SURF_SPOTS.get(location.get("slug"))
-    if not guide:
-        return (
-            f'Surf conditions planning for {location["name"]}, {location["state"]}, '
-            'with wave, wind, weather and tide context.'
-        )
+    extra = f' Local guide: {guide["spot"]}.' if guide else ""
     return (
-        f'{location["name"]}, {location["state"]} surf planning: NWS wave and wind '
-        f'context, safety alerts and a local guide to {guide["spot"]}.'
+        f'{location["name"]}, {location["state"]} regional surf forecast for today and tomorrow: '
+        f'wave height, period, wind, tides and safety alerts.{extra}'
     )
