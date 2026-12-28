@@ -2,22 +2,22 @@
   "schema_version": 1,
   "location": "corolla",
   "timezone": "America/New_York",
-  "generated_at_utc": "2026-12-28T10:27:22+00:00",
+  "generated_at_utc": "2026-12-28T11:56:17+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-28T10:27:22+00:00"
+      "fetched_at_utc": "2026-12-28T11:56:17+00:00"
     },
     "forecast": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-28T10:27:22+00:00"
+      "fetched_at_utc": "2026-12-28T11:56:17+00:00"
     },
     "marine": {
       "source": "NWS forecastGridData",
       "status": "ok",
-      "fetched_at_utc": "2026-12-28T10:27:22+00:00"
+      "fetched_at_utc": "2026-12-28T11:56:17+00:00"
     },
     "tide": {
       "source": "NOAA/NOS/CO-OPS",
@@ -27,22 +27,10 @@
     "water_temperature": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "unavailable",
-      "fetched_at_utc": "2026-12-28T10:27:22+00:00"
+      "fetched_at_utc": "2026-12-28T11:56:17+00:00"
     }
   },
   "hourly": [
-    {
-      "time": "2026-12-28T05:00:00-05:00",
-      "wind_mph": 31.0,
-      "gust_mph": 39.127,
-      "wind_direction_deg": 225.0,
-      "precip_probability_pct": 58.0,
-      "air_temperature_f": 52.0,
-      "wave_height_ft": 8.0,
-      "wave_period_s": 5.0,
-      "water_temperature_f": null,
-      "condition_text": "Rain Showers Likely"
-    },
     {
       "time": "2026-12-28T06:00:00-05:00",
       "wind_mph": 31.0,
@@ -1902,11 +1890,53 @@
       "wave_period_s": null,
       "water_temperature_f": null,
       "condition_text": "Mostly Sunny"
+    },
+    {
+      "time": "2027-01-03T17:00:00-05:00",
+      "wind_mph": 23.0,
+      "gust_mph": 31.071,
+      "wind_direction_deg": 0.0,
+      "precip_probability_pct": 3.0,
+      "air_temperature_f": 47.0,
+      "wave_height_ft": null,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Mostly Sunny"
     }
   ],
   "alerts": {
     "status": "ok",
     "items": [
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f5764cd449d213ebb3fbfdbe87cabd54ebbd53cf.006.1",
+        "event": "High Surf Advisory",
+        "severity": "Minor",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "effective": "2026-12-28T06:31:00-05:00",
+        "onset": "2026-12-28T06:31:00-05:00",
+        "expires": "2026-12-28T14:45:00-05:00",
+        "ends": "2026-12-28T19:00:00-05:00",
+        "headline": "High Surf Advisory issued December 28 at 6:31AM EST until December 28 at 7:00PM EST by NWS Wakefield VA",
+        "description": "* WHAT...Large breaking waves of 6 to 9 feet expected in the\nsurf zone.\n\n* WHERE...Eastern Currituck County.\n\n* WHEN...From 3 AM to 7 PM EST Monday.\n\n* IMPACTS...Dangerous swimming and surfing conditions and\nlocalized beach erosion.",
+        "instruction": "Inexperienced swimmers should remain out of the water due to\ndangerous surf conditions.",
+        "sender_name": "NWS Wakefield VA"
+      },
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.37f78d79d20da3dda817ad1fdbed3a5f1458bac6.001.1",
+        "event": "Flood Watch",
+        "severity": "Severe",
+        "certainty": "Possible",
+        "urgency": "Future",
+        "effective": "2026-12-28T06:07:00-05:00",
+        "onset": "2026-12-28T06:07:00-05:00",
+        "expires": "2026-12-28T13:00:00-05:00",
+        "ends": "2026-12-28T13:00:00-05:00",
+        "headline": "Flood Watch issued December 28 at 6:07AM EST until December 28 at 1:00PM EST by NWS Wakefield VA",
+        "description": "* WHAT...Flooding caused by excessive rainfall is possible.\n\n* WHERE...Portions of southeast Maryland, including the following\nareas, Dorchester, Inland Worcester, Maryland Beaches, Somerset and\nWicomico, northeast North Carolina, including the following areas,\nBertie, Camden, Chowan, Eastern Currituck, Gates, Hertford,\nNorthampton, Pasquotank, Perquimans and Western Currituck, and\nVirginia, including the following areas, Accomack, Amelia,\nBrunswick, Caroline, Charles City, Chesapeake, Cumberland,\nDinwiddie, Eastern Chesterfield (Including Col. Heights), Eastern\nEssex, Eastern Hanover, Eastern Henrico, Eastern King William,\nEastern King and Queen, Eastern Louisa, Fluvanna, Gloucester,\nGoochland, Greensville, Hampton/Poquoson, Isle of Wight, James\nCity, Lancaster, Lunenburg, Mathews, Mecklenburg, Middlesex, New\nKent, Newport News, Norfolk, Northampton, Northumberland, Nottoway,\nPortsmouth, Powhatan, Prince Edward, Prince George (including\nHopewell and Petersburg), Richmond, Southampton, Suffolk, Surry,\nSussex, Virginia Beach, Western Chesterfield, Western Essex,\nWestern Hanover, Western Henrico (Including the City of Richmond),\nWestern King William, Western King and Queen, Western Louisa,\nWestmoreland and York.\n\n* WHEN...Until 1 PM EST this afternoon.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nCreeks and streams may rise out of their banks. Storm drains and\nditches may become clogged with debris.\n\n* ADDITIONAL DETAILS...\n- A strengthening coastal storm will bring widespread rainfall of 2\nto 3 inches with locally higher amounts up to 4 inches. This\nrainfall along with the already saturated ground may lead to\nscattered flooding of urban and poor drainage areas, as well as\nadditional river flooding.\n- http://www.weather.gov/safety/flood",
+        "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
+        "sender_name": "NWS Wakefield VA"
+      },
       {
         "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.72b2096811dc807485d39d9cec2121bbe46024bc.003.1",
         "event": "Wind Advisory",
@@ -1920,51 +1950,6 @@
         "headline": "Wind Advisory issued December 28 at 2:01AM EST until December 28 at 4:00PM EST by NWS Wakefield VA",
         "description": "* WHAT...Northwest winds 20 to 30 mph with gusts up to 50 mph\nexpected.\n\n* WHERE...Portions of northeast North Carolina and central, east\ncentral, north central, south central, and southeast Virginia.\n\n* WHEN...Until 4 PM EST this afternoon.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.",
         "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.",
-        "sender_name": "NWS Wakefield VA"
-      },
-      {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.130e692d7ebc789ab9eb62872d4bb7c80dec0f0c.005.1",
-        "event": "High Surf Advisory",
-        "severity": "Minor",
-        "certainty": "Likely",
-        "urgency": "Expected",
-        "effective": "2026-12-28T01:53:00-05:00",
-        "onset": "2026-12-28T03:00:00-05:00",
-        "expires": "2026-12-28T10:00:00-05:00",
-        "ends": "2026-12-28T19:00:00-05:00",
-        "headline": "High Surf Advisory issued December 28 at 1:53AM EST until December 28 at 7:00PM EST by NWS Wakefield VA",
-        "description": "* WHAT...Large breaking waves of 6 to 9 feet expected in the\nsurf zone.\n\n* WHERE...Eastern Currituck County.\n\n* WHEN...From 3 AM to 7 PM EST Monday.\n\n* IMPACTS...Dangerous swimming and surfing conditions and\nlocalized beach erosion.",
-        "instruction": "Inexperienced swimmers should remain out of the water due to\ndangerous surf conditions.",
-        "sender_name": "NWS Wakefield VA"
-      },
-      {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bc413f8528e238f865c6f2ab0fae0f7fd5a22ae9.001.1",
-        "event": "Flood Watch",
-        "severity": "Severe",
-        "certainty": "Possible",
-        "urgency": "Future",
-        "effective": "2026-12-27T21:24:00-05:00",
-        "onset": "2026-12-27T21:24:00-05:00",
-        "expires": "2026-12-28T07:00:00-05:00",
-        "ends": "2026-12-28T13:00:00-05:00",
-        "headline": "Flood Watch issued December 27 at 9:24PM EST until December 28 at 1:00PM EST by NWS Wakefield VA",
-        "description": "* WHAT...Flooding caused by excessive rainfall continues to be\npossible.\n\n* WHERE...Portions of southeast Maryland, including the following\nareas, Dorchester, Inland Worcester, Maryland Beaches, Somerset and\nWicomico, northeast North Carolina, including the following areas,\nBertie, Camden, Chowan, Eastern Currituck, Gates, Hertford,\nNorthampton, Pasquotank, Perquimans and Western Currituck, and\nVirginia, including the following areas, Accomack, Amelia,\nBrunswick, Caroline, Charles City, Chesapeake, Cumberland,\nDinwiddie, Eastern Chesterfield (Including Col. Heights), Eastern\nEssex, Eastern Hanover, Eastern Henrico, Eastern King William,\nEastern King and Queen, Eastern Louisa, Fluvanna, Gloucester,\nGoochland, Greensville, Hampton/Poquoson, Isle of Wight, James\nCity, Lancaster, Lunenburg, Mathews, Mecklenburg, Middlesex, New\nKent, Newport News, Norfolk, Northampton, Northumberland, Nottoway,\nPortsmouth, Powhatan, Prince Edward, Prince George (including\nHopewell and Petersburg), Richmond, Southampton, Suffolk, Surry,\nSussex, Virginia Beach, Western Chesterfield, Western Essex,\nWestern Hanover, Western Henrico (Including the City of Richmond),\nWestern King William, Western King and Queen, Western Louisa,\nWestmoreland and York.\n\n* WHEN...Through Monday afternoon.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nCreeks and streams may rise out of their banks. Storm drains and\nditches may become clogged with debris.\n\n* ADDITIONAL DETAILS...\n- A strengthening coastal storm will bring widespread rainfall of 2\nto 3 inches with locally higher amounts up to 4 inches. This\nrainfall along with the already saturated ground may lead to\nscattered flooding of urban and poor drainage areas, as well as\nadditional river flooding.\n- http://www.weather.gov/safety/flood",
-        "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
-        "sender_name": "NWS Wakefield VA"
-      },
-      {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eac9c69b39a468d9e19fb4e9a7cddf57484e2b31.004.1",
-        "event": "Small Craft Advisory",
-        "severity": "Minor",
-        "certainty": "Likely",
-        "urgency": "Expected",
-        "effective": "2026-12-28T03:38:00-05:00",
-        "onset": "2026-12-28T03:38:00-05:00",
-        "expires": "2026-12-28T11:45:00-05:00",
-        "ends": "2026-12-28T06:00:00-05:00",
-        "headline": "Small Craft Advisory issued December 28 at 3:38AM EST until December 28 at 6:00AM EST by NWS Wakefield VA",
-        "description": "* WHAT...For the Small Craft Advisory, southeast winds 20 to 25\nkt with gusts up to 30 kt and seas 5 to 8 ft expected. For the\nGale Warning, west winds 30 to 40 kt with gusts up to 45 kt\nand seas 7 to 10 ft expected.\n\n* WHERE...Coastal waters from NC VA border to Currituck Beach\nLight NC out 20 NM.\n\n* WHEN...For the Small Craft Advisory, until 6 AM EST Monday.\nFor the Gale Warning, from 6 AM to 10 PM EST Monday.\n\n* IMPACTS...Strong winds will cause hazardous seas which could\ncapsize or damage vessels and reduce visibility.",
-        "instruction": "Mariners should alter plans to avoid these hazardous conditions.\nRemain in port, seek safe harbor, alter course, and/or secure the\nvessel for hazardous conditions.",
         "sender_name": "NWS Wakefield VA"
       },
       {

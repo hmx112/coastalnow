@@ -2,22 +2,22 @@
   "schema_version": 1,
   "location": "ocean-city",
   "timezone": "America/New_York",
-  "generated_at_utc": "2026-12-28T10:27:44+00:00",
+  "generated_at_utc": "2026-12-28T11:57:13+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-28T10:27:44+00:00"
+      "fetched_at_utc": "2026-12-28T11:57:13+00:00"
     },
     "forecast": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-28T10:27:44+00:00"
+      "fetched_at_utc": "2026-12-28T11:57:13+00:00"
     },
     "marine": {
       "source": "NWS forecastGridData",
       "status": "ok",
-      "fetched_at_utc": "2026-12-28T10:27:44+00:00"
+      "fetched_at_utc": "2026-12-28T11:57:13+00:00"
     },
     "tide": {
       "source": "NOAA/NOS/CO-OPS",
@@ -27,22 +27,10 @@
     "water_temperature": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "unavailable",
-      "fetched_at_utc": "2026-12-28T10:27:44+00:00"
+      "fetched_at_utc": "2026-12-28T11:57:13+00:00"
     }
   },
   "hourly": [
-    {
-      "time": "2026-12-28T05:00:00-05:00",
-      "wind_mph": 35.0,
-      "gust_mph": 43.73,
-      "wind_direction_deg": 45.0,
-      "precip_probability_pct": 99.0,
-      "air_temperature_f": 54.0,
-      "wave_height_ft": 7.0,
-      "wave_period_s": 4.0,
-      "water_temperature_f": null,
-      "condition_text": "Showers And Thunderstorms"
-    },
     {
       "time": "2026-12-28T06:00:00-05:00",
       "wind_mph": 33.0,
@@ -1902,11 +1890,68 @@
       "wave_period_s": null,
       "water_temperature_f": null,
       "condition_text": "Sunny"
+    },
+    {
+      "time": "2027-01-03T17:00:00-05:00",
+      "wind_mph": 13.0,
+      "gust_mph": 19.563,
+      "wind_direction_deg": 0.0,
+      "precip_probability_pct": 3.0,
+      "air_temperature_f": 45.0,
+      "wave_height_ft": null,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Sunny"
     }
   ],
   "alerts": {
     "status": "ok",
     "items": [
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f5764cd449d213ebb3fbfdbe87cabd54ebbd53cf.001.3",
+        "event": "High Surf Advisory",
+        "severity": "Minor",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "effective": "2026-12-28T06:31:00-05:00",
+        "onset": "2026-12-28T06:31:00-05:00",
+        "expires": "2026-12-28T14:45:00-05:00",
+        "ends": "2026-12-29T00:00:00-05:00",
+        "headline": "High Surf Advisory issued December 28 at 6:31AM EST until December 29 at 12:00AM EST by NWS Wakefield VA",
+        "description": "* WHAT...For the High Surf Advisory, large breaking waves of 6\nto 9 feet in the surf zone. For the Coastal Flood Warning, one\nto two feet of inundation above ground level expected in low-\nlying areas near shorelines and tidal waterways.\n\n* WHERE...In Maryland, Maryland Beaches, including Ocean City. In\nVirginia, Accomack County.\n\n* WHEN...For the High Surf Advisory, until midnight EST tonight.\nFor the Coastal Flood Warning, until 2 PM EST this afternoon.\n\n* IMPACTS...Widespread flooding of vulnerable areas will result\nin an elevated threat of property damage to homes and businesses\nnear the waterfront and shoreline. Water will be 1 to 2 feet\nabove ground level in some areas resulting in a sufficient depth\nto close numerous roads and threaten homes and businesses.\nFlooding will extend inland from the waterfront along tidal\nrivers and bays resulting in some road closures and flooding of\nvehicles.",
+        "instruction": "Take the necessary actions to protect flood-prone property. If\ntravel is required, do not drive around barricades or through\nwater of unknown depth.\n\nInexperienced swimmers should remain out of the water due to\ndangerous surf conditions.",
+        "sender_name": "NWS Wakefield VA"
+      },
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f5764cd449d213ebb3fbfdbe87cabd54ebbd53cf.001.2",
+        "event": "Coastal Flood Warning",
+        "severity": "Severe",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "effective": "2026-12-28T06:31:00-05:00",
+        "onset": "2026-12-28T07:00:00-05:00",
+        "expires": "2026-12-28T14:45:00-05:00",
+        "ends": "2026-12-28T14:00:00-05:00",
+        "headline": "Coastal Flood Warning issued December 28 at 6:31AM EST until December 28 at 2:00PM EST by NWS Wakefield VA",
+        "description": "* WHAT...For the High Surf Advisory, large breaking waves of 6\nto 9 feet in the surf zone. For the Coastal Flood Warning, one\nto two feet of inundation above ground level expected in low-\nlying areas near shorelines and tidal waterways.\n\n* WHERE...In Maryland, Maryland Beaches, including Ocean City. In\nVirginia, Accomack County.\n\n* WHEN...For the High Surf Advisory, until midnight EST tonight.\nFor the Coastal Flood Warning, until 2 PM EST this afternoon.\n\n* IMPACTS...Widespread flooding of vulnerable areas will result\nin an elevated threat of property damage to homes and businesses\nnear the waterfront and shoreline. Water will be 1 to 2 feet\nabove ground level in some areas resulting in a sufficient depth\nto close numerous roads and threaten homes and businesses.\nFlooding will extend inland from the waterfront along tidal\nrivers and bays resulting in some road closures and flooding of\nvehicles.",
+        "instruction": "Take the necessary actions to protect flood-prone property. If\ntravel is required, do not drive around barricades or through\nwater of unknown depth.\n\nInexperienced swimmers should remain out of the water due to\ndangerous surf conditions.",
+        "sender_name": "NWS Wakefield VA"
+      },
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.37f78d79d20da3dda817ad1fdbed3a5f1458bac6.001.1",
+        "event": "Flood Watch",
+        "severity": "Severe",
+        "certainty": "Possible",
+        "urgency": "Future",
+        "effective": "2026-12-28T06:07:00-05:00",
+        "onset": "2026-12-28T06:07:00-05:00",
+        "expires": "2026-12-28T13:00:00-05:00",
+        "ends": "2026-12-28T13:00:00-05:00",
+        "headline": "Flood Watch issued December 28 at 6:07AM EST until December 28 at 1:00PM EST by NWS Wakefield VA",
+        "description": "* WHAT...Flooding caused by excessive rainfall is possible.\n\n* WHERE...Portions of southeast Maryland, including the following\nareas, Dorchester, Inland Worcester, Maryland Beaches, Somerset and\nWicomico, northeast North Carolina, including the following areas,\nBertie, Camden, Chowan, Eastern Currituck, Gates, Hertford,\nNorthampton, Pasquotank, Perquimans and Western Currituck, and\nVirginia, including the following areas, Accomack, Amelia,\nBrunswick, Caroline, Charles City, Chesapeake, Cumberland,\nDinwiddie, Eastern Chesterfield (Including Col. Heights), Eastern\nEssex, Eastern Hanover, Eastern Henrico, Eastern King William,\nEastern King and Queen, Eastern Louisa, Fluvanna, Gloucester,\nGoochland, Greensville, Hampton/Poquoson, Isle of Wight, James\nCity, Lancaster, Lunenburg, Mathews, Mecklenburg, Middlesex, New\nKent, Newport News, Norfolk, Northampton, Northumberland, Nottoway,\nPortsmouth, Powhatan, Prince Edward, Prince George (including\nHopewell and Petersburg), Richmond, Southampton, Suffolk, Surry,\nSussex, Virginia Beach, Western Chesterfield, Western Essex,\nWestern Hanover, Western Henrico (Including the City of Richmond),\nWestern King William, Western King and Queen, Western Louisa,\nWestmoreland and York.\n\n* WHEN...Until 1 PM EST this afternoon.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nCreeks and streams may rise out of their banks. Storm drains and\nditches may become clogged with debris.\n\n* ADDITIONAL DETAILS...\n- A strengthening coastal storm will bring widespread rainfall of 2\nto 3 inches with locally higher amounts up to 4 inches. This\nrainfall along with the already saturated ground may lead to\nscattered flooding of urban and poor drainage areas, as well as\nadditional river flooding.\n- http://www.weather.gov/safety/flood",
+        "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
+        "sender_name": "NWS Wakefield VA"
+      },
       {
         "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.72b2096811dc807485d39d9cec2121bbe46024bc.004.1",
         "event": "Wind Advisory",
@@ -1920,51 +1965,6 @@
         "headline": "Wind Advisory issued December 28 at 2:01AM EST until December 28 at 10:00PM EST by NWS Wakefield VA",
         "description": "* WHAT...North winds 20 to 30 mph with gusts up to 50 mph expected.\n\n* WHERE...Dorchester, Inland Worcester, Maryland Beaches, Somerset,\nand Wicomico Counties.\n\n* WHEN...Until 10 PM EST this evening.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.",
         "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.",
-        "sender_name": "NWS Wakefield VA"
-      },
-      {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.130e692d7ebc789ab9eb62872d4bb7c80dec0f0c.001.2",
-        "event": "Coastal Flood Advisory",
-        "severity": "Minor",
-        "certainty": "Likely",
-        "urgency": "Expected",
-        "effective": "2026-12-28T01:53:00-05:00",
-        "onset": "2026-12-28T07:00:00-05:00",
-        "expires": "2026-12-28T10:00:00-05:00",
-        "ends": "2026-12-28T14:00:00-05:00",
-        "headline": "Coastal Flood Advisory issued December 28 at 1:53AM EST until December 28 at 2:00PM EST by NWS Wakefield VA",
-        "description": "* WHAT...For the High Surf Advisory, large breaking waves of 6\nto 10 feet expected in the surf zone. For the Coastal Flood\nAdvisory, up to one foot of inundation above ground level\nexpected in low-lying areas near shorelines and tidal\nwaterways.\n\n* WHERE...In Maryland, Maryland Beaches. In Virginia, Accomack\nand Northampton Counties.\n\n* WHEN...For the High Surf Advisory, from 6 AM Monday to\nmidnight EST Monday night. For the Coastal Flood Advisory,\nfrom 7 AM to 2 PM EST Monday.\n\n* IMPACTS...Shallow flooding is expected in the most vulnerable\nlocations near the waterfront and shoreline resulting in a low\nthreat of property damage. Expect up to one foot of water\nabove ground level in low lying, vulnerable areas. Some roads\nand low lying property including parking lots, parks and lawns\nnear the waterfront will experience shallow flooding.\nDangerous swimming and surfing conditions and localized beach\nerosion.",
-        "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.\n\nInexperienced swimmers should remain out of the water due to\ndangerous surf conditions.",
-        "sender_name": "NWS Wakefield VA"
-      },
-      {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.130e692d7ebc789ab9eb62872d4bb7c80dec0f0c.001.1",
-        "event": "High Surf Advisory",
-        "severity": "Minor",
-        "certainty": "Likely",
-        "urgency": "Expected",
-        "effective": "2026-12-28T01:53:00-05:00",
-        "onset": "2026-12-28T06:00:00-05:00",
-        "expires": "2026-12-28T10:00:00-05:00",
-        "ends": "2026-12-29T00:00:00-05:00",
-        "headline": "High Surf Advisory issued December 28 at 1:53AM EST until December 29 at 12:00AM EST by NWS Wakefield VA",
-        "description": "* WHAT...For the High Surf Advisory, large breaking waves of 6\nto 10 feet expected in the surf zone. For the Coastal Flood\nAdvisory, up to one foot of inundation above ground level\nexpected in low-lying areas near shorelines and tidal\nwaterways.\n\n* WHERE...In Maryland, Maryland Beaches. In Virginia, Accomack\nand Northampton Counties.\n\n* WHEN...For the High Surf Advisory, from 6 AM Monday to\nmidnight EST Monday night. For the Coastal Flood Advisory,\nfrom 7 AM to 2 PM EST Monday.\n\n* IMPACTS...Shallow flooding is expected in the most vulnerable\nlocations near the waterfront and shoreline resulting in a low\nthreat of property damage. Expect up to one foot of water\nabove ground level in low lying, vulnerable areas. Some roads\nand low lying property including parking lots, parks and lawns\nnear the waterfront will experience shallow flooding.\nDangerous swimming and surfing conditions and localized beach\nerosion.",
-        "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.\n\nInexperienced swimmers should remain out of the water due to\ndangerous surf conditions.",
-        "sender_name": "NWS Wakefield VA"
-      },
-      {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bc413f8528e238f865c6f2ab0fae0f7fd5a22ae9.001.1",
-        "event": "Flood Watch",
-        "severity": "Severe",
-        "certainty": "Possible",
-        "urgency": "Future",
-        "effective": "2026-12-27T21:24:00-05:00",
-        "onset": "2026-12-27T21:24:00-05:00",
-        "expires": "2026-12-28T07:00:00-05:00",
-        "ends": "2026-12-28T13:00:00-05:00",
-        "headline": "Flood Watch issued December 27 at 9:24PM EST until December 28 at 1:00PM EST by NWS Wakefield VA",
-        "description": "* WHAT...Flooding caused by excessive rainfall continues to be\npossible.\n\n* WHERE...Portions of southeast Maryland, including the following\nareas, Dorchester, Inland Worcester, Maryland Beaches, Somerset and\nWicomico, northeast North Carolina, including the following areas,\nBertie, Camden, Chowan, Eastern Currituck, Gates, Hertford,\nNorthampton, Pasquotank, Perquimans and Western Currituck, and\nVirginia, including the following areas, Accomack, Amelia,\nBrunswick, Caroline, Charles City, Chesapeake, Cumberland,\nDinwiddie, Eastern Chesterfield (Including Col. Heights), Eastern\nEssex, Eastern Hanover, Eastern Henrico, Eastern King William,\nEastern King and Queen, Eastern Louisa, Fluvanna, Gloucester,\nGoochland, Greensville, Hampton/Poquoson, Isle of Wight, James\nCity, Lancaster, Lunenburg, Mathews, Mecklenburg, Middlesex, New\nKent, Newport News, Norfolk, Northampton, Northumberland, Nottoway,\nPortsmouth, Powhatan, Prince Edward, Prince George (including\nHopewell and Petersburg), Richmond, Southampton, Suffolk, Surry,\nSussex, Virginia Beach, Western Chesterfield, Western Essex,\nWestern Hanover, Western Henrico (Including the City of Richmond),\nWestern King William, Western King and Queen, Western Louisa,\nWestmoreland and York.\n\n* WHEN...Through Monday afternoon.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nCreeks and streams may rise out of their banks. Storm drains and\nditches may become clogged with debris.\n\n* ADDITIONAL DETAILS...\n- A strengthening coastal storm will bring widespread rainfall of 2\nto 3 inches with locally higher amounts up to 4 inches. This\nrainfall along with the already saturated ground may lead to\nscattered flooding of urban and poor drainage areas, as well as\nadditional river flooding.\n- http://www.weather.gov/safety/flood",
-        "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
         "sender_name": "NWS Wakefield VA"
       },
       {
