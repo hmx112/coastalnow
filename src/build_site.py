@@ -332,6 +332,29 @@ def render_activity_outputs(
     return rendered
 
 
+def normalize_internal_page_links(html: str, relative_path: str, public_root: Path) -> str:
+    """Use canonical directory URLs for existing local HTML targets only."""
+    import posixpath
+    from urllib.parse import urlsplit
+    def replace(match):
+        parts = urlsplit(match.group(2))
+        if parts.scheme or parts.netloc or not parts.path.endswith("index.html"):
+            return match.group(0)
+        if parts.path.startswith("/"):
+            target = posixpath.normpath(parts.path.lstrip("/"))
+        else:
+            target = posixpath.normpath(posixpath.join(posixpath.dirname(relative_path), parts.path))
+        if target.startswith("../") or not (public_root / target).is_file():
+            return match.group(0)
+        canonical = "/" + target.removesuffix("index.html")
+        if parts.query:
+            canonical += "?" + parts.query
+        if parts.fragment:
+            canonical += "#" + parts.fragment
+        return match.group(1) + canonical + match.group(3)
+    return re.sub(r'(<a\b[^>]*?\bhref=["\'])([^"\']+)(["\'])', replace, html, flags=re.IGNORECASE)
+
+
 def main():
     inventory = load_activity_inventory(ROOT)
 
@@ -367,6 +390,12 @@ def main():
         normalized = normalize_brand_logo(normalized)
         output.write_text(normalized, encoding="utf-8")
         print(f"Normalized SEO, branding and Activities {output}")
+
+    for page in ROOT.rglob("*.html"):
+        original = page.read_text(encoding="utf-8")
+        normalized = normalize_internal_page_links(original, page.relative_to(ROOT).as_posix(), ROOT)
+        if normalized != original:
+            page.write_text(normalized, encoding="utf-8")
 
     verified_pages = apply_adsense_account_meta(ROOT)
     print(f"Applied AdSense account verification to {verified_pages} HTML pages")
