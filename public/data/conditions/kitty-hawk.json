@@ -2,22 +2,22 @@
   "schema_version": 1,
   "location": "kitty-hawk",
   "timezone": "America/New_York",
-  "generated_at_utc": "2026-12-27T23:58:34+00:00",
+  "generated_at_utc": "2026-12-28T01:23:59+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-27T23:58:34+00:00"
+      "fetched_at_utc": "2026-12-28T01:23:59+00:00"
     },
     "forecast": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-27T23:58:34+00:00"
+      "fetched_at_utc": "2026-12-28T01:23:59+00:00"
     },
     "marine": {
       "source": "NWS forecastGridData",
       "status": "ok",
-      "fetched_at_utc": "2026-12-27T23:58:34+00:00"
+      "fetched_at_utc": "2026-12-28T01:23:59+00:00"
     },
     "tide": {
       "source": "NOAA/NOS/CO-OPS",
@@ -27,34 +27,10 @@
     "water_temperature": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "unavailable",
-      "fetched_at_utc": "2026-12-27T23:58:34+00:00"
+      "fetched_at_utc": "2026-12-28T01:23:59+00:00"
     }
   },
   "hourly": [
-    {
-      "time": "2026-12-27T18:00:00-05:00",
-      "wind_mph": 14.0,
-      "gust_mph": 21.865,
-      "wind_direction_deg": 90.0,
-      "precip_probability_pct": 20.0,
-      "air_temperature_f": 59.0,
-      "wave_height_ft": 3.0,
-      "wave_period_s": 9.0,
-      "water_temperature_f": null,
-      "condition_text": "Slight Chance Rain Showers"
-    },
-    {
-      "time": "2026-12-27T19:00:00-05:00",
-      "wind_mph": 15.0,
-      "gust_mph": 21.865,
-      "wind_direction_deg": 90.0,
-      "precip_probability_pct": 16.0,
-      "air_temperature_f": 59.0,
-      "wave_height_ft": 3.0,
-      "wave_period_s": 9.0,
-      "water_temperature_f": null,
-      "condition_text": "Slight Chance Rain Showers"
-    },
     {
       "time": "2026-12-27T20:00:00-05:00",
       "wind_mph": 16.0,
@@ -1902,11 +1878,50 @@
       "wave_period_s": null,
       "water_temperature_f": null,
       "condition_text": "Partly Cloudy"
+    },
+    {
+      "time": "2027-01-03T06:00:00-05:00",
+      "wind_mph": 16.0,
+      "gust_mph": 24.166,
+      "wind_direction_deg": 0.0,
+      "precip_probability_pct": 7.0,
+      "air_temperature_f": 42.0,
+      "wave_height_ft": null,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Mostly Sunny"
+    },
+    {
+      "time": "2027-01-03T07:00:00-05:00",
+      "wind_mph": 16.0,
+      "gust_mph": 24.166,
+      "wind_direction_deg": 0.0,
+      "precip_probability_pct": 4.0,
+      "air_temperature_f": 42.0,
+      "wave_height_ft": null,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Mostly Sunny"
     }
   ],
   "alerts": {
     "status": "ok",
     "items": [
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b4f8f8903a8d9bcf185e0d977f1e61368fe20b01.001.1",
+        "event": "Wind Advisory",
+        "severity": "Moderate",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "effective": "2026-12-27T19:40:00-05:00",
+        "onset": "2026-12-28T07:00:00-05:00",
+        "expires": "2026-12-28T03:45:00-05:00",
+        "ends": "2026-12-28T19:00:00-05:00",
+        "headline": "Wind Advisory issued December 27 at 7:40PM EST until December 28 at 7:00PM EST by NWS Newport/Morehead City NC",
+        "description": "* WHAT...West winds 20 to 30 mph with gusts up to 50 mph expected.\n\n* WHERE...East Carteret County, and Hatteras Island, Northern Outer\nBanks, and Ocracoke Island.\n\n* WHEN...From 7 AM to 7 PM EST Monday.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.",
+        "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.\n\nSecure outdoor objects.",
+        "sender_name": "NWS Newport/Morehead City NC"
+      },
       {
         "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0d36a82c74231ca069dc441ecef6eebc2d7c519c.001.1",
         "event": "Coastal Flood Advisory",
@@ -1950,21 +1965,6 @@
         "headline": "Flood Watch issued December 27 at 2:02PM EST until December 28 at 7:00AM EST by NWS Newport/Morehead City NC",
         "description": "* WHAT...Flooding caused by excessive rainfall continues to be\npossible.\n\n* WHERE...All of eastern North Carolina, including the following\nareas, Beaufort, Coastal Onslow, Duplin, East Carteret, Greene,\nHatteras Island, Inland Onslow, Jones, Lenoir, Mainland Dare,\nMainland Hyde, Martin, Northern Craven, Northern Outer Banks,\nOcracoke Island, Pamlico, Pitt, Southern Craven, Tyrrell,\nWashington and West Carteret.\n\n* WHEN...Through Monday morning.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nFlooding may occur in poor drainage and urban areas. Area creeks\nand streams are running high and could flood with more heavy rain.\n\n* ADDITIONAL DETAILS...\n- Rapidly deepening low pressure will usher in periods of moderate\nto heavy rainfall through this afternoon and tonight with storm\ntotals of up to 2 inches. This could result in localized flash\nflooding, especially given saturated soils and elevated stream\nand flow levels from rain that fell on Christmas Eve.\n- http://www.weather.gov/safety/flood",
         "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
-        "sender_name": "NWS Newport/Morehead City NC"
-      },
-      {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.42c0651453f9a3cae8eaa36690c9cd18be6539c7.001.1",
-        "event": "Wind Advisory",
-        "severity": "Moderate",
-        "certainty": "Likely",
-        "urgency": "Expected",
-        "effective": "2026-12-27T00:45:00-05:00",
-        "onset": "2026-12-28T07:00:00-05:00",
-        "expires": "2026-12-27T15:00:00-05:00",
-        "ends": "2026-12-28T19:00:00-05:00",
-        "headline": "Wind Advisory issued December 27 at 12:45AM EST until December 28 at 7:00PM EST by NWS Newport/Morehead City NC",
-        "description": "* WHAT...West winds 20 to 30 mph with gusts up to 45 mph expected.\n\n* WHERE...East Carteret County, and Hatteras Island, Northern Outer\nBanks, and Ocracoke Island.\n\n* WHEN...From 7 AM to 7 PM EST Monday.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.",
-        "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.\n\nSecure outdoor objects.",
         "sender_name": "NWS Newport/Morehead City NC"
       },
       {
