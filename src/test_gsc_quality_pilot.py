@@ -50,11 +50,13 @@ class GscQualityPilotTests(unittest.TestCase):
         self.assertIn("same NOAA source", huntington)
         self.assertIn("8 miles", huntington)
 
-    def test_long_titles_shortened_only_on_two_explicit_pages(self):
+    def test_explicit_pilot_titles_remain_concise(self):
         self.assertLessEqual(len(LOCATIONS["half-moon-bay"]["page_title"]), 60)
         self.assertLessEqual(len(LOCATIONS["fort-lauderdale"]["page_title"]), 60)
         self.assertIn("High & Low Tide Times", LOCATIONS["half-moon-bay"]["page_title"])
-        self.assertIn("High & Low Tide Times", LOCATIONS["fort-lauderdale"]["page_title"])
+        self.assertIn("Tide Chart Today & Tomorrow", LOCATIONS["fort-lauderdale"]["page_title"])
+        self.assertIn("Tide Chart Today & Tomorrow", LOCATIONS["los-angeles"]["page_title"])
+        self.assertLessEqual(len(LOCATIONS["los-angeles"]["page_title"]), 60)
         self.assertEqual(
             LOCATIONS["malibu"]["page_title"],
             "Malibu Tide Times, High & Low Tides Today | CoastalNow",

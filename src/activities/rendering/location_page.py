@@ -6,7 +6,7 @@ from html import escape
 from pathlib import Path
 
 from activities.explanations import summarize_fishing_result
-from activities.rendering.fishing_local_guides import fishing_location_guide_html, fishing_meta_description
+from activities.rendering.fishing_local_guides import fishing_location_guide_html, fishing_meta_description, fishing_page_title
 from activities.registry import enabled_activities_for_location
 from activities.rendering.links import activity_hub_url, activity_location_url, tide_parent_url
 from activities.rendering.surfing_alert_details import build_nws_alert_details
@@ -330,13 +330,13 @@ def render_fishing_location(location: dict, result: dict, snapshot: dict, *, hea
         + f'<a href="{escape(activity_hub_url("fishing"))}"><span>Compare fishing conditions nationwide</span><b>Fishing hub →</b></a>'
     )
     html = _fill(template, {
-        "TITLE": escape(f'{location["name"]} Fishing Conditions Today | CoastalNow'),
+        "TITLE": escape(fishing_page_title(location)),
         "DESCRIPTION": escape(fishing_meta_description(location), quote=True),
         "HEAD_EXTRA": head_extra,
         "LOGO": LOGO,
         "BREADCRUMBS": breadcrumbs,
         "SAFETY_STRIP": _safety_strip(result, snapshot),
-        "H1": escape(f'{location["name"]} Fishing Conditions Today'),
+        "H1": escape(fishing_page_title(location).removesuffix(" | CoastalNow")),
         "SCORE_CARD": _score_card(result.get("today") or {}),
         "TODAY_TOMORROW": _day_cards(result),
         "HOURLY_SECTION": _hourly_section(result),

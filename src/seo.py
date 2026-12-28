@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import json
 import re
-from datetime import datetime
+from datetime import date, datetime, timedelta
 from html import escape
 
 from activities.paths import activity_page_path
@@ -203,6 +203,62 @@ def _today_tide_summary(location: dict, tide_data: dict | None) -> str:
     )
 
 
+CTR_TIDE_SLUGS = {"fort-lauderdale", "los-angeles"}
+CTR_TIDE_ANSWER_PATTERN = re.compile(
+    r"<!-- CTR_TIDE_ANSWER_START -->.*?<!-- CTR_TIDE_ANSWER_END -->", re.DOTALL
+)
+
+
+def _ctr_tide_answer(location: dict, tide_data: dict | None) -> str:
+    """Dated, visible answers from the same verified prediction data as the chart."""
+    if location.get("slug") not in CTR_TIDE_SLUGS or not tide_data:
+        return ""
+    if tide_data.get("mode") != "live" or tide_data.get("source") != "NOAA/NOS/CO-OPS":
+        return ""
+    if str((tide_data.get("station") or {}).get("id")) != str(location.get("station")):
+        return ""
+    if tide_data.get("units") != "feet":
+        return ""
+    try:
+        start = date.fromisoformat(tide_data["range"]["start"])
+        if datetime.fromisoformat(tide_data["generated_at_local"]).date() != start:
+            return ""
+    except (KeyError, ValueError, TypeError):
+        return ""
+    sections = []
+    for offset, day_label in enumerate(("Today", "Tomorrow")):
+        day = start + timedelta(days=offset)
+        events = [
+            event for event in tide_data.get("hilo", [])
+            if str(event.get("t", "")).startswith(day.isoformat() + " ")
+        ]
+        if not events:
+            continue
+        lines = []
+        for code, name in (("H", "High"), ("L", "Low")):
+            times = [
+                f'{_format_tide_time(item["t"])} ({_format_tide_height(item["v"])} ft)'
+                for item in sorted(events, key=lambda item: item["t"])
+                if item.get("type") == code
+            ]
+            text = ", ".join(times) + "." if times else "no prediction available for this date."
+            lines.append(f'<p><strong>{name} tide:</strong> {escape(text)}</p>')
+        display_date = f'{day:%B} {day.day}, {day.year}'
+        sections.append(f'<h3>{day_label} · {display_date}</h3>' + "".join(lines))
+    if not sections:
+        return ""
+    return (
+        '<!-- CTR_TIDE_ANSWER_START -->'
+        '<section class="section local-search-context"><article class="info-card">'
+        f'<h2>What time are high and low tides in {escape(location["name"])}?</h2>'
+        + "".join(sections)
+        + f'<p>NOAA predictions for {escape(location["station_name"])} '
+        f'(station {escape(str(location["station"]))}), {escape(location["time_label"])}. '
+        'Dates refer to the forecast snapshot, not observed water levels.</p>'
+        '</article></section><!-- CTR_TIDE_ANSWER_END -->'
+    )
+
+
 def _search_context_html(location: dict, tide_data: dict | None = None) -> str:
     context = location.get("search_context")
     if not context:
@@ -374,6 +430,15 @@ def _enrich_location_body(html: str, location: dict, tide_data: dict | None = No
         count=1,
         flags=re.IGNORECASE,
     )
+
+    answer = "" if 'class="data-notice error"' in html or 'Technical preview:' in html else _ctr_tide_answer(location, tide_data)
+    if CTR_TIDE_ANSWER_PATTERN.search(html):
+        html = CTR_TIDE_ANSWER_PATTERN.sub(lambda _: answer, html, count=1)
+    elif answer:
+        chart = re.search(r'<section class="section chart-card"(?: id="tide-chart")?>', html)
+        if not chart:
+            raise ValueError(f'Missing chart insertion point: {location["slug"]}')
+        html = html[:chart.start()] + answer + "\n" + html[chart.start():]
 
     weekly_comparison = render_weekly_tide_comparison(tide_data)
     if WEEKLY_TIDE_COMPARE_PATTERN.search(html):

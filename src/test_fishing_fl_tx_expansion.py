@@ -83,7 +83,7 @@ class FishingFloridaTexasExpansionTests(unittest.TestCase):
                 context = loc["search_context"]
                 self.assertGreaterEqual(len(context["paragraphs"]), 3)
                 self.assertTrue(context["meta_description"])
-        self.assertEqual(fishing_location_guide_html(LOCATIONS["malibu"]), "")
+        self.assertEqual(fishing_location_guide_html(LOCATIONS["los-angeles"]), "")
 
     def test_florida_and_texas_directories_have_accurate_regional_links(self):
         fl = STATE_LANDING["florida"]
