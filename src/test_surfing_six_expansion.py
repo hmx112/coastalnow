@@ -50,7 +50,7 @@ class SurfingSixLocationExpansionTests(unittest.TestCase):
                 self.assertGreater(len(g["caution"]), 70)
                 bodies.append(g["summary"])
         self.assertEqual(len(set(bodies)), 6)
-        self.assertEqual(surf_spot_guide_html(LOCATIONS["malibu"]), "")
+        self.assertIn("Regional surf forecast coverage", surf_spot_guide_html(LOCATIONS["malibu"]))
         self.assertEqual(surf_spot_guide_html(LOCATIONS["key-west"]), "")
 
     def test_ocean_city_is_maryland_not_new_jersey_and_discloses_access_rules(self):
