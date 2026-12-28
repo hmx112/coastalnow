@@ -174,7 +174,7 @@ def _format_tide_time(raw: str) -> str:
 
 
 def _format_tide_height(value) -> str:
-    return f"{float(value):.2f}".rstrip("0").rstrip(".")
+    return f"{0.0 if round(float(value), 2) == 0 else float(value):.2f}".rstrip("0").rstrip(".")
 
 
 def _today_tide_summary(location: dict, tide_data: dict | None) -> str:
@@ -203,7 +203,6 @@ def _today_tide_summary(location: dict, tide_data: dict | None) -> str:
     )
 
 
-CTR_TIDE_SLUGS = {"fort-lauderdale", "los-angeles"}
 CTR_TIDE_ANSWER_PATTERN = re.compile(
     r"<!-- CTR_TIDE_ANSWER_START -->.*?<!-- CTR_TIDE_ANSWER_END -->", re.DOTALL
 )
@@ -211,7 +210,7 @@ CTR_TIDE_ANSWER_PATTERN = re.compile(
 
 def _ctr_tide_answer(location: dict, tide_data: dict | None) -> str:
     """Dated, visible answers from the same verified prediction data as the chart."""
-    if location.get("slug") not in CTR_TIDE_SLUGS or not tide_data:
+    if location.get("status") != "Live NOAA" or not tide_data:
         return ""
     if tide_data.get("mode") != "live" or tide_data.get("source") != "NOAA/NOS/CO-OPS":
         return ""
@@ -262,7 +261,23 @@ def _ctr_tide_answer(location: dict, tide_data: dict | None) -> str:
 def _search_context_html(location: dict, tide_data: dict | None = None) -> str:
     context = location.get("search_context")
     if not context:
-        return ""
+        if location.get("status") != "Live NOAA" or not location.get("station"):
+            return ""
+        from locations import coverage_disclosure
+        station = str(location["station"])
+        source = coverage_disclosure(location) or (
+            f'{location["name"]} uses NOAA station {location["station_name"]} ({station}).'
+        )
+        prediction = (
+            "NOAA supplies high and low events; the curve between them is a derived illustration."
+            if location.get("prediction_mode") == "hilo-derived" else
+            "The chart uses NOAA interval predictions in addition to high and low tide events."
+        )
+        context = {
+            "title": f'{location["name"]} tide station and forecast coverage',
+            "paragraphs": [source, prediction,
+                f'Times are shown in {location["time_label"]}; predicted heights use the configured {location.get("datum", "MLLW")} datum, not measured water depth.'],
+        }
     title = escape(context.get("title") or "Local tide context")
     paragraph_values = []
     today_summary = _today_tide_summary(location, tide_data)
