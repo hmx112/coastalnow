@@ -27,9 +27,9 @@ class CtrPilotTests(unittest.TestCase):
                 self.assertIn("not a fish-bite forecast", html)
                 self.assertIn("https://", fishing_location_guide_html(loc))
         control = LOCATIONS["los-angeles"]
-        self.assertEqual(fishing_page_title(control), "Los Angeles Fishing Conditions Today | CoastalNow")
-        self.assertEqual(fishing_location_guide_html(control), "")
-        self.assertIn("Fishing conditions today", fishing_meta_description(control))
+        self.assertEqual(fishing_page_title(control), "Los Angeles Fishing Forecast & Tides Today | CoastalNow")
+        self.assertIn("Official NOAA station predictions", fishing_location_guide_html(control))
+        self.assertIn("today and tomorrow", fishing_meta_description(control))
 
     def render_tide(self, slug, *, live=True):
         loc = LOCATIONS[slug]
@@ -56,7 +56,7 @@ class CtrPilotTests(unittest.TestCase):
             self.assertEqual(normalize_location_html(html, loc, data).count("<!-- CTR_TIDE_ANSWER_START -->"), 1)
             self.assertNotIn("CTR_TIDE_ANSWER_START", normalize_location_html(html, loc, None))
         loc, data, raw = self.render_tide("san-diego")
-        self.assertNotIn("CTR_TIDE_ANSWER_START", normalize_location_html(raw, loc, data))
+        self.assertIn("CTR_TIDE_ANSWER_START", normalize_location_html(raw, loc, data))
 
     def test_preview_and_missing_events(self):
         loc, data, raw = self.render_tide("fort-lauderdale", live=False)
