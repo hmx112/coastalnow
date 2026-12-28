@@ -2,12 +2,12 @@
   "schema_version": 1,
   "location": "ocracoke",
   "timezone": "America/New_York",
-  "generated_at_utc": "2026-12-28T01:24:14+00:00",
+  "generated_at_utc": "2026-12-28T03:13:42+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-28T01:24:14+00:00"
+      "fetched_at_utc": "2026-12-28T03:13:42+00:00"
     },
     "forecast": {
       "source": "NWS",
@@ -1908,6 +1908,21 @@
     "status": "ok",
     "items": [
       {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.69ff532a085bff5ed9bd7a77eda2a8fdab6eea7d.001.1",
+        "event": "Special Marine Warning",
+        "severity": "Severe",
+        "certainty": "Likely",
+        "urgency": "Immediate",
+        "effective": "2026-12-27T22:07:00-05:00",
+        "onset": "2026-12-27T22:07:00-05:00",
+        "expires": "2026-12-27T22:45:00-05:00",
+        "ends": "2026-12-27T22:45:00-05:00",
+        "headline": "Special Marine Warning issued December 27 at 10:07PM EST until December 27 at 10:45PM EST by NWS Newport/Morehead City NC",
+        "description": "SMWMHX\n\nThe National Weather Service in Newport has issued a\n\n* Special Marine Warning for...\nNeuse and Bay Rivers...\nPamlico Sound...\nS of Cape Hatteras NC to Ocracoke Inlet NC out to 20 NM...\nS of Cape Lookout NC to Surf City NC out to 20 NM...\nS of Ocracoke Inlet NC to Cape Lookout NC out to 20 NM...\n\n* Until 1045 PM EST.\n\n* At 1007 PM EST, severe thunderstorms capable of producing\nwaterspouts were located along a line extending from 7 nm southeast\nof Ar275 to near Ar285, moving northwest at 40 knots.\n\nHAZARD...Waterspouts and wind gusts to nearly 50 knots.\n\nSOURCE...Radar.\n\nIMPACT...Waterspouts can easily overturn boats and create locally\nhazardous seas. Small craft could be damaged in briefly\nhigher winds and suddenly higher waves.\n\n* Locations impacted include...\nThe Mouth Of The Neuse River, Salter Path, The Vicinity Of Adams\nCreek, Ocracoke Inlet, Ar342, Ar320, Ar345, Cape Lookout Bight, The\nVicinity Of Atlantic, Ar250, Ar330, Ar275, The Vicinity Of South\nRiver, The Morehead City-Atlantic Beach Bridge, The Vicinity Of\nDavis, Cedar Island, Atlantic Beach, The Center Of Bogue Sound, The\nVicinity Of Clubfoot Creek, and Drum Inlet.",
+        "instruction": "Move to safe harbor immediately as gusty winds and high waves are\nexpected.\n\nThunderstorms can produce sudden waterspouts. Waterspouts can easily\noverturn boats and create locally hazardous seas. Seek safe harbor\nimmediately.",
+        "sender_name": "NWS Newport/Morehead City NC"
+      },
+      {
         "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b4f8f8903a8d9bcf185e0d977f1e61368fe20b01.001.1",
         "event": "Wind Advisory",
         "severity": "Moderate",
@@ -2612,5 +2627,5 @@
       "grid_y": 78
     }
   },
-  "refresh_state": "live"
+  "refresh_state": "alerts-only"
 }
