@@ -121,16 +121,26 @@ CTR_FISHING_GUIDES = {
 
 
 def fishing_page_title(location: dict) -> str:
-    if location.get("slug") in CTR_FISHING_GUIDES:
-        return f'{location["name"]} Fishing Forecast & Tides Today | CoastalNow'
-    return f'{location["name"]} Fishing Conditions Today | CoastalNow'
+    return f'{location["name"]} Fishing Forecast & Tides Today | CoastalNow'
 
 
 def fishing_location_guide_html(location: dict) -> str:
     """Return attributable local utility for selected Fishing pages."""
     guide = CTR_FISHING_GUIDES.get(location.get("slug")) or NEW_FISHING_GUIDES.get(location.get("slug"))
     if guide is None:
-        return ""
+        if not location.get("station") or not location.get("station_name"):
+            return ""
+        from locations import coverage_disclosure
+        source = coverage_disclosure(location) or f'NOAA tide predictions use {location["station_name"]}.'
+        station_url = f'https://tidesandcurrents.noaa.gov/noaatidepredictions.html?id={location["station"]}'
+        return (
+            '<section class="section activity-panel fishing-station-guide">'
+            f'<h2>Fishing tide coverage for {escape(location["name"])}</h2>'
+            f'<p>{escape(source)}</p>'
+            '<p>Compare tide movement with the local wind, waves and official alerts shown above. '
+            'The score is not a fish-bite forecast or a safety guarantee. Verify access and local fishing rules separately.</p>'
+            f'<p><a href="{escape(station_url, quote=True)}" rel="noopener noreferrer">Official NOAA station predictions</a></p></section>'
+        )
     return (
         '<section class="section activity-panel fishing-local-guide" aria-label="Local fishing context">'
         '<div class="section-head"><div><p class="eyebrow">LOCAL FISHING CONTEXT</p>'
@@ -150,18 +160,10 @@ def fishing_location_guide_html(location: dict) -> str:
 
 
 def fishing_meta_description(location: dict) -> str:
-    if location.get("slug") in CTR_FISHING_GUIDES:
-        return (
-            f'{location["name"]}, {location["state"]} fishing forecast for today and tomorrow: '
-            'compare tide times, wind, waves, planning scores and local access information.'
-        )
-    guide = NEW_FISHING_GUIDES.get(location.get("slug"))
-    if not guide:
-        return (
-            f'Fishing conditions today for {location["name"]}, {location["state"]}, '
-            'including tide, wind, waves, best fishing time and safety context.'
-        )
+    local = ", local access information" if (
+        location.get("slug") in CTR_FISHING_GUIDES or location.get("slug") in NEW_FISHING_GUIDES
+    ) else ""
     return (
-        f'{location["name"]}, {location["state"]} fishing conditions, NOAA tide '
-        f'predictions, NWS wind/wave alerts and local access context.'
+        f'{location["name"]}, {location["state"]} fishing forecast for today and tomorrow: '
+        f'NOAA tide times, wind, waves, planning scores{local} and marine alerts.'
     )
