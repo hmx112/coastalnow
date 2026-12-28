@@ -124,10 +124,10 @@ class AdsenseSeoReadinessTests(unittest.TestCase):
         pages = build_directory_pages()
         for relative, html in pages.items():
             with self.subTest(page=relative):
-                self.assertIn("methodology/index.html", html)
-                self.assertIn("about/index.html", html)
-                self.assertIn("privacy/index.html", html)
-                self.assertIn("contact/index.html", html)
+                self.assertIn('href="/methodology/"', html)
+                self.assertIn('href="/about/"', html)
+                self.assertIn('href="/privacy/"', html)
+                self.assertIn('href="/contact/"', html)
 
     def test_tide_and_activity_footers_expose_methodology(self):
         tide_html = self._read(LOCATIONS["oceanside"]["page_path"])
