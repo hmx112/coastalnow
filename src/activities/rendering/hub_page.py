@@ -163,8 +163,8 @@ def render_fishing_hub(
         f'<span class="{"active" if day_key == "tomorrow" else ""}">Tomorrow</span></div>'
     )
     return _fill(template, {
-        "TITLE": "Best Fishing Conditions in the U.S. Today | CoastalNow",
-        "DESCRIPTION": "Compare shore, pier and nearshore fishing conditions across U.S. CoastalNow locations using tide, wind, waves, weather and safety context.",
+        "TITLE": "U.S. Fishing Forecasts Today & Tomorrow | CoastalNow",
+        "DESCRIPTION": "Compare U.S. shore and pier fishing forecasts for today and tomorrow: tide times, wind, waves, planning scores and marine alerts.",
         "HEAD_EXTRA": head_extra,
         "LOGO": LOGO,
         "RANKED_COUNT": str(len(ranked)),
