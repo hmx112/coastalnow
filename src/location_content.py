@@ -108,8 +108,8 @@ LOCATION_SEARCH_CONTEXT = {
             "For beach or shore-fishing plans, read the next high or low tide first, then check the seven-day sequence for a later window. These are astronomical predictions for the NOAA reference site; wind, waves and current conditions must be considered separately and may change the actual water level.",
             "The daily high-to-low differences on this page compare predicted heights within each date at that station. They do not indicate surf safety, rip-current risk or whether an inlet is suitable for boating.",
         ],
-        "page_title": "Fort Lauderdale High & Low Tide Times | CoastalNow",
-        "meta_description": "Fort Lauderdale high and low tide times, 7-day NOAA chart, and Anglin Fishing Pier station details for local coastal planning.",
+        "page_title": "Fort Lauderdale Tide Chart Today & Tomorrow | CoastalNow",
+        "meta_description": "Fort Lauderdale high and low tide times for today and tomorrow, 7-day tide chart, and NOAA Anglin Fishing Pier predictions in local time.",
         "related_links": [
             {"label": "Pompano Beach tides", "href": "/tides/florida/pompano-beach/"},
             {"label": "Miami Beach tides", "href": "/tides/florida/miami-beach/"},
@@ -135,7 +135,8 @@ LOCATION_SEARCH_CONTEXT = {
             "To compare a morning coastal outing with an afternoon one, read the ordered high/low events in the current day's chart, then check the next few days: tide times move rather than staying fixed at the same hour every day.",
             "For the adjacent Santa Monica and Long Beach coastlines, compare their Tide pages and NOAA station labels rather than assuming the Los Angeles station prediction is exact for those locations.",
         ],
-        "meta_description": "Los Angeles tide times today, high and low tides, 7-day tide chart, and NOAA station 9410660 source details.",
+        "page_title": "Los Angeles Tide Chart Today & Tomorrow | CoastalNow",
+        "meta_description": "Los Angeles high and low tide times for today and tomorrow, 7-day tide chart and NOAA station 9410660 predictions in Pacific time.",
         "related_links": [
             {"label": "Santa Monica tides", "href": "/tides/california/santa-monica/"},
             {"label": "Long Beach tides", "href": "/tides/california/long-beach/"},

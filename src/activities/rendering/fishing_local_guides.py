@@ -80,9 +80,55 @@ NEW_FISHING_GUIDES = {
 }
 
 
+# December 2026 CTR pilot: only these five fishing child pages change.
+CTR_FISHING_GUIDES = {
+    "seal-beach": {
+        "place": "Seal Beach Pier and city beach",
+        "summary": "The city identifies the pier as a fishing and walking destination. The tide forecast here uses Long Beach Fire Boat Pier NOAA station 9410678, not a gauge at Seal Beach Pier. Compare predicted tide turning points with the wind and wave forecast for the intended outing.",
+        "caution": "Check city pier notices, posted restrictions and lifeguard guidance. Conditions on the deck and in the beach surf can differ.",
+        "source": "City of Seal Beach – Main Street Specific Plan",
+        "url": "https://www.sealbeachca.gov/Portals/0/Main%20Street%20Specific%20Plan_HE%20Update%20.pdf?ver=2025-10-02-102351-823",
+    },
+    "malibu": {
+        "place": "Malibu Pier at Malibu Lagoon State Beach",
+        "summary": "California State Parks lists fishing among the pier activities. CoastalNow uses Santa Monica NOAA station 9410840 for Malibu, so the predictions are reference-station heights rather than conditions measured at Malibu Pier.",
+        "caution": "Parts of the pier have been subject to repair closures. Check the State Parks closure update and use only designated open areas; a favorable score cannot establish pier access or safe surf conditions.",
+        "source": "California State Parks – Malibu Pier closure updates",
+        "url": "https://www.parks.ca.gov/?page_id=31818",
+    },
+    "pompano-beach": {
+        "place": "Fisher Family Pier",
+        "summary": "The city provides fishing access information for Fisher Family Pier on the Atlantic waterfront. CoastalNow uses Hillsboro Inlet, Inside NOAA station 8722861. Inlet predictions can differ from the open-ocean pier and do not describe current speed.",
+        "caution": "Consult the city's pier information for opening times, fishing fees and restrictions; wind and waves may change conditions independently of predicted tides.",
+        "source": "Pompano Beach Parks – Pier Information",
+        "url": "https://parks.pompanobeachfl.gov/fisher-family-pier/pier-information",
+    },
+    "oceanside": {
+        "place": "Oceanside Pier",
+        "summary": "The city identifies Oceanside Pier as a fishing destination. The tide forecast uses La Jolla NOAA station 9410230, about 24 miles away, as regional reference coverage rather than an Oceanside pier measurement.",
+        "caution": "Pier access may change during repairs and weather events. Consult current city information and compare local wind and wave conditions separately from the reference-station tides.",
+        "source": "City of Oceanside – Oceanside Pier",
+        "url": "https://www.ci.oceanside.ca.us/government/public-works/beaches-pier/pier",
+    },
+    "holden-beach": {
+        "place": "Holden Beach oceanfront and public beach access",
+        "summary": "The town identifies marked public beach access points and provides guidance for coastal fishing. CoastalNow uses Bowen Point, Shallotte Inlet NOAA station 8659665; inlet water levels are not necessarily the same as those along the ocean beach or Intracoastal Waterway.",
+        "caution": "Verify public access, fishing rules and any pier closures with the town. The page does not measure inlet current speed or guarantee access at low tide.",
+        "source": "Town of Holden Beach – Renters’ Information",
+        "url": "https://hbtownhall.com/renters-information",
+    },
+}
+
+
+def fishing_page_title(location: dict) -> str:
+    if location.get("slug") in CTR_FISHING_GUIDES:
+        return f'{location["name"]} Fishing Forecast & Tides Today | CoastalNow'
+    return f'{location["name"]} Fishing Conditions Today | CoastalNow'
+
+
 def fishing_location_guide_html(location: dict) -> str:
-    """Return attributable local utility on new Fishing pages only."""
-    guide = NEW_FISHING_GUIDES.get(location.get("slug"))
+    """Return attributable local utility for selected Fishing pages."""
+    guide = CTR_FISHING_GUIDES.get(location.get("slug")) or NEW_FISHING_GUIDES.get(location.get("slug"))
     if guide is None:
         return ""
     return (
@@ -104,6 +150,11 @@ def fishing_location_guide_html(location: dict) -> str:
 
 
 def fishing_meta_description(location: dict) -> str:
+    if location.get("slug") in CTR_FISHING_GUIDES:
+        return (
+            f'{location["name"]}, {location["state"]} fishing forecast for today and tomorrow: '
+            'compare tide times, wind, waves, planning scores and local access information.'
+        )
     guide = NEW_FISHING_GUIDES.get(location.get("slug"))
     if not guide:
         return (
