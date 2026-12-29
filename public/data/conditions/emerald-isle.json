@@ -2,71 +2,35 @@
   "schema_version": 1,
   "location": "emerald-isle",
   "timezone": "America/New_York",
-  "generated_at_utc": "2026-12-29T11:13:32+00:00",
+  "generated_at_utc": "2026-12-29T13:40:18+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-29T11:13:32+00:00"
+      "fetched_at_utc": "2026-12-29T13:40:18+00:00"
     },
     "forecast": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-29T11:13:32+00:00"
+      "fetched_at_utc": "2026-12-29T13:40:18+00:00"
     },
     "marine": {
       "source": "NWS forecastGridData",
       "status": "ok",
-      "fetched_at_utc": "2026-12-29T11:13:32+00:00"
+      "fetched_at_utc": "2026-12-29T13:40:18+00:00"
     },
     "tide": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-29T11:12:48+00:00"
+      "fetched_at_utc": "2026-12-29T13:38:34+00:00"
     },
     "water_temperature": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "unavailable",
-      "fetched_at_utc": "2026-12-29T11:13:32+00:00"
+      "fetched_at_utc": "2026-12-29T13:40:18+00:00"
     }
   },
   "hourly": [
-    {
-      "time": "2026-12-29T05:00:00-05:00",
-      "wind_mph": 7.0,
-      "gust_mph": 10.357,
-      "wind_direction_deg": 270.0,
-      "precip_probability_pct": 0.0,
-      "air_temperature_f": 41.0,
-      "wave_height_ft": 2.0,
-      "wave_period_s": 9.0,
-      "water_temperature_f": null,
-      "condition_text": "Clear"
-    },
-    {
-      "time": "2026-12-29T06:00:00-05:00",
-      "wind_mph": 7.0,
-      "gust_mph": 9.206,
-      "wind_direction_deg": 270.0,
-      "precip_probability_pct": 0.0,
-      "air_temperature_f": 40.0,
-      "wave_height_ft": 2.0,
-      "wave_period_s": 9.0,
-      "water_temperature_f": null,
-      "condition_text": "Sunny"
-    },
-    {
-      "time": "2026-12-29T07:00:00-05:00",
-      "wind_mph": 7.0,
-      "gust_mph": 9.206,
-      "wind_direction_deg": 270.0,
-      "precip_probability_pct": 0.0,
-      "air_temperature_f": 41.0,
-      "wave_height_ft": 2.0,
-      "wave_period_s": 9.0,
-      "water_temperature_f": null,
-      "condition_text": "Sunny"
-    },
     {
       "time": "2026-12-29T08:00:00-05:00",
       "wind_mph": 6.0,
@@ -1902,23 +1866,59 @@
       "wave_period_s": null,
       "water_temperature_f": null,
       "condition_text": "Mostly Sunny"
+    },
+    {
+      "time": "2027-01-04T17:00:00-05:00",
+      "wind_mph": 12.0,
+      "gust_mph": 17.262,
+      "wind_direction_deg": 0.0,
+      "precip_probability_pct": 8.0,
+      "air_temperature_f": 53.0,
+      "wave_height_ft": 3.0,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Mostly Sunny"
+    },
+    {
+      "time": "2027-01-04T18:00:00-05:00",
+      "wind_mph": 10.0,
+      "gust_mph": 16.111,
+      "wind_direction_deg": 0.0,
+      "precip_probability_pct": 8.0,
+      "air_temperature_f": 52.0,
+      "wave_height_ft": 3.0,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Partly Cloudy"
+    },
+    {
+      "time": "2027-01-04T19:00:00-05:00",
+      "wind_mph": 10.0,
+      "gust_mph": 16.111,
+      "wind_direction_deg": 0.0,
+      "precip_probability_pct": 20.0,
+      "air_temperature_f": 51.0,
+      "wave_height_ft": 3.0,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Slight Chance Rain Showers"
     }
   ],
   "alerts": {
     "status": "ok",
     "items": [
       {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e5f55426e5bbc2251617fd02bdfe660e56bf4e0f.003.1",
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f4e09cbe3a562bf56fbeace070ee5966a6410655.002.1",
         "event": "Small Craft Advisory",
         "severity": "Minor",
         "certainty": "Likely",
         "urgency": "Expected",
-        "effective": "2026-12-29T04:09:00-05:00",
+        "effective": "2026-12-29T06:26:00-05:00",
         "onset": "2026-12-29T16:00:00-05:00",
-        "expires": "2026-12-29T16:15:00-05:00",
-        "ends": "2026-12-30T10:00:00-05:00",
-        "headline": "Small Craft Advisory issued December 29 at 4:09AM EST until December 30 at 10:00AM EST by NWS Newport/Morehead City NC",
-        "description": "* WHAT...West winds 15 to 25 kt with gusts up to 30 kt and seas\n4 to 6 ft expected.\n\n* WHERE...The coastal waters from Ocracoke Inlet to Surf City.\n\n* WHEN...From 4 PM this afternoon to 10 AM EST Wednesday.\n\n* IMPACTS...Conditions will be hazardous to small craft.",
+        "expires": "2026-12-29T18:30:00-05:00",
+        "ends": "2026-12-30T13:00:00-05:00",
+        "headline": "Small Craft Advisory issued December 29 at 6:26AM EST until December 30 at 1:00PM EST by NWS Newport/Morehead City NC",
+        "description": "* WHAT...West winds 15 to 25 kt with gusts up to 30 kt and seas\n4 to 6 ft expected.\n\n* WHERE...The coastal waters from Ocracoke Inlet to Surf City.\n\n* WHEN...From 4 PM this afternoon to 1 PM EST Wednesday.\n\n* IMPACTS...Conditions will be hazardous to small craft.",
         "instruction": "Inexperienced mariners, especially those operating smaller\nvessels, should avoid navigating in hazardous conditions.",
         "sender_name": "NWS Newport/Morehead City NC"
       }
@@ -1956,8 +1956,8 @@
       "start": "2026-12-29",
       "end": "2027-01-04"
     },
-    "generated_at_utc": "2026-12-29T11:12:48+00:00",
-    "generated_at_local": "2026-12-29T06:12:48-05:00",
+    "generated_at_utc": "2026-12-29T13:38:34+00:00",
+    "generated_at_local": "2026-12-29T08:38:32-05:00",
     "hilo": [
       {
         "t": "2026-12-28 04:25",
