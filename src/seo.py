@@ -117,6 +117,7 @@ def activity_hub_seo_tags(activity_slug: str, activity_label: str | None = None)
 def build_sitemap(
     locations: dict[str, dict],
     activity_inventory: dict[str, dict[str, dict]] | None = None,
+    *, extra_paths=(),
 ) -> str:
     urls = {
         canonical_url(""),
@@ -143,6 +144,7 @@ def build_sitemap(
                 ):
                     urls.add(canonical_url(activity_page_path(location, activity_slug)))
 
+    urls.update(canonical_url(path) for path in extra_paths)
     rows = "\n".join(f"  <url><loc>{escape(url)}</loc></url>" for url in sorted(urls))
     return (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
