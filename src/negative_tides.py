@@ -89,12 +89,12 @@ def render_calendars(root, locations):
         <label for="threshold">Maximum height</label> <select id="threshold"><option value="0">Below 0 ft</option><option value="-0.5">−0.5 ft or lower</option><option value="-1">−1 ft or lower</option></select>
         <label><input type="checkbox" id="weekend"> Weekends only</label>
         <label><input type="checkbox" id="daylight"> Daylight only</label>
-        <p>Daylight is estimated at the representative local shore point using solar geometry and local time. It describes the low-tide instant, not a safe access window or park opening hours.</p>
+        <p>Daylight is estimated at the representative local shore point using solar geometry and local time (approximate, not observed sunrise or sunset). It describes the low-tide instant, not a safe access window or park opening hours.</p>
         <p id="count" role="status"></p><div style="overflow-x:auto"><table style="width:100%;text-align:left"><thead><tr><th>Date</th><th>Local time</th><th>Predicted height</th><th>Daylight / sunrise–sunset</th></tr></thead><tbody id="events">{"".join(rows)}</tbody></table></div>
         <p id="empty" {"hidden" if events else ""}>No matching negative tides in this forecast window.</p></article>
         <p>These are astronomical predictions, not observed levels. Wind, waves and weather can change actual conditions. Negative tides do not guarantee safe access, exposed tide pools or successful shelling. Check local rules and official alerts.</p>
         <p>Source: <a href="https://tidesandcurrents.noaa.gov/noaatidepredictions.html?id={escape(loc["station"])}">NOAA tide predictions</a>. Forecast retrieved {escape(data["fetched_at"])}.</p></section>
-        <script src="/assets/negative-tides.js" defer></script>'''
+        <script src="/assets/negative-tides.js?v=20261229-daylight" defer></script>'''
         pages[path] = _shell(f'{loc["name"]} Minus Tide Calendar – Negative Low Tides | CoastalNow',
             f'Find upcoming minus tides in {loc["name"]}, {loc["state"]}. Filter NOAA predicted negative low tides by height, daylight and weekends.',
             "/", body, path, [("Home",""),("Negative tides",HUB),(loc["name"],path)])
@@ -102,6 +102,6 @@ def render_calendars(root, locations):
     if cards:
         pages[HUB] = _shell("U.S. Minus Tide Calendar – Negative Low Tides | CoastalNow",
             "Find upcoming negative low tides by coastal location, height, daylight and weekend using NOAA predictions.", "/",
-            '<section class="section"><h1>Negative &amp; Minus Tide Calendar</h1><p>Find predicted low tides below zero feet relative to NOAA MLLW. Select a location to compare dates and times. Predictions are not safety guarantees.</p><div class="directory-grid">'+"".join(cards)+"</div></section>",
+            '<section class="section"><h1>Negative &amp; Minus Tide Calendar</h1><p>Find predicted low tides below zero feet relative to NOAA MLLW. Select a location to compare dates and times and filter by daylight, height or weekend. Predictions are not safety guarantees.</p><div class="directory-grid">'+"".join(cards)+"</div></section>",
             HUB,[("Home",""),("Negative tides",HUB)])
     return pages
