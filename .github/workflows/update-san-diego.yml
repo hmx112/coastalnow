@@ -72,6 +72,7 @@ jobs:
           python src/test_generate_tides.py
           python src/test_full_seo_rollout.py
           python src/test_negative_tides.py
+          python src/test_tide_pools.py
           python src/test_noaa_retry.py
           python src/test_tide_forecast_chronology.py
           python src/test_directory_generation.py
@@ -110,6 +111,7 @@ jobs:
           # Include changes to other tracked static pages (e.g. root 404.html).
           # -u stages tracked modifications only, not unrelated new files.
           if [ -d public/negative-tides ]; then git add public/negative-tides; fi
+          if [ -d public/tide-pools ]; then git add public/tide-pools; fi
           git add -u public
           if ! git diff --cached --quiet; then
             git commit -m "Update live NOAA tide data"
