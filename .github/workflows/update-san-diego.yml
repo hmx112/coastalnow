@@ -53,6 +53,13 @@ jobs:
           echo "exit_code=$code" >> "$GITHUB_OUTPUT"
           exit 0
 
+      - name: Refresh long-range NOAA calendar cache when due
+        id: calendar-refresh
+        run: |
+          code=0
+          python src/tide_calendar.py || code=$?
+          echo "exit_code=$code" >> "$GITHUB_OUTPUT"
+
       - name: Generate current Activity data for Tide links
         run: python src/generate_activities.py
 
@@ -64,6 +71,7 @@ jobs:
           python src/test_location_promotion.py
           python src/test_generate_tides.py
           python src/test_full_seo_rollout.py
+          python src/test_negative_tides.py
           python src/test_noaa_retry.py
           python src/test_tide_forecast_chronology.py
           python src/test_directory_generation.py
@@ -101,6 +109,7 @@ jobs:
           git add public/data public/tides public/fishing public/surfing public/methodology public/about public/privacy public/contact public/ads.txt public/index.html public/sitemap.xml public/robots.txt
           # Include changes to other tracked static pages (e.g. root 404.html).
           # -u stages tracked modifications only, not unrelated new files.
+          if [ -d public/negative-tides ]; then git add public/negative-tides; fi
           git add -u public
           if ! git diff --cached --quiet; then
             git commit -m "Update live NOAA tide data"
@@ -108,6 +117,12 @@ jobs:
             git rebase origin/main
             git push
           fi
+
+      - name: Report calendar refresh failures
+        if: steps.calendar-refresh.outputs.exit_code != '0'
+        run: |
+          echo "One or more calendar stations could not refresh; valid caches retained."
+          exit 1
 
       - name: Report NOAA refresh failures
         if: steps.tide-refresh.outputs.exit_code != '0'
