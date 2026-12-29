@@ -38,6 +38,47 @@ def daylight_details(stamp, loc):
 
 
 
+
+# Official reference pages reviewed 2026-12-29. These are not live closure feeds.
+STATE_RULES = {
+    "CA": [("California marine protected areas", "https://wildlife.ca.gov/Conservation/Marine/MPAs", "Collection rules depend on the protected area's boundaries and designation. State marine reserves generally prohibit taking marine resources.")],
+    "FL": [("Florida FWC shell collecting rules", "https://myfwc.com/fishing/saltwater/recreational/sea-shells/", "Collecting shells occupied by live animals generally requires a saltwater fishing license and may be prohibited locally."), ("Florida FDACS harvest status", "https://www.fdacs.gov/Agriculture-Industry/Aquaculture/Shellfish-Harvesting-Area-Classification/Shellfish-Harvesting-Area-Information", "Check whether the exact shellfish harvesting area is approved and currently open.")],
+    "OR": [("Oregon shellfish regulations", "https://myodfw.com/articles/oregon-shellfish-regulations", "Shellfish harvesting requires a license for ages 12 and older; protected areas have additional restrictions."), ("Oregon current marine report", "https://myodfw.com/recreation-report/crabbing-clamming-report/marine-zone", "Check current biotoxin closures before harvesting; shellfish safety hotline: 1-800-448-2474.")],
+    "NC": [("North Carolina shellfish sanitation", "https://www.deq.nc.gov/about/divisions/marine-fisheries/shellfish-sanitation-and-recreational-water-quality", "Consult current temporary and permanent harvest closures for the exact waters.")],
+    "SC": [("South Carolina recreational shellfish maps", "https://www.dnr.sc.gov/marine/shellfish/shellfishmaps.html", "Harvest seasons and approved public grounds apply; storms and pollution can trigger temporary closures.")],
+    "TX": [("Texas recreational oyster regulations", "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/shellfish-regulations/oyster-regulations", "Oyster harvest is subject to season, time, size, possession and approved-water restrictions. Check current closures.")],
+    "VA": [("Virginia shellfish closures", "https://www.vdh.virginia.gov/environmental-health/shellfish-safety/shellfish-closures/", "Check local health closures before harvesting.")],
+    "ME": [("Maine shellfish closure notices", "https://www.maine.gov/dmr/fisheries/shellfish/closures", "Review current legal notices, species restrictions and municipal rules.")],
+    "NJ": [("New Jersey shellfish water classification", "https://dep.nj.gov/aquaculture/shellfish-growing-water-classification/", "Check water classifications and temporary suspensions before harvesting.")],
+    "MD": [("Maryland shellfish advisory and maps", "https://mde.maryland.gov/programs/marylander/fishandshellfish/pages/shellfishadvisory.aspx", "Check current harvest closures and approved waters."), ("Maryland hard-shell clam regulations", "https://regs.maryland.gov/us/md/exec/comar/08.02.07/index.full.html", "Species-specific size, gear, catch and area restrictions apply.")],
+}
+
+LOCAL_RULES = {
+    "san-diego": [("Cabrillo National Monument visitor rules", "https://www.nps.gov/thingstodo/visit-the-cabrillo-tidepools.htm", "At Cabrillo specifically, tidepool access normally runs from 9 AM to 4:30 PM; seasonal exceptions and group reservation rules apply."), ("Cabrillo resource protection", "https://www.nps.gov/places/tidepools-rocky-intertidal.htm", "At Cabrillo, leave rocks, shells and animals in place. Pets are not allowed in the tidepools.")],
+    "sanibel-island": [("Lee County live shell restrictions", "https://myfwc.com/fishing/saltwater/recreational/sea-shells/", "Lee County prohibits collecting or possessing most shells occupied by living organisms; specified species exceptions have separate rules.")],
+    "fort-myers-beach": [("Lee County live shell restrictions", "https://myfwc.com/fishing/saltwater/recreational/sea-shells/", "Lee County prohibits collecting or possessing most shells occupied by living organisms; specified species exceptions have separate rules.")],
+}
+
+def visit_guidance(loc=None):
+    loc = loc or {}
+    rules = STATE_RULES.get(loc.get("state_code"), []) + LOCAL_RULES.get(loc.get("slug"), [])
+    items = "".join(f'<li><strong><a style="text-decoration:underline" href="{escape(url, quote=True)}">{escape(label)}</a></strong> — {escape(note)}</li>' for label, url, note in rules)
+    local = f'<h3>Official regional rules and closure checks</h3><ul>{items}</ul>' if items else ""
+    return (
+        '<section class="section"><article class="info-card" aria-labelledby="visit-guidance">'
+        '<h2 id="visit-guidance">Before you go: safety and access</h2>'
+        '<p><strong>What is a minus tide?</strong> A predicted low tide below zero feet relative to mean lower low water (MLLW). It is not negative water depth or permission to enter an exposed area.</p>'
+        '<ul><li>Check official weather, wave and coastal hazard alerts before leaving. Keep away from incoming waves and slippery rocks; leave a clear return route before the tide rises.</li>'
+        '<li>Daylight does not establish park opening hours, legal harvest times or safe access. Follow signs, closures and ranger instructions.</li>'
+        '<li>Observe wildlife without disturbing it. Empty-shell collecting and harvesting living shellfish are different activities with different rules. Check licenses, protected areas, species limits and local permissions.</li>'
+        '<li>For food harvesting, confirm the exact area and species are currently open under official health notices. A tide prediction cannot establish food safety.</li></ul>'
+        '<p><a style="text-decoration:underline" href="https://www.weather.gov/safety/sneaker-waves">NWS coastal wave safety</a> · <a style="text-decoration:underline" href="https://www.weather.gov/">Current weather alerts</a></p>'
+        + local +
+        '<p><small>Official rule references reviewed December 29, 2026. Closure status and access hours are not monitored live here; verify directly before each visit. These examples are not a complete legal guide.</small></p>'
+        '</article></section>'
+    )
+
+
 def page_path(loc):
     return loc["page_path"].removesuffix("index.html") + "negative-tides/index.html"
 
@@ -94,7 +135,7 @@ def render_calendars(root, locations):
         <p id="empty" {"hidden" if events else ""}>No matching negative tides in this forecast window.</p></article>
         <p>These are astronomical predictions, not observed levels. Wind, waves and weather can change actual conditions. Negative tides do not guarantee safe access, exposed tide pools or successful shelling. Check local rules and official alerts.</p>
         <p>Source: <a href="https://tidesandcurrents.noaa.gov/noaatidepredictions.html?id={escape(loc["station"])}">NOAA tide predictions</a>. Forecast retrieved {escape(data["fetched_at"])}.</p></section>
-        <script src="/assets/negative-tides.js?v=20261229-daylight" defer></script>'''
+        {visit_guidance(loc)}<script src="/assets/negative-tides.js?v=20261229-daylight" defer></script>'''
         pages[path] = _shell(f'{loc["name"]} Minus Tide Calendar – Negative Low Tides | CoastalNow',
             f'Find upcoming minus tides in {loc["name"]}, {loc["state"]}. Filter NOAA predicted negative low tides by height, daylight and weekends.',
             "/", body, path, [("Home",""),("Negative tides",HUB),(loc["name"],path)])
@@ -102,6 +143,6 @@ def render_calendars(root, locations):
     if cards:
         pages[HUB] = _shell("U.S. Minus Tide Calendar – Negative Low Tides | CoastalNow",
             "Find upcoming negative low tides by coastal location, height, daylight and weekend using NOAA predictions.", "/",
-            '<section class="section"><h1>Negative &amp; Minus Tide Calendar</h1><p>Find predicted low tides below zero feet relative to NOAA MLLW. Select a location to compare dates and times and filter by daylight, height or weekend. Predictions are not safety guarantees.</p><div class="directory-grid">'+"".join(cards)+"</div></section>",
+            '<section class="section"><h1>Negative &amp; Minus Tide Calendar</h1><p>Find predicted low tides below zero feet relative to NOAA MLLW. Select a location to compare dates and times and filter by daylight, height or weekend. Predictions are not safety guarantees.</p><div class="directory-grid">'+"".join(cards)+"</div></section>"+visit_guidance(),
             HUB,[("Home",""),("Negative tides",HUB)])
     return pages
