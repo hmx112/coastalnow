@@ -1,4 +1,5 @@
 """Static negative-tide planner built from validated NOAA high/low events."""
+import re
 from datetime import datetime, date
 from html import escape
 from zoneinfo import ZoneInfo
@@ -10,6 +11,25 @@ HUB = "negative-tides/index.html"
 
 def page_path(loc):
     return loc["page_path"].removesuffix("index.html") + "negative-tides/index.html"
+
+def inject_calendar_link(html, path=None):
+    """Replace the generated CTA; a direct anchor must be a block on Tide pages."""
+    html = re.sub(r"<!-- NEGATIVE_TIDE_LINK_START -->.*?<!-- NEGATIVE_TIDE_LINK_END -->", "", html, flags=re.DOTALL)
+    if not path:
+        return html
+    link = escape("/" + path.removesuffix("index.html"), quote=True)
+    description = ("Find upcoming minus tides by location and weekend." if path == HUB else
+                   "Find upcoming predicted minus tides beyond the seven-day forecast.")
+    card = (
+        '<!-- NEGATIVE_TIDE_LINK_START -->'
+        '<section class="section negative-tide-section">'
+        f'<a class="info-card activity-parent-card negative-tide-card" style="display:block" href="{link}">'
+        '<h2>Negative Tide Calendar</h2>'
+        f'<p>{description}</p><span class="card-arrow">View calendar →</span>'
+        '</a></section><!-- NEGATIVE_TIDE_LINK_END -->'
+    )
+    return html.replace("</main>", card + "</main>", 1)
+
 
 def render_calendars(root, locations):
     pages = {}
