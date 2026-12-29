@@ -7,7 +7,7 @@ from zoneinfo import ZoneInfo
 from unittest.mock import patch
 from locations import LOCATIONS
 from tide_calendar import valid_cache, refresh, read_cache
-from negative_tides import render_calendars, inject_calendar_link, page_path, HUB
+from negative_tides import daylight_details, solar_times, render_calendars, inject_calendar_link, page_path, HUB
 from seo import build_sitemap
 
 class NegativeTidesTests(unittest.TestCase):
@@ -37,6 +37,9 @@ class NegativeTidesTests(unittest.TestCase):
             self.assertEqual(set(pages), {HUB,page_path(loc)})
             html = pages[page_path(loc)]
             self.assertIn("-0.650 ft", html)
+            self.assertIn('id="daylight"', html)
+            self.assertIn('data-daylight="1"', html)
+            self.assertIn("Minus Tide Calendar", html)
             self.assertNotIn("4.200 ft", html)
             self.assertIn("not observed levels", html)
             self.assertIn("negative-tides/", build_sitemap({loc["slug"]:loc}, extra_paths=pages))
@@ -51,6 +54,19 @@ class NegativeTidesTests(unittest.TestCase):
                 self.assertEqual(inject_calendar_link(result, path), result)
                 self.assertEqual(inject_calendar_link(result), base)
                 self.assertEqual(result.count("NEGATIVE_TIDE_LINK_START"), 1)
+
+    def test_daylight_and_dst(self):
+        loc = LOCATIONS["san-diego"]
+        for month in (1, 7):
+            noon = datetime(2027, month, 15, 12)
+            midnight = noon.replace(hour=0)
+            self.assertEqual(daylight_details(noon, loc)[0], "1")
+            self.assertEqual(daylight_details(midnight, loc)[0], "0")
+        loc = LOCATIONS["san-diego"]
+        point = loc["activity"]["shore_point"]
+        rise, setting = solar_times(datetime(2027, 7, 15).date(), point["latitude"], point["longitude"], loc["timezone"])
+        self.assertTrue(5 <= rise.hour <= 6)
+        self.assertTrue(19 <= setting.hour <= 20)
 
     def test_missing_cache_never_publishes(self):
         with tempfile.TemporaryDirectory() as tmp:
