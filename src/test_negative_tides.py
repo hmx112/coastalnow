@@ -7,7 +7,7 @@ from zoneinfo import ZoneInfo
 from unittest.mock import patch
 from locations import LOCATIONS
 from tide_calendar import valid_cache, refresh, read_cache
-from negative_tides import render_calendars, page_path, HUB
+from negative_tides import render_calendars, inject_calendar_link, page_path, HUB
 from seo import build_sitemap
 
 class NegativeTidesTests(unittest.TestCase):
@@ -40,6 +40,18 @@ class NegativeTidesTests(unittest.TestCase):
             self.assertNotIn("4.200 ft", html)
             self.assertIn("not observed levels", html)
             self.assertIn("negative-tides/", build_sitemap({loc["slug"]:loc}, extra_paths=pages))
+    def test_calendar_link_is_block_and_idempotent(self):
+        base = '<main><section class="section">Existing content</section></main>'
+        for path in (HUB, page_path(LOCATIONS["san-diego"])):
+            with self.subTest(path=path):
+                result = inject_calendar_link(base, path)
+                self.assertIn('class="info-card activity-parent-card negative-tide-card" style="display:block"', result)
+                self.assertIn('href="/' + path.removesuffix("index.html") + '"', result)
+                self.assertIn('View calendar →</span></a></section>', result)
+                self.assertEqual(inject_calendar_link(result, path), result)
+                self.assertEqual(inject_calendar_link(result), base)
+                self.assertEqual(result.count("NEGATIVE_TIDE_LINK_START"), 1)
+
     def test_missing_cache_never_publishes(self):
         with tempfile.TemporaryDirectory() as tmp:
             self.assertEqual(render_calendars(Path(tmp), LOCATIONS), {})
