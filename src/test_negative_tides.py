@@ -7,7 +7,7 @@ from zoneinfo import ZoneInfo
 from unittest.mock import patch
 from locations import LOCATIONS
 from tide_calendar import valid_cache, refresh, read_cache
-from negative_tides import daylight_details, solar_times, render_calendars, inject_calendar_link, page_path, HUB
+from negative_tides import visit_guidance, STATE_RULES, daylight_details, solar_times, render_calendars, inject_calendar_link, page_path, HUB
 from seo import build_sitemap
 
 class NegativeTidesTests(unittest.TestCase):
@@ -42,6 +42,8 @@ class NegativeTidesTests(unittest.TestCase):
             self.assertIn("Minus Tide Calendar", html)
             self.assertNotIn("4.200 ft", html)
             self.assertIn("not observed levels", html)
+            self.assertIn("Before you go: safety and access", html)
+            self.assertIn("Before you go: safety and access", pages[HUB])
             self.assertIn("negative-tides/", build_sitemap({loc["slug"]:loc}, extra_paths=pages))
     def test_calendar_link_is_block_and_idempotent(self):
         base = '<main><section class="section">Existing content</section></main>'
@@ -67,6 +69,20 @@ class NegativeTidesTests(unittest.TestCase):
         rise, setting = solar_times(datetime(2027, 7, 15).date(), point["latitude"], point["longitude"], loc["timezone"])
         self.assertTrue(5 <= rise.hour <= 6)
         self.assertTrue(19 <= setting.hour <= 20)
+
+    def test_visit_guidance(self):
+        for loc in LOCATIONS.values():
+            if loc["status"] != "Live NOAA":
+                continue
+            self.assertIn(loc["state_code"], STATE_RULES)
+            html = visit_guidance(loc)
+            self.assertIn("not monitored live", html)
+            self.assertIn("weather.gov", html)
+            self.assertIn("Official regional rules", html)
+        self.assertIn("Cabrillo", visit_guidance(LOCATIONS["san-diego"]))
+        self.assertIn("Lee County", visit_guidance(LOCATIONS["sanibel-island"]))
+        self.assertNotIn("Lee County", visit_guidance(LOCATIONS["san-diego"]))
+        self.assertNotIn("Official regional rules", visit_guidance())
 
     def test_missing_cache_never_publishes(self):
         with tempfile.TemporaryDirectory() as tmp:
