@@ -391,7 +391,7 @@ def main():
         output.write_text(normalized, encoding="utf-8")
         print(f"Normalized SEO, branding and Activities {output}")
 
-    from negative_tides import render_calendars, page_path as calendar_path, HUB
+    from negative_tides import render_calendars, inject_calendar_link, page_path as calendar_path, HUB
     calendars = render_calendars(ROOT, LOCATIONS)
     # Remove previously generated calendars whose validated coverage has expired.
     for path in [HUB, *(calendar_path(loc) for loc in LOCATIONS.values())]:
@@ -401,19 +401,14 @@ def main():
         target = ROOT / path
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(html, encoding="utf-8")
-    if HUB in calendars:
-        home = ROOT / "index.html"
-        html = home.read_text(encoding="utf-8")
-        home.write_text(html.replace("</main>", '<section class="section"><a class="info-card" href="/negative-tides/"><h2>Negative Tide Calendar</h2><p>Find upcoming minus tides by location and weekend.</p></a></section></main>', 1), encoding="utf-8")
+    home = ROOT / "index.html"
+    html = home.read_text(encoding="utf-8")
+    home.write_text(inject_calendar_link(html, HUB if HUB in calendars else None), encoding="utf-8")
     for loc in LOCATIONS.values():
         target = ROOT / loc["page_path"]
         html = target.read_text(encoding="utf-8")
-        html = re.sub(r"<!-- NEGATIVE_TIDE_LINK_START -->.*?<!-- NEGATIVE_TIDE_LINK_END -->", "", html, flags=re.DOTALL)
         path = calendar_path(loc)
-        if path in calendars:
-            link = "/" + path.removesuffix("index.html")
-            html = html.replace("</main>", f'<!-- NEGATIVE_TIDE_LINK_START --><section class="section"><a class="info-card" href="{link}"><h2>Negative Tide Calendar</h2><p>Find upcoming predicted minus tides beyond the seven-day forecast.</p></a></section><!-- NEGATIVE_TIDE_LINK_END --></main>', 1)
-        target.write_text(html, encoding="utf-8")
+        target.write_text(inject_calendar_link(html, path if path in calendars else None), encoding="utf-8")
 
     for page in ROOT.rglob("*.html"):
         original = page.read_text(encoding="utf-8")
