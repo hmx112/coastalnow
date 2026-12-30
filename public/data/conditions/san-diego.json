@@ -2,12 +2,12 @@
   "schema_version": 1,
   "location": "san-diego",
   "timezone": "America/Los_Angeles",
-  "generated_at_utc": "2026-12-30T17:09:51+00:00",
+  "generated_at_utc": "2026-12-30T17:57:19+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-30T17:09:51+00:00"
+      "fetched_at_utc": "2026-12-30T17:57:19+00:00"
     },
     "forecast": {
       "source": "NWS",
@@ -1908,6 +1908,21 @@
     "status": "ok",
     "items": [
       {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.77f7cbf070622c43b283a0e25bd8c9be9174edc2.001.1",
+        "event": "Flood Watch",
+        "severity": "Severe",
+        "certainty": "Possible",
+        "urgency": "Future",
+        "effective": "2026-12-30T09:43:00-08:00",
+        "onset": "2026-12-31T22:00:00-08:00",
+        "expires": "2026-12-30T21:30:00-08:00",
+        "ends": "2027-01-03T16:00:00-08:00",
+        "headline": "Flood Watch issued December 30 at 9:43AM PST until January 3 at 4:00PM PST by NWS San Diego CA",
+        "description": "...The National Weather Service in San Diego has issued a Flood Watch\nfor the following rivers in California...\n\nSan Diego River At Fashion Valley affecting San Diego County\nValleys and San Diego County Coastal Areas zones.\n\nFor the San Diego River...including Fashion Valley...flooding is\npossible.\n\n* WHAT...Flooding is possible. River is forecasted to peak at 11.85\nfeet Friday morning.\n\n* WHERE...San Diego River at Fashion Valley.\n\n* WHEN...From Thursday evening to Sunday afternoon.\n\n* IMPACTS...At 7.5 feet, Action stage. The first real impacts are\nseen on the San Diego River at this level. Low lying roads in and\naround Fashion Valley Mall begin to take on water. Avenida Del Rio\nis the first road to begin flooding. At 9.0 feet, More extensive\nlow lying road flooding begins in and around Fashion Valley\nincluding Fashion Valley Road. Parking structures in and around\nFashion Valley Mall can begin to take on water at the lowest\nlevels. At 10.0 feet, More extensive flooding begins at this level,\nmore than just low lying areas. Fashion Valley Mall parking garage\nis taking on water at the lower levels, with 1 to 2 feet of water\nin the garage. Water on the Town and Country hotel parking lot\nadjacent to the river and USGS gage. At 11.0 feet, The parking\ngarages in Fashion Valley Mall can have up to 3 feet of water on\nthe lowest levels. Water may begin to surround area hotels such as\nthe River Leaf Inn. The Mission Trolley Station on Ward Road may\nbegin to flood. Flooding begins on Camino De La Reina (under\nHighway 163).\n\n* ADDITIONAL DETAILS...\n- At 9:15 AM PST Wednesday the stage was 3.7 feet.\n- Forecast...Flood stage may be reached Friday afternoon.\n- Flood stage is 10.0 feet.\n- https://www.weather.gov/safety/flood",
+        "instruction": "Residents and those with interests near the river should monitor\nrising water levels and be prepared for possible Flood Warnings.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pass this information to the National\nWeather Service when you can do so safely.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued this evening at 930 PM PST.",
+        "sender_name": "NWS San Diego CA"
+      },
+      {
         "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e690d3b55cf2f8be5d5e0feb5f6f28a428200956.003.1",
         "event": "Flood Watch",
         "severity": "Severe",
@@ -2597,5 +2612,5 @@
       "grid_y": 16
     }
   },
-  "refresh_state": "live"
+  "refresh_state": "alerts-only"
 }
