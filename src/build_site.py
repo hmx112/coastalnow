@@ -410,6 +410,21 @@ def main():
         path = calendar_path(loc)
         target.write_text(inject_calendar_link(html, path if path in calendars else None), encoding="utf-8")
 
+    from tide_pools import render_tidepools, inject_link, page_path as pool_path, HUB as POOL_HUB
+    pools = render_tidepools(ROOT, LOCATIONS)
+    for path in [POOL_HUB, *(pool_path(loc) for loc in LOCATIONS.values())]:
+        if path not in pools:
+            (ROOT / path).unlink(missing_ok=True)
+    for path, html in pools.items():
+        target = ROOT / path
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(html, encoding="utf-8")
+    home.write_text(inject_link(home.read_text(encoding="utf-8"), POOL_HUB if POOL_HUB in pools else None), encoding="utf-8")
+    for loc in LOCATIONS.values():
+        target = ROOT / loc["page_path"]
+        path = pool_path(loc)
+        target.write_text(inject_link(target.read_text(encoding="utf-8"), path if path in pools else None), encoding="utf-8")
+
     for page in ROOT.rglob("*.html"):
         original = page.read_text(encoding="utf-8")
         normalized = normalize_internal_page_links(original, page.relative_to(ROOT).as_posix(), ROOT)
@@ -423,7 +438,7 @@ def main():
     print(f"Rendered {ads_txt}")
 
     sitemap = ROOT / "sitemap.xml"
-    sitemap.write_text(build_sitemap(LOCATIONS, inventory, extra_paths=calendars), encoding="utf-8")
+    sitemap.write_text(build_sitemap(LOCATIONS, inventory, extra_paths={**calendars, **pools}), encoding="utf-8")
     print(f"Rendered {sitemap}")
 
     robots = ROOT / "robots.txt"

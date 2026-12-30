@@ -174,7 +174,7 @@ class SeoGenerationTests(unittest.TestCase):
         inventory = load_activity_inventory(PUBLIC)
         self.assertEqual(
             sitemap.read_text(encoding="utf-8"),
-            build_sitemap(LOCATIONS, inventory, extra_paths=__import__("negative_tides").render_calendars(PUBLIC, LOCATIONS)),
+            build_sitemap(LOCATIONS, inventory, extra_paths={**__import__("negative_tides").render_calendars(PUBLIC, LOCATIONS), **__import__("tide_pools").render_tidepools(PUBLIC, LOCATIONS)}),
         )
         self.assertEqual(robots.read_text(encoding="utf-8"), build_robots_txt())
 
