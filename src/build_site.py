@@ -425,6 +425,21 @@ def main():
         path = pool_path(loc)
         target.write_text(inject_link(target.read_text(encoding="utf-8"), path if path in pools else None), encoding="utf-8")
 
+    from shelling import render_shelling, inject_link as inject_shelling_link, page_path as shelling_path, HUB as SHELLING_HUB
+    shelling = render_shelling(ROOT, LOCATIONS)
+    for path in [SHELLING_HUB, *(shelling_path(loc) for loc in LOCATIONS.values())]:
+        if path not in shelling:
+            (ROOT / path).unlink(missing_ok=True)
+    for path, html in shelling.items():
+        target = ROOT / path
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(html, encoding="utf-8")
+    home.write_text(inject_shelling_link(home.read_text(encoding="utf-8"), SHELLING_HUB if SHELLING_HUB in shelling else None), encoding="utf-8")
+    for loc in LOCATIONS.values():
+        target = ROOT / loc["page_path"]
+        path = shelling_path(loc)
+        target.write_text(inject_shelling_link(target.read_text(encoding="utf-8"), path if path in shelling else None), encoding="utf-8")
+
     for page in ROOT.rglob("*.html"):
         original = page.read_text(encoding="utf-8")
         normalized = normalize_internal_page_links(original, page.relative_to(ROOT).as_posix(), ROOT)
@@ -438,7 +453,7 @@ def main():
     print(f"Rendered {ads_txt}")
 
     sitemap = ROOT / "sitemap.xml"
-    sitemap.write_text(build_sitemap(LOCATIONS, inventory, extra_paths={**calendars, **pools}), encoding="utf-8")
+    sitemap.write_text(build_sitemap(LOCATIONS, inventory, extra_paths={**calendars, **pools, **shelling}), encoding="utf-8")
     print(f"Rendered {sitemap}")
 
     robots = ROOT / "robots.txt"

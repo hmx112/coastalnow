@@ -1,0 +1,99 @@
+"""Beach shelling observation planner using existing validated NOAA caches."""
+import re
+from datetime import datetime, timedelta
+from html import escape
+from zoneinfo import ZoneInfo
+
+from locations import coverage_disclosure
+from negative_tides import daylight_details
+from tide_calendar import read_cache
+from site_generator import _shell
+
+HUB = "shelling/index.html"
+FWC = "https://myfwc.com/fishing/saltwater/recreational/sea-shells/"
+GUIDES = {
+    "sanibel-island": (
+        "Blind Pass Beach Park",
+        "City guidance identifies Blind Pass as a shelling destination but prohibits swimming because of strong currents. Sanibel prohibits live shelling; all shelling is prohibited in Ding Darling refuge waters.",
+        (("City shelling rules", "https://mysanibel.com/489/Shelling-Regulations"),
+         ("Blind Pass access and warnings", "https://mysanibel.com/547/Blind-Pass-Beach-Park-Information")),
+    ),
+    "marco-island": (
+        "Tigertail Beach Park",
+        "Collier County identifies shelling at Tigertail. The park lists hours from 6 AM to sunset; confirm access, posted restrictions and hours before visiting. Do not cross tidal channels or wade through the lagoon to reach shells.",
+        (("Collier County beach guide", "https://www.collierparks.com/Parks-and-Beaches/Beaches"),
+         ("Tigertail visitor information", "https://www.collierparks.com/Parks-and-Beaches/Beaches/Tigertail-Beach%C2%A0Park")),
+    ),
+    "fort-myers-beach": (
+        "Estero Island public beach accesses",
+        "The town lists public access points, including Newton Beach Park. Lee County restricts collecting or possessing shells with living organisms. Respect posted wildlife nesting closures and private property boundaries.",
+        (("Town beach access information", "https://www.fortmyersbeachfl.gov/102/Beaches"),
+         ("Town beach rules", "https://www.fortmyersbeachfl.gov/DocumentCenter/View/24697/Visitors-Guide---Rules-and-Regulations-October-2025")),
+    ),
+    "naples": (
+        "Naples Gulf beach accesses",
+        "The city distinguishes resident-only parking from metered visitor access. Specific permission to collect shells at every access has not been verified; observe and photograph unless the responsible authority confirms collection is permitted.",
+        (("City visitor parking and beach rules", "https://www.naplesgov.com/finance/page/beach-parking-information"),),
+    ),
+}
+
+def page_path(loc):
+    return loc["page_path"].removesuffix("index.html") + "shelling/index.html"
+
+def inject_link(html, path=None):
+    html = re.sub(r"<!-- SHELLING_LINK_START -->.*?<!-- SHELLING_LINK_END -->", "", html, flags=re.DOTALL)
+    if not path:
+        return html
+    url = escape("/" + path.removesuffix("index.html"), quote=True)
+    card = f'<!-- SHELLING_LINK_START --><section class="section"><a class="info-card activity-parent-card" style="display:block" href="{url}"><h2>Shelling Planner</h2><p>Compare daylight low tides and check local beach and shell collecting rules.</p><span class="card-arrow">Plan a beach visit →</span></a></section><!-- SHELLING_LINK_END -->'
+    return html.replace("</main>", card + "</main>", 1)
+
+def guidance():
+    return f'''<article class="info-card"><h2>Shelling rules and beach safety</h2><p>This planner is for observing and, only where explicitly permitted, collecting empty shells. Leave living or occupied shells, sand dollars, sea stars and other wildlife undisturbed. Protected areas may prohibit even empty-shell collecting. Check posted rules, current beach closures, waves, weather and the incoming tide; never cross channels or enter exposed shoals based on these predictions.</p><p><a href="{FWC}">Florida FWC shell collecting rules</a> · <a href="https://www.weather.gov/">Current official weather alerts</a></p><p><small>Official references reviewed December 30, 2026. Beach access and closures are not monitored live. This is not a shellfish food-harvesting guide.</small></p></article>'''
+
+def render_shelling(root, locations):
+    pages, cards = {}, []
+    for slug, (spot, note, sources) in GUIDES.items():
+        loc = locations.get(slug)
+        if not loc or loc["status"] != "Live NOAA":
+            continue
+        now = datetime.now(ZoneInfo(loc["timezone"])).replace(tzinfo=None)
+        today = now.date()
+        data = read_cache(root, loc, today)
+        if not data:
+            continue
+        events = []
+        for e in data["events"]:
+            if e["type"] != "L":
+                continue
+            stamp = datetime.strptime(e["t"], "%Y-%m-%d %H:%M")
+            if stamp < now:
+                continue
+            daylight, sun = daylight_details(stamp, loc)
+            if daylight == "1":
+                events.append((stamp, e["v"], sun))
+        events.sort(key=lambda r: r[0])
+        lowest = sorted((r for r in events if r[0].date() < today + timedelta(days=30)), key=lambda r: (r[1], r[0]))[:5]
+
+        def table(rows):
+            if not rows:
+                return "<p>No upcoming daylight low tides in this window.</p>"
+            body = "".join(f'<tr><td>{stamp:%a, %b %d, %Y}</td><td>{stamp:%I:%M %p}</td><td>{height:.3f} ft</td><td>{escape(sun)}</td></tr>' for stamp, height, sun in rows)
+            return f'<div style="overflow-x:auto"><table style="width:100%;text-align:left"><thead><tr><th>Date</th><th>Low tide</th><th>Height (MLLW)</th><th>Estimated sunrise–sunset</th></tr></thead><tbody>{body}</tbody></table></div>'
+
+        path = page_path(loc)
+        name = escape(loc["name"])
+        links = " · ".join(f'<a style="text-decoration:underline" href="{escape(url, quote=True)}">{escape(label)}</a>' for label, url in sources)
+        coverage = escape(coverage_disclosure(loc) or "")
+        parent = "/" + loc["page_path"].removesuffix("index.html")
+        body = f'''<section class="section"><h1>{name} Shelling Planner</h1>
+        <article class="info-card"><h2>{escape(spot)}</h2><p>{escape(note)}</p><p>{links}</p>
+        <p><strong>Regional NOAA reference:</strong> {escape(loc["station_name"])} ({escape(loc["station"])}). {coverage} This bay or pass station is not an open-ocean beach gauge: local tide timing and height may differ. Heights are relative to MLLW, not beach water depth.</p></article>
+        <article class="info-card"><h2>Lowest predicted daylight tides in the next 30 days</h2><p>Up to five events ranked solely by station tide height. These are not predictions of shell abundance, safe access or permission to collect. No verified shelling-height threshold is available.</p>{table(lowest)}</article>
+        <article class="info-card"><h2>Upcoming daylight low tide calendar</h2><p>{today.isoformat()} through {escape(data["end"])} · {escape(loc["time_label"])} · {len(events)} events. Daylight is estimated at the representative shore point, not verified access hours. Events earlier than generation time are omitted.</p>{table(events)}</article>
+        <p><a href="/shelling/">All shelling locations</a> · <a href="{parent}">Local tide chart</a> · <a href="https://tidesandcurrents.noaa.gov/noaatidepredictions.html?id={escape(loc["station"])}">NOAA predictions</a></p>{guidance()}</section>'''
+        pages[path] = _shell(f'{loc["name"]} Shelling – Low Tide Calendar | CoastalNow', f'Compare upcoming daylight low tides near {loc["name"]}, regional NOAA tide predictions, beach access and official shell collecting restrictions.', "/", body, path, [("Home",""),("Shelling",HUB),(loc["name"],path)])
+        cards.append(f'<a class="info-card" style="display:block" href="/{path.removesuffix("index.html")}"><h3>{name}</h3><p>{escape(spot)}</p><p>{len(events)} upcoming daylight low tides</p></a>')
+    if cards:
+        pages[HUB] = _shell("Florida Shelling Planner – Daylight Low Tide Calendar | CoastalNow", "Compare Florida shelling locations, upcoming NOAA daylight low tides and local beach access and collecting rules.", "/", '<section class="section"><h1>Shelling Planner</h1><p>Compare Southwest Florida beach locations using regional NOAA tide predictions and official visitor guidance. Low tide does not guarantee shell abundance or safe access.</p><div class="directory-grid">'+"".join(cards)+"</div>"+guidance()+"</section>", HUB, [("Home",""),("Shelling",HUB)])
+    return pages
