@@ -2,71 +2,35 @@
   "schema_version": 1,
   "location": "san-diego",
   "timezone": "America/Los_Angeles",
-  "generated_at_utc": "2026-12-30T17:57:19+00:00",
+  "generated_at_utc": "2026-12-30T20:59:02+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-30T17:57:19+00:00"
+      "fetched_at_utc": "2026-12-30T20:59:02+00:00"
     },
     "forecast": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-30T17:09:51+00:00"
+      "fetched_at_utc": "2026-12-30T20:59:02+00:00"
     },
     "marine": {
       "source": "NWS forecastGridData",
       "status": "ok",
-      "fetched_at_utc": "2026-12-30T17:09:51+00:00"
+      "fetched_at_utc": "2026-12-30T20:59:02+00:00"
     },
     "tide": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-30T12:52:59+00:00"
+      "fetched_at_utc": "2026-12-30T20:58:29+00:00"
     },
     "water_temperature": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-30T17:09:51+00:00"
+      "fetched_at_utc": "2026-12-30T20:59:02+00:00"
     }
   },
   "hourly": [
-    {
-      "time": "2026-12-30T09:00:00-08:00",
-      "wind_mph": 15.0,
-      "gust_mph": 21.865,
-      "wind_direction_deg": 180.0,
-      "precip_probability_pct": 37.0,
-      "air_temperature_f": 62.0,
-      "wave_height_ft": 5.0,
-      "wave_period_s": 14.0,
-      "water_temperature_f": 63.3,
-      "condition_text": "Chance Rain Showers"
-    },
-    {
-      "time": "2026-12-30T10:00:00-08:00",
-      "wind_mph": 15.0,
-      "gust_mph": 23.016,
-      "wind_direction_deg": 180.0,
-      "precip_probability_pct": 45.0,
-      "air_temperature_f": 64.0,
-      "wave_height_ft": 6.0,
-      "wave_period_s": 14.0,
-      "water_temperature_f": 63.3,
-      "condition_text": "Chance Rain Showers"
-    },
-    {
-      "time": "2026-12-30T11:00:00-08:00",
-      "wind_mph": 15.0,
-      "gust_mph": 23.016,
-      "wind_direction_deg": 180.0,
-      "precip_probability_pct": 45.0,
-      "air_temperature_f": 65.0,
-      "wave_height_ft": 6.0,
-      "wave_period_s": 14.0,
-      "water_temperature_f": 63.3,
-      "condition_text": "Chance Rain Showers"
-    },
     {
       "time": "2026-12-30T12:00:00-08:00",
       "wind_mph": 15.0,
@@ -1902,11 +1866,62 @@
       "wave_period_s": 7.0,
       "water_temperature_f": 63.3,
       "condition_text": "Partly Cloudy"
+    },
+    {
+      "time": "2027-01-05T21:00:00-08:00",
+      "wind_mph": 5.0,
+      "gust_mph": 8.055,
+      "wind_direction_deg": 0.0,
+      "precip_probability_pct": 1.0,
+      "air_temperature_f": 59.0,
+      "wave_height_ft": 3.0,
+      "wave_period_s": 7.0,
+      "water_temperature_f": 63.3,
+      "condition_text": "Partly Cloudy"
+    },
+    {
+      "time": "2027-01-05T22:00:00-08:00",
+      "wind_mph": 5.0,
+      "gust_mph": 8.055,
+      "wind_direction_deg": 0.0,
+      "precip_probability_pct": 0.0,
+      "air_temperature_f": 58.0,
+      "wave_height_ft": 2.0,
+      "wave_period_s": null,
+      "water_temperature_f": 63.3,
+      "condition_text": "Partly Cloudy"
+    },
+    {
+      "time": "2027-01-05T23:00:00-08:00",
+      "wind_mph": 5.0,
+      "gust_mph": 8.055,
+      "wind_direction_deg": 0.0,
+      "precip_probability_pct": 0.0,
+      "air_temperature_f": 56.0,
+      "wave_height_ft": 2.0,
+      "wave_period_s": null,
+      "water_temperature_f": 63.3,
+      "condition_text": "Partly Cloudy"
     }
   ],
   "alerts": {
     "status": "ok",
     "items": [
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7a34487a09a36cfb4411b21a1a2835dcd936ae89.003.1",
+        "event": "Flood Watch",
+        "severity": "Severe",
+        "certainty": "Possible",
+        "urgency": "Future",
+        "effective": "2026-12-30T12:08:00-08:00",
+        "onset": "2027-01-01T02:00:00-08:00",
+        "expires": "2026-12-31T05:00:00-08:00",
+        "ends": "2027-01-02T08:00:00-08:00",
+        "headline": "Flood Watch issued December 30 at 12:08PM PST until January 2 at 8:00AM PST by NWS San Diego CA",
+        "description": "* WHAT...Flash flooding caused by excessive rainfall continues to be\npossible.\n\n* WHERE...A portion of Southwest California, including the following\nareas, Coachella Valley, Riverside County Mountains, San Diego\nCounty Coastal Areas, San Diego County Deserts, San Diego County\nMountains, San Diego County Valleys and San Gorgonio Pass near\nBanning.\n\n* WHEN...From late Thursday night through Saturday morning.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nExtensive street flooding and flooding of creeks and rivers are\npossible. Area creeks and streams are running high and could flood\nwith more heavy rain.\n\n* ADDITIONAL DETAILS...\n- Periods of very heavy rain is expected with rainfall rates\npeaking at 1 inches per hour to locally up to 2 inch per hour in\nthunderstorms. Rainfall totals will be anywhere from 3 to 6\ninches in the coastal and valley areas and up to 3 to 8 in the\nmountains. Low deserts are likely to have anywhere from 1 to 3\ninches through Saturday morning.\n\n- Https://www.weather.gov/safety/flood",
+        "instruction": "You should monitor later forecasts and be prepared to take action\nshould Flash Flood Warnings be issued.",
+        "sender_name": "NWS San Diego CA"
+      },
       {
         "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.77f7cbf070622c43b283a0e25bd8c9be9174edc2.001.1",
         "event": "Flood Watch",
@@ -1920,21 +1935,6 @@
         "headline": "Flood Watch issued December 30 at 9:43AM PST until January 3 at 4:00PM PST by NWS San Diego CA",
         "description": "...The National Weather Service in San Diego has issued a Flood Watch\nfor the following rivers in California...\n\nSan Diego River At Fashion Valley affecting San Diego County\nValleys and San Diego County Coastal Areas zones.\n\nFor the San Diego River...including Fashion Valley...flooding is\npossible.\n\n* WHAT...Flooding is possible. River is forecasted to peak at 11.85\nfeet Friday morning.\n\n* WHERE...San Diego River at Fashion Valley.\n\n* WHEN...From Thursday evening to Sunday afternoon.\n\n* IMPACTS...At 7.5 feet, Action stage. The first real impacts are\nseen on the San Diego River at this level. Low lying roads in and\naround Fashion Valley Mall begin to take on water. Avenida Del Rio\nis the first road to begin flooding. At 9.0 feet, More extensive\nlow lying road flooding begins in and around Fashion Valley\nincluding Fashion Valley Road. Parking structures in and around\nFashion Valley Mall can begin to take on water at the lowest\nlevels. At 10.0 feet, More extensive flooding begins at this level,\nmore than just low lying areas. Fashion Valley Mall parking garage\nis taking on water at the lower levels, with 1 to 2 feet of water\nin the garage. Water on the Town and Country hotel parking lot\nadjacent to the river and USGS gage. At 11.0 feet, The parking\ngarages in Fashion Valley Mall can have up to 3 feet of water on\nthe lowest levels. Water may begin to surround area hotels such as\nthe River Leaf Inn. The Mission Trolley Station on Ward Road may\nbegin to flood. Flooding begins on Camino De La Reina (under\nHighway 163).\n\n* ADDITIONAL DETAILS...\n- At 9:15 AM PST Wednesday the stage was 3.7 feet.\n- Forecast...Flood stage may be reached Friday afternoon.\n- Flood stage is 10.0 feet.\n- https://www.weather.gov/safety/flood",
         "instruction": "Residents and those with interests near the river should monitor\nrising water levels and be prepared for possible Flood Warnings.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pass this information to the National\nWeather Service when you can do so safely.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued this evening at 930 PM PST.",
-        "sender_name": "NWS San Diego CA"
-      },
-      {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e690d3b55cf2f8be5d5e0feb5f6f28a428200956.003.1",
-        "event": "Flood Watch",
-        "severity": "Severe",
-        "certainty": "Possible",
-        "urgency": "Future",
-        "effective": "2026-12-30T03:33:00-08:00",
-        "onset": "2027-01-01T02:00:00-08:00",
-        "expires": "2026-12-30T14:30:00-08:00",
-        "ends": "2027-01-02T08:00:00-08:00",
-        "headline": "Flood Watch issued December 30 at 3:33AM PST until January 2 at 8:00AM PST by NWS San Diego CA",
-        "description": "* WHAT...Flash flooding caused by excessive rainfall continues to be\npossible.\n\n* WHERE...A portion of Southwest California, including the following\nareas, Coachella Valley, Riverside County Mountains, San Diego\nCounty Coastal Areas, San Diego County Deserts, San Diego County\nMountains, San Diego County Valleys and San Gorgonio Pass near\nBanning.\n\n* WHEN...From late Thursday night through Saturday morning.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nExtensive street flooding and flooding of creeks and rivers are\npossible. Area creeks and streams are running high and could flood\nwith more heavy rain.\n\n* ADDITIONAL DETAILS...\n- Periods of very heavy rain is expected with rainfall rates\npeaking at 1 inches per hour to locally up to 2 inch per hour in\nthe mountains and in thunderstorms. Rainfall totals will be\nanywhere from 2 to 6 inches in the coastal and valley areas and\nup to 3 to 7 in the mountains. Low deserts are likely to have\nanywhere from 1 to 2.5 inches through Saturday morning.\n\n- Https://www.weather.gov/safety/flood",
-        "instruction": "You should monitor later forecasts and be prepared to take action\nshould Flash Flood Warnings be issued.",
         "sender_name": "NWS San Diego CA"
       },
       {
@@ -2016,8 +2016,8 @@
       "start": "2026-12-30",
       "end": "2027-01-05"
     },
-    "generated_at_utc": "2026-12-30T12:52:59+00:00",
-    "generated_at_local": "2026-12-30T04:52:58-08:00",
+    "generated_at_utc": "2026-12-30T20:58:29+00:00",
+    "generated_at_local": "2026-12-30T12:58:12-08:00",
     "hilo": [
       {
         "t": "2026-12-30 02:35",
@@ -2612,5 +2612,5 @@
       "grid_y": 16
     }
   },
-  "refresh_state": "alerts-only"
+  "refresh_state": "live"
 }
