@@ -3,8 +3,8 @@
   "activity": "fishing",
   "location": "santa-barbara",
   "scorer_version": "fishing-v1",
-  "generated_at_utc": "2026-12-30T21:06:58+00:00",
-  "input_snapshot_generated_at_utc": "2026-12-30T21:06:58+00:00",
+  "generated_at_utc": "2026-12-30T23:54:35+00:00",
+  "input_snapshot_generated_at_utc": "2026-12-30T23:54:35+00:00",
   "freshness": {
     "alerts": "fresh",
     "forecast": "fresh",
@@ -19,8 +19,8 @@
     "best_window": null,
     "ranking_eligible": false,
     "reasons": [
-      "marine-weather-statement",
-      "gale-warning"
+      "small-craft-advisory",
+      "marine-weather-statement"
     ]
   },
   "tomorrow": {
@@ -43,67 +43,6 @@
   },
   "hourly": {
     "today": [
-      {
-        "time": "2026-12-30T13:00:00-08:00",
-        "components": {
-          "tide": 90.6,
-          "wind": 55,
-          "wave": 30,
-          "weather": 30,
-          "time_of_day": 85,
-          "solunar": 54.6,
-          "water_temperature": null
-        },
-        "raw_quality_score": 60.9,
-        "final_score": null,
-        "hard_stop": true,
-        "safety_status": "NOT RECOMMENDED",
-        "safety_cap": 100.0,
-        "safety_penalty": 0,
-        "confidence": "Medium",
-        "available": true,
-        "ranking_eligible": false,
-        "reasons": [
-          "favorable-tide-movement",
-          "worsening-wind",
-          "wet-weather",
-          "long-period-swell",
-          "marine-weather-statement",
-          "gale-warning",
-          "marine-weather-statement",
-          "wave-exposure-hard-stop"
-        ]
-      },
-      {
-        "time": "2026-12-30T14:00:00-08:00",
-        "components": {
-          "tide": 51.1,
-          "wind": 55,
-          "wave": 30,
-          "weather": 30,
-          "time_of_day": 85,
-          "solunar": 54.6,
-          "water_temperature": null
-        },
-        "raw_quality_score": 49.1,
-        "final_score": null,
-        "hard_stop": true,
-        "safety_status": "NOT RECOMMENDED",
-        "safety_cap": 100.0,
-        "safety_penalty": 0,
-        "confidence": "Medium",
-        "available": true,
-        "ranking_eligible": false,
-        "reasons": [
-          "worsening-wind",
-          "wet-weather",
-          "long-period-swell",
-          "marine-weather-statement",
-          "gale-warning",
-          "marine-weather-statement",
-          "wave-exposure-hard-stop"
-        ]
-      },
       {
         "time": "2026-12-30T15:00:00-08:00",
         "components": {
@@ -128,8 +67,8 @@
           "worsening-wind",
           "wet-weather",
           "long-period-swell",
+          "small-craft-advisory",
           "marine-weather-statement",
-          "gale-warning",
           "marine-weather-statement",
           "wave-exposure-hard-stop"
         ]
@@ -158,8 +97,8 @@
           "worsening-wind",
           "wet-weather",
           "long-period-swell",
+          "small-craft-advisory",
           "marine-weather-statement",
-          "gale-warning",
           "marine-weather-statement",
           "wave-exposure-hard-stop"
         ]
@@ -189,6 +128,7 @@
           "worsening-wind",
           "wet-weather",
           "long-period-swell",
+          "small-craft-advisory",
           "marine-weather-statement",
           "wave-exposure-hard-stop"
         ]
@@ -218,6 +158,7 @@
           "worsening-wind",
           "wet-weather",
           "long-period-swell",
+          "small-craft-advisory",
           "marine-weather-statement",
           "wave-exposure-hard-stop"
         ]
@@ -247,6 +188,7 @@
           "light-wind",
           "wet-weather",
           "long-period-swell",
+          "small-craft-advisory",
           "marine-weather-statement",
           "wave-exposure-cap-39"
         ]
@@ -275,6 +217,7 @@
           "light-wind",
           "wet-weather",
           "long-period-swell",
+          "small-craft-advisory",
           "marine-weather-statement",
           "wave-exposure-cap-39"
         ]
@@ -303,6 +246,7 @@
           "light-wind",
           "wet-weather",
           "long-period-swell",
+          "small-craft-advisory",
           "marine-weather-statement",
           "wave-exposure-cap-39"
         ]
@@ -330,6 +274,7 @@
         "reasons": [
           "light-wind",
           "wet-weather",
+          "small-craft-advisory",
           "marine-weather-statement",
           "wave-exposure-cap-39"
         ]
@@ -358,6 +303,7 @@
           "favorable-tide-movement",
           "light-wind",
           "wet-weather",
+          "small-craft-advisory",
           "marine-weather-statement",
           "wave-exposure-cap-39"
         ]
@@ -388,6 +334,7 @@
           "favorable-tide-movement",
           "light-wind",
           "wet-weather",
+          "small-craft-advisory",
           "marine-weather-statement",
           "wave-exposure-cap-39"
         ]
@@ -416,6 +363,7 @@
           "favorable-tide-movement",
           "light-wind",
           "wet-weather",
+          "small-craft-advisory",
           "marine-weather-statement",
           "wave-exposure-cap-39"
         ]
@@ -443,6 +391,7 @@
         "reasons": [
           "light-wind",
           "wet-weather",
+          "small-craft-advisory",
           "marine-weather-statement",
           "wave-exposure-cap-39"
         ]
@@ -470,6 +419,7 @@
         "reasons": [
           "light-wind",
           "wet-weather",
+          "small-craft-advisory",
           "marine-weather-statement",
           "wave-exposure-cap-39"
         ]
@@ -981,19 +931,18 @@
           "water_temperature": null
         },
         "raw_quality_score": 35.9,
-        "final_score": null,
-        "hard_stop": true,
-        "safety_status": "NOT RECOMMENDED",
+        "final_score": 35.9,
+        "hard_stop": false,
+        "safety_status": "normal",
         "safety_cap": 39.0,
         "safety_penalty": 0,
         "confidence": "Medium",
         "available": true,
-        "ranking_eligible": false,
+        "ranking_eligible": true,
         "reasons": [
           "worsening-wind",
           "wet-weather",
           "long-period-swell",
-          "gale-watch",
           "wave-exposure-cap-39"
         ]
       },
@@ -1009,19 +958,18 @@
           "water_temperature": null
         },
         "raw_quality_score": 48.2,
-        "final_score": null,
-        "hard_stop": true,
-        "safety_status": "NOT RECOMMENDED",
+        "final_score": 39.0,
+        "hard_stop": false,
+        "safety_status": "normal",
         "safety_cap": 39.0,
         "safety_penalty": 0,
         "confidence": "Medium",
         "available": true,
-        "ranking_eligible": false,
+        "ranking_eligible": true,
         "reasons": [
           "worsening-wind",
           "wet-weather",
           "long-period-swell",
-          "gale-watch",
           "wave-exposure-cap-39"
         ]
       }

@@ -2,22 +2,22 @@
   "schema_version": 1,
   "location": "santa-barbara",
   "timezone": "America/Los_Angeles",
-  "generated_at_utc": "2026-12-30T21:06:58+00:00",
+  "generated_at_utc": "2026-12-30T23:54:35+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-30T21:06:58+00:00"
+      "fetched_at_utc": "2026-12-30T23:54:35+00:00"
     },
     "forecast": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-30T21:06:58+00:00"
+      "fetched_at_utc": "2026-12-30T23:54:35+00:00"
     },
     "marine": {
       "source": "NWS forecastGridData",
       "status": "ok",
-      "fetched_at_utc": "2026-12-30T21:06:58+00:00"
+      "fetched_at_utc": "2026-12-30T23:54:35+00:00"
     },
     "tide": {
       "source": "NOAA/NOS/CO-OPS",
@@ -27,34 +27,10 @@
     "water_temperature": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "unavailable",
-      "fetched_at_utc": "2026-12-30T21:06:58+00:00"
+      "fetched_at_utc": "2026-12-30T23:54:35+00:00"
     }
   },
   "hourly": [
-    {
-      "time": "2026-12-30T13:00:00-08:00",
-      "wind_mph": 20.0,
-      "gust_mph": 25.317,
-      "wind_direction_deg": 202.5,
-      "precip_probability_pct": 98.0,
-      "air_temperature_f": 64.0,
-      "wave_height_ft": 6.0,
-      "wave_period_s": 14.0,
-      "water_temperature_f": null,
-      "condition_text": "Rain"
-    },
-    {
-      "time": "2026-12-30T14:00:00-08:00",
-      "wind_mph": 20.0,
-      "gust_mph": 25.317,
-      "wind_direction_deg": 202.5,
-      "precip_probability_pct": 98.0,
-      "air_temperature_f": 65.0,
-      "wave_height_ft": 6.0,
-      "wave_period_s": 14.0,
-      "water_temperature_f": null,
-      "condition_text": "Rain"
-    },
     {
       "time": "2026-12-30T15:00:00-08:00",
       "wind_mph": 20.0,
@@ -1902,11 +1878,65 @@
       "wave_period_s": null,
       "water_temperature_f": null,
       "condition_text": "Mostly Cloudy"
+    },
+    {
+      "time": "2027-01-06T01:00:00-08:00",
+      "wind_mph": 0.0,
+      "gust_mph": 5.754,
+      "wind_direction_deg": null,
+      "precip_probability_pct": 3.0,
+      "air_temperature_f": 50.0,
+      "wave_height_ft": 2.0,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Mostly Cloudy"
+    },
+    {
+      "time": "2027-01-06T02:00:00-08:00",
+      "wind_mph": 0.0,
+      "gust_mph": 5.754,
+      "wind_direction_deg": null,
+      "precip_probability_pct": 3.0,
+      "air_temperature_f": 49.0,
+      "wave_height_ft": 2.0,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Mostly Cloudy"
     }
   ],
   "alerts": {
     "status": "ok",
     "items": [
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fdc41f75972fdcc005081b6256feb6e095376e4b.004.3",
+        "event": "Gale Watch",
+        "severity": "Moderate",
+        "certainty": "Possible",
+        "urgency": "Future",
+        "effective": "2026-12-30T14:12:00-08:00",
+        "onset": "2027-01-01T03:00:00-08:00",
+        "expires": "2026-12-30T22:15:00-08:00",
+        "ends": "2027-01-03T03:00:00-08:00",
+        "headline": "Gale Watch issued December 30 at 2:12PM PST until January 3 at 3:00AM PST by NWS Los Angeles/Oxnard CA",
+        "description": "* WHAT...West winds 20 to 30 kt with gusts up to 40 kt and\ncombined seas 6 to 11 ft possible when conditions are worst.\n\n* WHERE...East Santa Barbara Channel from Pt. Conception to Pt.\nMugu CA including Santa Cruz Island.\n\n* WHEN...For the Small Craft Advisory, until 3 AM PST Thursday.\nFor the Gale Watch, from late Thursday night through late\nSaturday night.\n\n* IMPACTS...Potentially strong winds may create dangerous sea\nconditions which could capsize or damage small and large\nvessels.\n\n* ADDITIONAL DETAILS...See the Coastal Waters Forecast (CWFLOX)\nfor more.",
+        "instruction": "Mariners should consider altering plans to avoid possible\nhazardous conditions.  Remain in port, seek safe harbor, alter\ncourse, and/or secure the vessel for severe wind and combined\nseas.",
+        "sender_name": "NWS Los Angeles/Oxnard CA"
+      },
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fdc41f75972fdcc005081b6256feb6e095376e4b.004.2",
+        "event": "Small Craft Advisory",
+        "severity": "Minor",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "effective": "2026-12-30T14:12:00-08:00",
+        "onset": "2026-12-30T14:12:00-08:00",
+        "expires": "2026-12-30T22:15:00-08:00",
+        "ends": "2026-12-31T03:00:00-08:00",
+        "headline": "Small Craft Advisory issued December 30 at 2:12PM PST until December 31 at 3:00AM PST by NWS Los Angeles/Oxnard CA",
+        "description": "* WHAT...West winds 20 to 30 kt with gusts up to 40 kt and\ncombined seas 6 to 11 ft possible when conditions are worst.\n\n* WHERE...East Santa Barbara Channel from Pt. Conception to Pt.\nMugu CA including Santa Cruz Island.\n\n* WHEN...For the Small Craft Advisory, until 3 AM PST Thursday.\nFor the Gale Watch, from late Thursday night through late\nSaturday night.\n\n* IMPACTS...Potentially strong winds may create dangerous sea\nconditions which could capsize or damage small and large\nvessels.\n\n* ADDITIONAL DETAILS...See the Coastal Waters Forecast (CWFLOX)\nfor more.",
+        "instruction": "Mariners should consider altering plans to avoid possible\nhazardous conditions.  Remain in port, seek safe harbor, alter\ncourse, and/or secure the vessel for severe wind and combined\nseas.",
+        "sender_name": "NWS Los Angeles/Oxnard CA"
+      },
       {
         "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d42ce2ec6ee630356e0cbf756974f051931c9152.001.1",
         "event": "Marine Weather Statement",
@@ -1920,36 +1950,6 @@
         "headline": "Marine Weather Statement issued December 30 at 11:55AM PST by NWS Los Angeles/Oxnard CA",
         "description": "Thunderstorms will be possible across all of the coastal waters\nthrough Friday. There is a 10-20% chance of thunderstorms through\nThursday morning with the chances increasing to 30-50% Thursday\nnight and Friday.\n\nAny thunderstorms that develop will be capable of producing gusty\nand erratic winds, locally rough seas, dangerous cloud-to-surface\nlightning as well as the possibility of waterspouts.",
         "instruction": "",
-        "sender_name": "NWS Los Angeles/Oxnard CA"
-      },
-      {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.18d49890c809a02ba9a2b950499e72a568828bcc.002.2",
-        "event": "Gale Watch",
-        "severity": "Moderate",
-        "certainty": "Possible",
-        "urgency": "Future",
-        "effective": "2026-12-30T08:18:00-08:00",
-        "onset": "2026-12-31T22:00:00-08:00",
-        "expires": "2026-12-30T16:30:00-08:00",
-        "ends": "2027-01-02T22:00:00-08:00",
-        "headline": "Gale Watch issued December 30 at 8:18AM PST until January 2 at 10:00PM PST by NWS Los Angeles/Oxnard CA",
-        "description": "* WHAT...For the Gale Warning, south winds 15 to 25 kt with gusts\nup to 35 kt and combined seas 7 to 10 ft when conditions are\nworst. For the Gale Watch, west winds 25 to 35 kt with gusts up\nto 45 kt and combined seas 7 to 12 ft possible when conditions\nare worst.\n\n* WHERE...East Santa Barbara Channel from Pt. Conception to Pt.\nMugu CA including Santa Cruz Island.\n\n* WHEN...For the Gale Warning, until 4 PM PST this afternoon.\nFor the Gale Watch, from Thursday evening through Saturday\nevening.\n\n* IMPACTS...Strong winds will create dangerous sea conditions\nwhich could capsize or damage small and large vessels.\n\n* ADDITIONAL DETAILS...See the Coastal Waters Forecast (CWFLOX)\nfor more.",
-        "instruction": "Mariners should alter plans to avoid these hazardous conditions.\nRemain in port, seek safe harbor, alter course, and/or secure the\nvessel for severe conditions.",
-        "sender_name": "NWS Los Angeles/Oxnard CA"
-      },
-      {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.18d49890c809a02ba9a2b950499e72a568828bcc.002.1",
-        "event": "Gale Warning",
-        "severity": "Moderate",
-        "certainty": "Likely",
-        "urgency": "Expected",
-        "effective": "2026-12-30T08:18:00-08:00",
-        "onset": "2026-12-30T08:18:00-08:00",
-        "expires": "2026-12-30T16:30:00-08:00",
-        "ends": "2026-12-30T16:00:00-08:00",
-        "headline": "Gale Warning issued December 30 at 8:18AM PST until December 30 at 4:00PM PST by NWS Los Angeles/Oxnard CA",
-        "description": "* WHAT...For the Gale Warning, south winds 15 to 25 kt with gusts\nup to 35 kt and combined seas 7 to 10 ft when conditions are\nworst. For the Gale Watch, west winds 25 to 35 kt with gusts up\nto 45 kt and combined seas 7 to 12 ft possible when conditions\nare worst.\n\n* WHERE...East Santa Barbara Channel from Pt. Conception to Pt.\nMugu CA including Santa Cruz Island.\n\n* WHEN...For the Gale Warning, until 4 PM PST this afternoon.\nFor the Gale Watch, from Thursday evening through Saturday\nevening.\n\n* IMPACTS...Strong winds will create dangerous sea conditions\nwhich could capsize or damage small and large vessels.\n\n* ADDITIONAL DETAILS...See the Coastal Waters Forecast (CWFLOX)\nfor more.",
-        "instruction": "Mariners should alter plans to avoid these hazardous conditions.\nRemain in port, seek safe harbor, alter course, and/or secure the\nvessel for severe conditions.",
         "sender_name": "NWS Los Angeles/Oxnard CA"
       },
       {

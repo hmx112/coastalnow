@@ -2,22 +2,22 @@
   "schema_version": 1,
   "location": "ventura",
   "timezone": "America/Los_Angeles",
-  "generated_at_utc": "2026-12-30T21:06:55+00:00",
+  "generated_at_utc": "2026-12-30T23:54:31+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-30T21:06:55+00:00"
+      "fetched_at_utc": "2026-12-30T23:54:31+00:00"
     },
     "forecast": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2026-12-30T21:06:55+00:00"
+      "fetched_at_utc": "2026-12-30T23:54:31+00:00"
     },
     "marine": {
       "source": "NWS forecastGridData",
       "status": "ok",
-      "fetched_at_utc": "2026-12-30T21:06:55+00:00"
+      "fetched_at_utc": "2026-12-30T23:54:31+00:00"
     },
     "tide": {
       "source": "NOAA/NOS/CO-OPS",
@@ -27,34 +27,10 @@
     "water_temperature": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "unavailable",
-      "fetched_at_utc": "2026-12-30T21:06:55+00:00"
+      "fetched_at_utc": "2026-12-30T23:54:31+00:00"
     }
   },
   "hourly": [
-    {
-      "time": "2026-12-30T13:00:00-08:00",
-      "wind_mph": 25.0,
-      "gust_mph": 33.373,
-      "wind_direction_deg": 202.5,
-      "precip_probability_pct": 91.0,
-      "air_temperature_f": 66.0,
-      "wave_height_ft": 8.0,
-      "wave_period_s": 15.0,
-      "water_temperature_f": null,
-      "condition_text": "Light Rain"
-    },
-    {
-      "time": "2026-12-30T14:00:00-08:00",
-      "wind_mph": 25.0,
-      "gust_mph": 33.373,
-      "wind_direction_deg": 202.5,
-      "precip_probability_pct": 91.0,
-      "air_temperature_f": 66.0,
-      "wave_height_ft": 8.0,
-      "wave_period_s": 15.0,
-      "water_temperature_f": null,
-      "condition_text": "Light Rain"
-    },
     {
       "time": "2026-12-30T15:00:00-08:00",
       "wind_mph": 25.0,
@@ -1902,11 +1878,50 @@
       "wave_period_s": null,
       "water_temperature_f": null,
       "condition_text": "Partly Cloudy"
+    },
+    {
+      "time": "2027-01-06T01:00:00-08:00",
+      "wind_mph": 5.0,
+      "gust_mph": 6.905,
+      "wind_direction_deg": 22.5,
+      "precip_probability_pct": 1.0,
+      "air_temperature_f": 57.0,
+      "wave_height_ft": 4.0,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Partly Cloudy"
+    },
+    {
+      "time": "2027-01-06T02:00:00-08:00",
+      "wind_mph": 5.0,
+      "gust_mph": 6.905,
+      "wind_direction_deg": 22.5,
+      "precip_probability_pct": 1.0,
+      "air_temperature_f": 56.0,
+      "wave_height_ft": 4.0,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Partly Cloudy"
     }
   ],
   "alerts": {
     "status": "ok",
     "items": [
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4fe0a48f1990573a2b5225a11e21225d9c1ffc25.001.1",
+        "event": "Flood Watch",
+        "severity": "Severe",
+        "certainty": "Possible",
+        "urgency": "Future",
+        "effective": "2026-12-30T14:54:00-08:00",
+        "onset": "2026-12-30T14:54:00-08:00",
+        "expires": "2027-01-02T04:00:00-08:00",
+        "ends": "2027-01-02T04:00:00-08:00",
+        "headline": "Flood Watch issued December 30 at 2:54PM PST until January 2 at 4:00AM PST by NWS Los Angeles/Oxnard CA",
+        "description": "* WHAT...Flash flooding caused by excessive rainfall continues to be\npossible.\n\n* WHERE...Ventura, Santa Barbara, and San Luis Obispo Counties in\nsouthwest California\n\n* WHEN...Through late Friday night.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations\nincluding area roadways. Travel delays including roadway closures\nare possible. Swift water rescues will likely increase including in\nnormally dry river or creek beds. There is also an increased risk\nfor significant mud and debris flows, mudslides, and landslides\nincluding near recent burn scars.\n\n* ADDITIONAL DETAILS...\n- Periods of very heavy rain is expected with rainfall rates\npeaking 1-2 inches per hour in favored south facing slopes and in\nthunderstorms. Rainfall totals of 3-10 inches will be common with\nup to 8-16 across south facing slopes and foothills.\n- http://www.weather.gov/safety/flood",
+        "instruction": "You should monitor later forecasts and be prepared to take action\nshould Flash Flood Warnings be issued.",
+        "sender_name": "NWS Los Angeles/Oxnard CA"
+      },
       {
         "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ae129191a1ab96a614632068bf511d6f2b5ed55e.002.2",
         "event": "High Surf Advisory",
@@ -1953,18 +1968,33 @@
         "sender_name": "NWS Los Angeles/Oxnard CA"
       },
       {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2a4c76cbac26ebab2a6f29a278407173a93f3ded.001.1",
-        "event": "Flood Watch",
-        "severity": "Severe",
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fdc41f75972fdcc005081b6256feb6e095376e4b.004.3",
+        "event": "Gale Watch",
+        "severity": "Moderate",
         "certainty": "Possible",
         "urgency": "Future",
-        "effective": "2026-12-29T16:23:00-08:00",
-        "onset": "2026-12-30T07:00:00-08:00",
-        "expires": "2026-12-30T15:00:00-08:00",
-        "ends": "2027-01-02T04:00:00-08:00",
-        "headline": "Flood Watch issued December 29 at 4:23PM PST until January 2 at 4:00AM PST by NWS Los Angeles/Oxnard CA",
-        "description": "* WHAT...Flash flooding caused by excessive rainfall continues to be\npossible.\n\n* WHERE...Ventura, Santa Barbara, and San Luis Obispo Counties in\nsouthwest California\n\n* WHEN...From Wednesday morning through late Friday night.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations\nincluding area roadways. Travel delays including roadway closures\nare possible. Swift water rescues will likely increase including in\nnormally dry river or creek beds. There is also an increased risk\nfor significant mud and debris flows, mudslides, and landslides\nincluding near recent burn scars.\n\n* ADDITIONAL DETAILS...\n- Periods of very heavy rain is expected with rainfall rates\npeaking 1-2 inches per hour in favored south facing slopes and in\nthunderstorms. Rainfall totals of 3-10 inches will be common with\nup to 8-16 across south facing slopes and foothills.\n- http://www.weather.gov/safety/flood",
-        "instruction": "You should monitor later forecasts and be prepared to take action\nshould Flash Flood Warnings be issued.",
+        "effective": "2026-12-30T14:12:00-08:00",
+        "onset": "2027-01-01T03:00:00-08:00",
+        "expires": "2026-12-30T22:15:00-08:00",
+        "ends": "2027-01-03T03:00:00-08:00",
+        "headline": "Gale Watch issued December 30 at 2:12PM PST until January 3 at 3:00AM PST by NWS Los Angeles/Oxnard CA",
+        "description": "* WHAT...West winds 20 to 30 kt with gusts up to 40 kt and\ncombined seas 6 to 11 ft possible when conditions are worst.\n\n* WHERE...East Santa Barbara Channel from Pt. Conception to Pt.\nMugu CA including Santa Cruz Island.\n\n* WHEN...For the Small Craft Advisory, until 3 AM PST Thursday.\nFor the Gale Watch, from late Thursday night through late\nSaturday night.\n\n* IMPACTS...Potentially strong winds may create dangerous sea\nconditions which could capsize or damage small and large\nvessels.\n\n* ADDITIONAL DETAILS...See the Coastal Waters Forecast (CWFLOX)\nfor more.",
+        "instruction": "Mariners should consider altering plans to avoid possible\nhazardous conditions.  Remain in port, seek safe harbor, alter\ncourse, and/or secure the vessel for severe wind and combined\nseas.",
+        "sender_name": "NWS Los Angeles/Oxnard CA"
+      },
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fdc41f75972fdcc005081b6256feb6e095376e4b.004.2",
+        "event": "Small Craft Advisory",
+        "severity": "Minor",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "effective": "2026-12-30T14:12:00-08:00",
+        "onset": "2026-12-30T14:12:00-08:00",
+        "expires": "2026-12-30T22:15:00-08:00",
+        "ends": "2026-12-31T03:00:00-08:00",
+        "headline": "Small Craft Advisory issued December 30 at 2:12PM PST until December 31 at 3:00AM PST by NWS Los Angeles/Oxnard CA",
+        "description": "* WHAT...West winds 20 to 30 kt with gusts up to 40 kt and\ncombined seas 6 to 11 ft possible when conditions are worst.\n\n* WHERE...East Santa Barbara Channel from Pt. Conception to Pt.\nMugu CA including Santa Cruz Island.\n\n* WHEN...For the Small Craft Advisory, until 3 AM PST Thursday.\nFor the Gale Watch, from late Thursday night through late\nSaturday night.\n\n* IMPACTS...Potentially strong winds may create dangerous sea\nconditions which could capsize or damage small and large\nvessels.\n\n* ADDITIONAL DETAILS...See the Coastal Waters Forecast (CWFLOX)\nfor more.",
+        "instruction": "Mariners should consider altering plans to avoid possible\nhazardous conditions.  Remain in port, seek safe harbor, alter\ncourse, and/or secure the vessel for severe wind and combined\nseas.",
         "sender_name": "NWS Los Angeles/Oxnard CA"
       },
       {
@@ -1980,36 +2010,6 @@
         "headline": "Marine Weather Statement issued December 30 at 11:55AM PST by NWS Los Angeles/Oxnard CA",
         "description": "Thunderstorms will be possible across all of the coastal waters\nthrough Friday. There is a 10-20% chance of thunderstorms through\nThursday morning with the chances increasing to 30-50% Thursday\nnight and Friday.\n\nAny thunderstorms that develop will be capable of producing gusty\nand erratic winds, locally rough seas, dangerous cloud-to-surface\nlightning as well as the possibility of waterspouts.",
         "instruction": "",
-        "sender_name": "NWS Los Angeles/Oxnard CA"
-      },
-      {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.18d49890c809a02ba9a2b950499e72a568828bcc.002.2",
-        "event": "Gale Watch",
-        "severity": "Moderate",
-        "certainty": "Possible",
-        "urgency": "Future",
-        "effective": "2026-12-30T08:18:00-08:00",
-        "onset": "2026-12-31T22:00:00-08:00",
-        "expires": "2026-12-30T16:30:00-08:00",
-        "ends": "2027-01-02T22:00:00-08:00",
-        "headline": "Gale Watch issued December 30 at 8:18AM PST until January 2 at 10:00PM PST by NWS Los Angeles/Oxnard CA",
-        "description": "* WHAT...For the Gale Warning, south winds 15 to 25 kt with gusts\nup to 35 kt and combined seas 7 to 10 ft when conditions are\nworst. For the Gale Watch, west winds 25 to 35 kt with gusts up\nto 45 kt and combined seas 7 to 12 ft possible when conditions\nare worst.\n\n* WHERE...East Santa Barbara Channel from Pt. Conception to Pt.\nMugu CA including Santa Cruz Island.\n\n* WHEN...For the Gale Warning, until 4 PM PST this afternoon.\nFor the Gale Watch, from Thursday evening through Saturday\nevening.\n\n* IMPACTS...Strong winds will create dangerous sea conditions\nwhich could capsize or damage small and large vessels.\n\n* ADDITIONAL DETAILS...See the Coastal Waters Forecast (CWFLOX)\nfor more.",
-        "instruction": "Mariners should alter plans to avoid these hazardous conditions.\nRemain in port, seek safe harbor, alter course, and/or secure the\nvessel for severe conditions.",
-        "sender_name": "NWS Los Angeles/Oxnard CA"
-      },
-      {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.18d49890c809a02ba9a2b950499e72a568828bcc.002.1",
-        "event": "Gale Warning",
-        "severity": "Moderate",
-        "certainty": "Likely",
-        "urgency": "Expected",
-        "effective": "2026-12-30T08:18:00-08:00",
-        "onset": "2026-12-30T08:18:00-08:00",
-        "expires": "2026-12-30T16:30:00-08:00",
-        "ends": "2026-12-30T16:00:00-08:00",
-        "headline": "Gale Warning issued December 30 at 8:18AM PST until December 30 at 4:00PM PST by NWS Los Angeles/Oxnard CA",
-        "description": "* WHAT...For the Gale Warning, south winds 15 to 25 kt with gusts\nup to 35 kt and combined seas 7 to 10 ft when conditions are\nworst. For the Gale Watch, west winds 25 to 35 kt with gusts up\nto 45 kt and combined seas 7 to 12 ft possible when conditions\nare worst.\n\n* WHERE...East Santa Barbara Channel from Pt. Conception to Pt.\nMugu CA including Santa Cruz Island.\n\n* WHEN...For the Gale Warning, until 4 PM PST this afternoon.\nFor the Gale Watch, from Thursday evening through Saturday\nevening.\n\n* IMPACTS...Strong winds will create dangerous sea conditions\nwhich could capsize or damage small and large vessels.\n\n* ADDITIONAL DETAILS...See the Coastal Waters Forecast (CWFLOX)\nfor more.",
-        "instruction": "Mariners should alter plans to avoid these hazardous conditions.\nRemain in port, seek safe harbor, alter course, and/or secure the\nvessel for severe conditions.",
         "sender_name": "NWS Los Angeles/Oxnard CA"
       },
       {
