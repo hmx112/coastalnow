@@ -9,7 +9,7 @@ from shelling import GUIDES, HUB, page_path, inject_link, render_shelling
 
 class ShellingTests(unittest.TestCase):
     def test_catalog(self):
-        self.assertEqual(set(GUIDES), {"sanibel-island", "marco-island", "fort-myers-beach", "naples"})
+        self.assertEqual(set(GUIDES), {"sanibel-island", "marco-island", "fort-myers-beach", "naples", "clearwater-beach", "st-pete-beach", "cape-hatteras", "ocracoke", "port-aransas"})
         for slug in GUIDES:
             self.assertEqual(LOCATIONS[slug]["status"], "Live NOAA")
             self.assertTrue(all(url.startswith("https://") for _, url in GUIDES[slug][2]))
@@ -32,7 +32,7 @@ class ShellingTests(unittest.TestCase):
         self.assertLess(html.index("-0.200 ft"), html.index("0.500 ft"))
         for value in ("-3.000 ft", "9.000 ft", "-9.000 ft"):
             self.assertNotIn(value, html)
-        self.assertIn("not an open-ocean beach gauge", html)
+        self.assertIn("not necessarily an on-site beach gauge", html)
         self.assertIn("Ding Darling", html)
         self.assertIn("not predictions of shell abundance", html)
         self.assertIn("https://mysanibel.com/489/Shelling-Regulations", html)
