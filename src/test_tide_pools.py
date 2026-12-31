@@ -15,6 +15,19 @@ class TidePoolTests(unittest.TestCase):
         self.assertEqual(GUIDES["san-diego"][1:3], ("la-jolla", 0.7))
         self.assertEqual(GUIDES["santa-cruz"][2], 2.0)
 
+    def test_expanded_guides(self):
+        self.assertTrue({"newport-beach", "santa-barbara", "dana-point", "cannon-beach", "lincoln-city", "seaside"}.issubset(GUIDES))
+        self.assertNotIn("malibu", GUIDES)
+        self.assertEqual(GUIDES["newport-beach"][2], 1.5)
+        for slug in ("cannon-beach", "lincoln-city", "seaside"):
+            self.assertIsNone(GUIDES[slug][2])
+        # Verify that all twelve locations publish with validated-cache fixtures.
+        day = (datetime.now(ZoneInfo("America/Los_Angeles")).date() + __import__("datetime").timedelta(days=2)).isoformat()
+        data = {"end":day, "events":[{"t":day+" 12:00","type":"L","v":0.5}]}
+        with patch("tide_pools.read_cache", return_value=data):
+            pages = render_tidepools(Path("."), LOCATIONS)
+        self.assertEqual(set(pages), {HUB, *(page_path(LOCATIONS[slug]) for slug in GUIDES)})
+
     def test_daylight_and_height_and_missing_cache(self):
         loc = LOCATIONS["san-diego"]
         day = datetime.now(ZoneInfo(loc["timezone"])).date().isoformat()
