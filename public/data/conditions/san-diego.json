@@ -2,47 +2,35 @@
   "schema_version": 1,
   "location": "san-diego",
   "timezone": "America/Los_Angeles",
-  "generated_at_utc": "2027-01-01T00:27:48+00:00",
+  "generated_at_utc": "2027-01-01T00:47:51+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2027-01-01T00:27:48+00:00"
+      "fetched_at_utc": "2027-01-01T00:47:51+00:00"
     },
     "forecast": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2027-01-01T00:27:48+00:00"
+      "fetched_at_utc": "2027-01-01T00:47:51+00:00"
     },
     "marine": {
       "source": "NWS forecastGridData",
       "status": "ok",
-      "fetched_at_utc": "2027-01-01T00:27:48+00:00"
+      "fetched_at_utc": "2027-01-01T00:47:51+00:00"
     },
     "tide": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "ok",
-      "fetched_at_utc": "2027-01-01T00:27:25+00:00"
+      "fetched_at_utc": "2027-01-01T00:47:28+00:00"
     },
     "water_temperature": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "ok",
-      "fetched_at_utc": "2027-01-01T00:27:48+00:00"
+      "fetched_at_utc": "2027-01-01T00:47:51+00:00"
     }
   },
   "hourly": [
-    {
-      "time": "2026-12-31T15:00:00-08:00",
-      "wind_mph": 15.0,
-      "gust_mph": 25.317,
-      "wind_direction_deg": 180.0,
-      "precip_probability_pct": 48.0,
-      "air_temperature_f": 66.0,
-      "wave_height_ft": 8.0,
-      "wave_period_s": 16.0,
-      "water_temperature_f": 63.3,
-      "condition_text": "Chance Rain Showers"
-    },
     {
       "time": "2026-12-31T16:00:00-08:00",
       "wind_mph": 15.0,
@@ -1902,11 +1890,38 @@
       "wave_period_s": null,
       "water_temperature_f": 63.3,
       "condition_text": "Mostly Clear"
+    },
+    {
+      "time": "2027-01-07T03:00:00-08:00",
+      "wind_mph": 5.0,
+      "gust_mph": 11.508,
+      "wind_direction_deg": 0.0,
+      "precip_probability_pct": 6.0,
+      "air_temperature_f": 57.0,
+      "wave_height_ft": 2.0,
+      "wave_period_s": null,
+      "water_temperature_f": 63.3,
+      "condition_text": "Mostly Clear"
     }
   ],
   "alerts": {
     "status": "ok",
     "items": [
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.29888bdaec0958d595945a26b7ef2bd79e5054b3.001.1",
+        "event": "Flood Watch",
+        "severity": "Severe",
+        "certainty": "Possible",
+        "urgency": "Future",
+        "effective": "2026-12-31T16:38:00-08:00",
+        "onset": "2027-01-01T15:32:00-08:00",
+        "expires": "2027-01-01T04:00:00-08:00",
+        "ends": "2027-01-03T06:44:00-08:00",
+        "headline": "Flood Watch issued December 31 at 4:38PM PST until January 3 at 6:44AM PST by NWS San Diego CA",
+        "description": "...The Flood Watch is extended for the following rivers in\nCalifornia...\n\nSan Diego River At Fashion Valley affecting San Diego County\nValleys and San Diego County Coastal Areas zones.\n\nFor the San Diego River...including Fashion Valley...flooding is\npossible.\n\n* WHAT...Flooding is possible with a peak at 12.8 feet Friday\nevening. Action stage will be reached Friday midday and minor\nflooding will reach  Friday afternoon. The river flooding falls\nback to action Sunday morning and below action Sunday afternoon.\n\n* WHERE...San Diego River at Fashion Valley.\n\n* WHEN...From Friday afternoon to Sunday morning.\n\n* IMPACTS...At 7.5 feet, Action stage. The first real impacts are\nseen on the San Diego River at this level. Low lying roads in and\naround Fashion Valley Mall begin to take on water. Avenida Del Rio\nis the first road to begin flooding. At 9.0 feet, More extensive\nlow lying road flooding begins in and around Fashion Valley\nincluding Fashion Valley Road. Parking structures in and around\nFashion Valley Mall can begin to take on water at the lowest\nlevels. At 10.0 feet, More extensive flooding begins at this level,\nmore than just low lying areas. Fashion Valley Mall parking garage\nis taking on water at the lower levels, with 1 to 2 feet of water\nin the garage. Water on the Town and Country hotel parking lot\nadjacent to the river and USGS gage. At 11.0 feet, The parking\ngarages in Fashion Valley Mall can have up to 3 feet of water on\nthe lowest levels. Water may begin to surround area hotels such as\nthe River Leaf Inn. The Mission Trolley Station on Ward Road may\nbegin to flood. Flooding begins on Camino De La Reina (under\nHighway 163). At 12.0 feet, Even more extensive road flooding\noccurs in and around Mission Valley. Qualcomm Way, Camino Del Este,\nWard Road, and Mission Gorge Rd flooded. Mission Trolley Station\nflooded and may close due to flowing water. I-5 on and off ramps\nflooded at the San Diego River and Pacific Highway. Mission Center\nRoad may begin flooding with debris on railings. Fashion Valley\nTrolley Station surrounded by water. 2 feet of water flowing over\nFashion Valley Road across gates. Old golf course has been flooded\nat this level.\n\n* ADDITIONAL DETAILS...\n- At 4:15 PM PST Thursday the stage was 3.2 feet.\n- Forecast...The river is expected to exceed minor flood stage by\nFriday morning and peak at 12.8 feet Friday night.\n- Flood stage is 10.0 feet.\n- https://www.weather.gov/safety/flood",
+        "instruction": "Residents and those with interests near the river should monitor\nrising water levels and be prepared for possible Flood Warnings.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pass this information to the National\nWeather Service when you can do so safely.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued late tonight at 400 AM PST.",
+        "sender_name": "NWS San Diego CA"
+      },
       {
         "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.60498a99d4a3093539ae8370122edf1edf716752.003.1",
         "event": "Wind Advisory",
@@ -1965,21 +1980,6 @@
         "headline": "High Surf Advisory issued December 31 at 1:50PM PST until January 2 at 4:00PM PST by NWS San Diego CA",
         "description": "* WHAT...For the High Surf Advisory, large breaking waves of 5-8\nft, with sets of 10 to 14 ft. Highest surf in Orange County on\nFriday and San Diego County on Saturday. For the Coastal Flood\nAdvisory, minor coastal flooding expected with morning high\ntides.\n\n* WHERE...San Diego County Coastal Areas and Orange County\nCoastal Areas.\n\n* WHEN...For the Coastal Flood Advisory, until 10 AM PST\nSaturday. For the High Surf Advisory, until 4 PM PST Saturday.\n\n* IMPACTS...Flooding of lots, parks, and roads with only\nisolated road closures expected. Dangerous swimming and\nsurfing conditions and localized beach erosion.\n\n* ADDITIONAL DETAILS...Large swells of 10 to 14 feet from the\nsouthwest and northwest will arrive Friday into Saturday, with\nthe potential to produce surf 10 to 14 ft and very strong rip\ncurrents. The combination of surf and astronomical high tides\ncould produce coastal flooding Friday and Saturday mornings.",
         "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.\n\nInexperienced swimmers should remain out of the water due to\ndangerous surf conditions.",
-        "sender_name": "NWS San Diego CA"
-      },
-      {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e9feaad41651671fdd75d6e348ca43f7d9cf16ce.001.1",
-        "event": "Flood Watch",
-        "severity": "Severe",
-        "certainty": "Possible",
-        "urgency": "Future",
-        "effective": "2026-12-31T11:24:00-08:00",
-        "onset": "2027-01-01T15:41:00-08:00",
-        "expires": "2027-01-01T04:30:00-08:00",
-        "ends": "2027-01-03T06:15:00-08:00",
-        "headline": "Flood Watch issued December 31 at 11:24AM PST until January 3 at 6:15AM PST by NWS San Diego CA",
-        "description": "...The Flood Watch is extended for the following rivers in\nCalifornia...\n\nSan Diego River At Fashion Valley affecting San Diego County\nValleys and San Diego County Coastal Areas zones.\n\nFor the San Diego River...including Fashion Valley...flooding is\npossible.\n\n* WHAT...Flooding is possible. River is forecasted to peak at 12.8\nfeet early Saturday morning. Action Stage of 7.5 feet is forecast\nto be exceeded by mid day Friday, and Minor Stage of 10 feet is\nforecast to be exceeded by Friday afternoon. There is about a 50\npercent chance that the river will exceed moderate flood stage.\n\n* WHERE...San Diego River at Fashion Valley.\n\n* WHEN...From Friday afternoon to Sunday morning.\n\n* IMPACTS...At 7.5 feet, Action stage. The first real impacts are\nseen on the San Diego River at this level. Low lying roads in and\naround Fashion Valley Mall begin to take on water. Avenida Del Rio\nis the first road to begin flooding. At 9.0 feet, More extensive\nlow lying road flooding begins in and around Fashion Valley\nincluding Fashion Valley Road. Parking structures in and around\nFashion Valley Mall can begin to take on water at the lowest\nlevels. At 10.0 feet, More extensive flooding begins at this level,\nmore than just low lying areas. Fashion Valley Mall parking garage\nis taking on water at the lower levels, with 1 to 2 feet of water\nin the garage. Water on the Town and Country hotel parking lot\nadjacent to the river and USGS gage. At 11.0 feet, The parking\ngarages in Fashion Valley Mall can have up to 3 feet of water on\nthe lowest levels. Water may begin to surround area hotels such as\nthe River Leaf Inn. The Mission Trolley Station on Ward Road may\nbegin to flood. Flooding begins on Camino De La Reina (under\nHighway 163). At 12.0 feet, Even more extensive road flooding\noccurs in and around Mission Valley. Qualcomm Way, Camino Del Este,\nWard Road, and Mission Gorge Rd flooded. Mission Trolley Station\nflooded and may close due to flowing water. I-5 on and off ramps\nflooded at the San Diego River and Pacific Highway. Mission Center\nRoad may begin flooding with debris on railings. Fashion Valley\nTrolley Station surrounded by water. 2 feet of water flowing over\nFashion Valley Road across gates. Old golf course has been flooded\nat this level.\n\n* ADDITIONAL DETAILS...\n- At 10:31 AM PST Thursday the stage was 3.2 feet.\n- Forecast...Flood stage may be reached tomorrow afternoon.\n- Flood stage is 10.0 feet.\n- https://www.weather.gov/safety/flood",
-        "instruction": "Residents and those with interests near the river should monitor\nrising water levels and be prepared for possible Flood Warnings.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pass this information to the National\nWeather Service when you can do so safely.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued late tonight at 430 AM PST.",
         "sender_name": "NWS San Diego CA"
       },
       {
@@ -2076,8 +2076,8 @@
       "start": "2026-12-31",
       "end": "2027-01-06"
     },
-    "generated_at_utc": "2027-01-01T00:27:25+00:00",
-    "generated_at_local": "2026-12-31T16:27:24-08:00",
+    "generated_at_utc": "2027-01-01T00:47:28+00:00",
+    "generated_at_local": "2026-12-31T16:47:27-08:00",
     "hilo": [
       {
         "t": "2026-12-31 03:31",
