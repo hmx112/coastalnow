@@ -133,6 +133,12 @@ def generate(as_of: date, public_root: Path = DEFAULT_PUBLIC_ROOT, config_path: 
     for feed in feeds:
         _validate_feed_images(feed, public_root)
 
+    from pinterest.planner_pins import generate_planners
+    planner_feeds = generate_planners(public_root, as_of)
+    for feed in planner_feeds:
+        _validate_feed_images(feed, public_root)
+    feeds.extend(planner_feeds)
+
     return {
         "released_slugs": [item["slug"] for item in released],
         "surfing_released_slugs": [item["slug"] for item in surfing_released],
@@ -153,7 +159,7 @@ def main(argv: list[str] | None = None) -> int:
     result = generate(as_of)
     print(
         "Pinterest: generated "
-        f'{len(result["new_images"])} new image(s), 3 feed(s); '
+        f'{len(result["new_images"])} new legacy image(s), {len(result["feeds"])} feed(s); '
         f'released={result["released_slugs"]}; '
         f'surfing_released={result["surfing_released_slugs"]}'
     )
