@@ -40,14 +40,14 @@ def content(kind, loc, root, as_of):
         a,b = windows[0]
         start,end = date.fromisoformat(a),date.fromisoformat(b)
         return [f"{start:%b %d} – {end:%b %d, %Y}", "Official regional dates", "See local high tide times"], "Stay above the surf and floodwater."
-    data = read_cache(root, loc, as_of)
+    data = read_cache(root, loc, as_of) or read_cache(root, loc, as_of-timedelta(days=1))
     if not data:
         return None
     end = min(as_of+timedelta(days=29),date.fromisoformat(data["end"]))
     events = []
     for e in data["events"]:
         stamp = datetime.strptime(e["t"], "%Y-%m-%d %H:%M")
-        if e["type"] != "L" or not as_of <= stamp.date() <= end:
+        if e["type"] != "L" or not as_of.replace(day=1)+timedelta(days=7) <= stamp.date() <= end:
             continue
         if daylight_details(stamp, loc)[0] != "1" or (kind=="negative-tides" and e["v"]>=0):
             continue
@@ -90,7 +90,7 @@ def render(path, kind, loc, rows, caution, edition):
 def generate_planners(root, as_of):
     root=Path(root)
     sitemap=root/"sitemap.xml"
-    if not sitemap.exists():
+    if as_of < date(2027,1,1) or not sitemap.exists():
         return []
     urls={e.text for e in ET.parse(sitemap).getroot().iter() if e.tag.endswith("}loc")}
     outputs=[]
@@ -107,7 +107,7 @@ def generate_planners(root, as_of):
             if dest not in urls or not (root/relative/"index.html").is_file():
                 continue
             # Monthly dated editions; evergreen safety/guide pins retain identity.
-            edition=as_of.strftime("%Y-%m") if kind in {"negative-tides","shelling","king-tides"} else "guide-v1"
+            edition=as_of.strftime("%Y-%m") if kind in {"negative-tides","shelling"} else ("2027-01" if kind=="king-tides" else "guide-v1")
             filename=f"{slug}-{kind}-{edition}.png"
             path=root/"pinterest"/"images"/filename
             info=content(kind,loc,root,as_of)
