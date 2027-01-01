@@ -2,12 +2,12 @@
   "schema_version": 1,
   "location": "oceanside",
   "timezone": "America/Los_Angeles",
-  "generated_at_utc": "2027-01-01T17:37:34+00:00",
+  "generated_at_utc": "2027-01-01T18:28:14+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2027-01-01T17:37:34+00:00"
+      "fetched_at_utc": "2027-01-01T18:28:14+00:00"
     },
     "forecast": {
       "source": "NWS",
@@ -1908,6 +1908,36 @@
     "status": "ok",
     "items": [
       {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a8593cd911463935c9221f61e05dc0caa45598de.001.1",
+        "event": "Severe Thunderstorm Warning",
+        "severity": "Severe",
+        "certainty": "Observed",
+        "urgency": "Immediate",
+        "effective": "2027-01-01T10:20:00-08:00",
+        "onset": "2027-01-01T10:20:00-08:00",
+        "expires": "2027-01-01T11:30:00-08:00",
+        "ends": "2027-01-01T11:30:00-08:00",
+        "headline": "Severe Thunderstorm Warning issued January 1 at 10:20AM PST until January 1 at 11:30AM PST by NWS San Diego CA",
+        "description": "SVRSGX\n\nThe National Weather Service in San Diego has issued a\n\n* Severe Thunderstorm Warning for...\nRiverside County in southern California...\nSoutheastern Orange County in southwestern California...\nNorthwestern San Diego County in southwestern California...\n\n* Until 1130 AM PST.\n\n* At 1020 AM PST, severe thunderstorms were located along a line from\n5 miles southwest of San Onofre to 21 miles west of La Jolla,\nmoving northeast at 55 mph.\n\nHAZARD...60 mph wind gusts. Isolated tornadoes are possible.\n\nSOURCE...Radar indicated.\n\nIMPACT...Expect damage to roofs, siding, and trees.\n\n* Locations impacted include...\nOceanside, Carlsbad, Temecula, Vista, San Clemente, Encinitas, Lake\nElsinore and Del Mar.",
+        "instruction": "Seek shelter inside a well-built structure and stay away from\nwindows. These storms are capable of producing damaging winds.\n\nTornadoes can develop quickly from severe thunderstorms. Seek shelter\nimmediately in an interior room on the lowest floor of a well-built\nstructure.\n\nTorrential rainfall is also occurring with these storms and may lead\nto flash flooding. Do not drive your vehicle through flooded\nroadways.",
+        "sender_name": "NWS San Diego CA"
+      },
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.93151a0306e6d82ff63406ea12d8ad0b020f024c.001.1",
+        "event": "Special Marine Warning",
+        "severity": "Severe",
+        "certainty": "Likely",
+        "urgency": "Immediate",
+        "effective": "2027-01-01T10:03:00-08:00",
+        "onset": "2027-01-01T10:03:00-08:00",
+        "expires": "2027-01-01T12:00:00-08:00",
+        "ends": "2027-01-01T12:00:00-08:00",
+        "headline": "Special Marine Warning issued January 1 at 10:03AM PST until January 1 at 12:00PM PST by NWS San Diego CA",
+        "description": "SMWSGX\n\nThe National Weather Service in San Diego has issued a\n\n* Special Marine Warning for...\nCoastal Waters from San Mateo Point to the Mexican Border and out\nto 10 nm...\nWaters from San Mateo Point to the Mexican Border Extending 10 to\n60 nm out including San Clemente Island...\n\n* Until noon PST.\n\n* At 1003 AM PST, severe thunderstorms capable of producing\nwaterspouts were located along a line from 15 NM south of Dana\nPoint to 32 NM southwest of Point Loma, moving east at 25 knots.\n\nHAZARD...Waterspouts and wind gusts to nearly 50 knots.\n\nSOURCE...Radar indicated.\n\nIMPACT...Waterspouts can easily overturn boats and create locally\nhazardous seas. Small craft could be damaged in briefly\nhigher winds and suddenly higher waves.\n\n* Locations impacted include...\nMainly open waters from San Mateo Point to the Mexican Border and\nout to 10 nm and Waters from San Mateo Point to the Mexican Border\nExtending 10 to 60 nm out including San Clemente Island.",
+        "instruction": "Move to safe harbor until hazardous weather passes.\n\nBoaters should seek safe harbor immediately until these storms pass.\nWind gusts 34 knots or greater, high waves, dangerous lightning, and\nheavy rain are possible with these storms.\n\nThunderstorms can produce sudden waterspouts. Waterspouts can easily\noverturn boats and create locally hazardous seas. Seek safe harbor\nimmediately.",
+        "sender_name": "NWS San Diego CA"
+      },
+      {
         "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7e385a8d12c9d07b64f5d3ce6fd74605c237ce9f.001.1",
         "event": "Severe Thunderstorm Watch",
         "severity": "Severe",
@@ -2687,5 +2717,5 @@
       "grid_y": 36
     }
   },
-  "refresh_state": "live"
+  "refresh_state": "alerts-only"
 }
