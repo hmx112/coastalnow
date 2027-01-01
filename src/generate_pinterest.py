@@ -138,6 +138,11 @@ def generate(as_of: date, public_root: Path = DEFAULT_PUBLIC_ROOT, config_path: 
     for feed in planner_feeds:
         _validate_feed_images(feed, public_root)
     feeds.extend(planner_feeds)
+    from pinterest.planner_visual_feed import generate_visual_planners
+    visual_feeds = generate_visual_planners(public_root, as_of)
+    for feed in visual_feeds:
+        _validate_feed_images(feed, public_root)
+    feeds.extend(visual_feeds)
 
     return {
         "released_slugs": [item["slug"] for item in released],
