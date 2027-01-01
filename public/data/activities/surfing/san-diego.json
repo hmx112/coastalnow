@@ -3,8 +3,8 @@
   "activity": "surfing",
   "location": "san-diego",
   "scorer_version": "surfing-v1",
-  "generated_at_utc": "2027-01-01T04:17:16+00:00",
-  "input_snapshot_generated_at_utc": "2027-01-01T04:17:16+00:00",
+  "generated_at_utc": "2027-01-01T07:17:39+00:00",
+  "input_snapshot_generated_at_utc": "2027-01-01T07:17:39+00:00",
   "freshness": {
     "alerts": "fresh",
     "forecast": "fresh",
@@ -22,7 +22,7 @@
     "reasons": [
       "coastal-flood-advisory",
       "high-surf-advisory",
-      "small-craft-advisory",
+      "gale-warning",
       "marine-weather-statement"
     ]
   },
@@ -34,17 +34,16 @@
     "best_window": null,
     "ranking_eligible": false,
     "reasons": [
+      "organized-wave-period",
       "stronger-wind",
       "wet-weather",
       "coastal-flood-advisory",
       "high-surf-advisory",
       "gale-warning",
       "marine-weather-statement",
-      "wave-exposure-cap-39",
-      "flood-watch",
-      "organized-wave-period",
-      "wind-advisory",
       "wave-exposure-hard-stop",
+      "flood-watch",
+      "wind-advisory",
       "forecast-thunder-cap",
       "wind-cap-59",
       "wind-cap-39"
@@ -53,112 +52,25 @@
   "hourly": {
     "today": [
       {
-        "time": "2026-12-31T20:00:00-08:00",
-        "components": {
-          "wave_height": 55,
-          "wave_period": 85,
-          "wind": 45,
-          "weather": 80,
-          "daylight": 35
-        },
-        "raw_quality_score": 60.5,
-        "final_score": null,
-        "hard_stop": true,
-        "safety_status": "NOT RECOMMENDED",
-        "safety_cap": 39.0,
-        "safety_penalty": 0,
-        "confidence": "High",
-        "available": true,
-        "ranking_eligible": false,
-        "reasons": [
-          "organized-wave-period",
-          "stronger-wind",
-          "coastal-flood-advisory",
-          "high-surf-advisory",
-          "coastal-flood-advisory",
-          "small-craft-advisory",
-          "marine-weather-statement",
-          "wave-exposure-cap-39"
-        ]
-      },
-      {
-        "time": "2026-12-31T21:00:00-08:00",
-        "components": {
-          "wave_height": 55,
-          "wave_period": 85,
-          "wind": 45,
-          "weather": 80,
-          "daylight": 35
-        },
-        "raw_quality_score": 60.5,
-        "final_score": null,
-        "hard_stop": true,
-        "safety_status": "NOT RECOMMENDED",
-        "safety_cap": 39.0,
-        "safety_penalty": 0,
-        "confidence": "High",
-        "available": true,
-        "ranking_eligible": false,
-        "reasons": [
-          "organized-wave-period",
-          "stronger-wind",
-          "coastal-flood-advisory",
-          "high-surf-advisory",
-          "coastal-flood-advisory",
-          "small-craft-advisory",
-          "marine-weather-statement",
-          "wave-exposure-cap-39"
-        ]
-      },
-      {
-        "time": "2026-12-31T22:00:00-08:00",
-        "components": {
-          "wave_height": 55,
-          "wave_period": 65,
-          "wind": 45,
-          "weather": 30,
-          "daylight": 35
-        },
-        "raw_quality_score": 50.5,
-        "final_score": null,
-        "hard_stop": true,
-        "safety_status": "NOT RECOMMENDED",
-        "safety_cap": 39.0,
-        "safety_penalty": 0,
-        "confidence": "High",
-        "available": true,
-        "ranking_eligible": false,
-        "reasons": [
-          "stronger-wind",
-          "wet-weather",
-          "coastal-flood-advisory",
-          "high-surf-advisory",
-          "coastal-flood-advisory",
-          "gale-warning",
-          "small-craft-advisory",
-          "marine-weather-statement",
-          "wave-exposure-cap-39"
-        ]
-      },
-      {
         "time": "2026-12-31T23:00:00-08:00",
         "components": {
-          "wave_height": 55,
-          "wave_period": 65,
+          "wave_height": 25,
+          "wave_period": 85,
           "wind": 45,
           "weather": 30,
           "daylight": 35
         },
-        "raw_quality_score": 50.5,
+        "raw_quality_score": 46.5,
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
-        "safety_cap": 39.0,
+        "safety_cap": 100.0,
         "safety_penalty": 0,
         "confidence": "High",
         "available": true,
         "ranking_eligible": false,
         "reasons": [
+          "organized-wave-period",
           "stronger-wind",
           "wet-weather",
           "coastal-flood-advisory",
@@ -166,7 +78,7 @@
           "coastal-flood-advisory",
           "gale-warning",
           "marine-weather-statement",
-          "wave-exposure-cap-39"
+          "wave-exposure-hard-stop"
         ]
       }
     ],
@@ -174,22 +86,23 @@
       {
         "time": "2027-01-01T00:00:00-08:00",
         "components": {
-          "wave_height": 55,
-          "wave_period": 65,
+          "wave_height": 25,
+          "wave_period": 85,
           "wind": 45,
           "weather": 30,
           "daylight": 35
         },
-        "raw_quality_score": 50.5,
+        "raw_quality_score": 46.5,
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
-        "safety_cap": 39.0,
+        "safety_cap": 100.0,
         "safety_penalty": 0,
         "confidence": "High",
         "available": true,
         "ranking_eligible": false,
         "reasons": [
+          "organized-wave-period",
           "stronger-wind",
           "wet-weather",
           "coastal-flood-advisory",
@@ -197,28 +110,29 @@
           "coastal-flood-advisory",
           "gale-warning",
           "marine-weather-statement",
-          "wave-exposure-cap-39"
+          "wave-exposure-hard-stop"
         ]
       },
       {
         "time": "2027-01-01T01:00:00-08:00",
         "components": {
-          "wave_height": 55,
-          "wave_period": 65,
+          "wave_height": 25,
+          "wave_period": 85,
           "wind": 45,
           "weather": 30,
           "daylight": 35
         },
-        "raw_quality_score": 50.5,
+        "raw_quality_score": 46.5,
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
-        "safety_cap": 39.0,
+        "safety_cap": 100.0,
         "safety_penalty": 0,
         "confidence": "High",
         "available": true,
         "ranking_eligible": false,
         "reasons": [
+          "organized-wave-period",
           "stronger-wind",
           "wet-weather",
           "coastal-flood-advisory",
@@ -226,28 +140,29 @@
           "coastal-flood-advisory",
           "gale-warning",
           "marine-weather-statement",
-          "wave-exposure-cap-39"
+          "wave-exposure-hard-stop"
         ]
       },
       {
         "time": "2027-01-01T02:00:00-08:00",
         "components": {
-          "wave_height": 55,
-          "wave_period": 65,
-          "wind": 20,
+          "wave_height": 25,
+          "wave_period": 85,
+          "wind": 45,
           "weather": 30,
           "daylight": 35
         },
-        "raw_quality_score": 44.2,
+        "raw_quality_score": 46.5,
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
-        "safety_cap": 39.0,
+        "safety_cap": 100.0,
         "safety_penalty": 0,
         "confidence": "High",
         "available": true,
         "ranking_eligible": false,
         "reasons": [
+          "organized-wave-period",
           "stronger-wind",
           "wet-weather",
           "flood-watch",
@@ -256,28 +171,29 @@
           "coastal-flood-advisory",
           "gale-warning",
           "marine-weather-statement",
-          "wave-exposure-cap-39"
+          "wave-exposure-hard-stop"
         ]
       },
       {
         "time": "2027-01-01T03:00:00-08:00",
         "components": {
-          "wave_height": 55,
-          "wave_period": 65,
-          "wind": 20,
+          "wave_height": 25,
+          "wave_period": 85,
+          "wind": 45,
           "weather": 30,
           "daylight": 35
         },
-        "raw_quality_score": 44.2,
+        "raw_quality_score": 46.5,
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
-        "safety_cap": 39.0,
+        "safety_cap": 100.0,
         "safety_penalty": 0,
         "confidence": "High",
         "available": true,
         "ranking_eligible": false,
         "reasons": [
+          "organized-wave-period",
           "stronger-wind",
           "wet-weather",
           "flood-watch",
@@ -286,19 +202,19 @@
           "coastal-flood-advisory",
           "gale-warning",
           "marine-weather-statement",
-          "wave-exposure-cap-39"
+          "wave-exposure-hard-stop"
         ]
       },
       {
         "time": "2027-01-01T04:00:00-08:00",
         "components": {
-          "wave_height": 25,
+          "wave_height": 0,
           "wave_period": 85,
-          "wind": 20,
+          "wind": 45,
           "weather": 30,
           "daylight": 35
         },
-        "raw_quality_score": 40.2,
+        "raw_quality_score": 39.0,
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
@@ -325,13 +241,13 @@
       {
         "time": "2027-01-01T05:00:00-08:00",
         "components": {
-          "wave_height": 25,
+          "wave_height": 0,
           "wave_period": 85,
-          "wind": 20,
+          "wind": 45,
           "weather": 30,
           "daylight": 35
         },
-        "raw_quality_score": 40.2,
+        "raw_quality_score": 39.0,
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
@@ -351,7 +267,6 @@
           "coastal-flood-advisory",
           "gale-warning",
           "marine-weather-statement",
-          "wind-cap-59",
           "wave-exposure-hard-stop",
           "forecast-thunder-cap"
         ]
@@ -359,13 +274,13 @@
       {
         "time": "2027-01-01T06:00:00-08:00",
         "components": {
-          "wave_height": 25,
+          "wave_height": 0,
           "wave_period": 85,
           "wind": 20,
           "weather": 30,
           "daylight": 60
         },
-        "raw_quality_score": 42.8,
+        "raw_quality_score": 35.2,
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
@@ -385,7 +300,6 @@
           "coastal-flood-advisory",
           "gale-warning",
           "marine-weather-statement",
-          "wind-cap-59",
           "wave-exposure-hard-stop",
           "forecast-thunder-cap"
         ]
@@ -393,13 +307,46 @@
       {
         "time": "2027-01-01T07:00:00-08:00",
         "components": {
-          "wave_height": 25,
+          "wave_height": 0,
           "wave_period": 85,
           "wind": 20,
           "weather": 30,
           "daylight": 100
         },
-        "raw_quality_score": 46.8,
+        "raw_quality_score": 39.2,
+        "final_score": null,
+        "hard_stop": true,
+        "safety_status": "NOT RECOMMENDED",
+        "safety_cap": 39.0,
+        "safety_penalty": 0,
+        "confidence": "High",
+        "available": true,
+        "ranking_eligible": false,
+        "reasons": [
+          "organized-wave-period",
+          "stronger-wind",
+          "wet-weather",
+          "wind-advisory",
+          "flood-watch",
+          "coastal-flood-advisory",
+          "high-surf-advisory",
+          "coastal-flood-advisory",
+          "gale-warning",
+          "marine-weather-statement",
+          "wave-exposure-hard-stop",
+          "forecast-thunder-cap"
+        ]
+      },
+      {
+        "time": "2027-01-01T08:00:00-08:00",
+        "components": {
+          "wave_height": 0,
+          "wave_period": 85,
+          "wind": 20,
+          "weather": 30,
+          "daylight": 100
+        },
+        "raw_quality_score": 39.2,
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
@@ -425,49 +372,15 @@
         ]
       },
       {
-        "time": "2027-01-01T08:00:00-08:00",
-        "components": {
-          "wave_height": 25,
-          "wave_period": 85,
-          "wind": 0,
-          "weather": 30,
-          "daylight": 100
-        },
-        "raw_quality_score": 41.8,
-        "final_score": null,
-        "hard_stop": true,
-        "safety_status": "NOT RECOMMENDED",
-        "safety_cap": 39.0,
-        "safety_penalty": 0,
-        "confidence": "High",
-        "available": true,
-        "ranking_eligible": false,
-        "reasons": [
-          "organized-wave-period",
-          "stronger-wind",
-          "wet-weather",
-          "wind-advisory",
-          "flood-watch",
-          "coastal-flood-advisory",
-          "high-surf-advisory",
-          "coastal-flood-advisory",
-          "gale-warning",
-          "marine-weather-statement",
-          "wind-cap-39",
-          "wave-exposure-hard-stop",
-          "forecast-thunder-cap"
-        ]
-      },
-      {
         "time": "2027-01-01T09:00:00-08:00",
         "components": {
-          "wave_height": 25,
+          "wave_height": 0,
           "wave_period": 85,
-          "wind": 0,
+          "wind": 20,
           "weather": 30,
           "daylight": 100
         },
-        "raw_quality_score": 41.8,
+        "raw_quality_score": 39.2,
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
@@ -496,12 +409,12 @@
         "time": "2027-01-01T10:00:00-08:00",
         "components": {
           "wave_height": 0,
-          "wave_period": 65,
+          "wave_period": 85,
           "wind": 0,
           "weather": 30,
           "daylight": 100
         },
-        "raw_quality_score": 29.2,
+        "raw_quality_score": 34.2,
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
@@ -511,6 +424,7 @@
         "available": true,
         "ranking_eligible": false,
         "reasons": [
+          "organized-wave-period",
           "stronger-wind",
           "wet-weather",
           "wind-advisory",
@@ -529,12 +443,12 @@
         "time": "2027-01-01T11:00:00-08:00",
         "components": {
           "wave_height": 0,
-          "wave_period": 65,
+          "wave_period": 85,
           "wind": 0,
           "weather": 30,
           "daylight": 100
         },
-        "raw_quality_score": 29.2,
+        "raw_quality_score": 34.2,
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
@@ -544,6 +458,7 @@
         "available": true,
         "ranking_eligible": false,
         "reasons": [
+          "organized-wave-period",
           "stronger-wind",
           "wet-weather",
           "wind-advisory",
@@ -562,12 +477,12 @@
         "time": "2027-01-01T12:00:00-08:00",
         "components": {
           "wave_height": 0,
-          "wave_period": 65,
+          "wave_period": 85,
           "wind": 0,
           "weather": 30,
           "daylight": 100
         },
-        "raw_quality_score": 29.2,
+        "raw_quality_score": 34.2,
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
@@ -577,6 +492,7 @@
         "available": true,
         "ranking_eligible": false,
         "reasons": [
+          "organized-wave-period",
           "stronger-wind",
           "wet-weather",
           "wind-advisory",
@@ -595,12 +511,12 @@
         "time": "2027-01-01T13:00:00-08:00",
         "components": {
           "wave_height": 0,
-          "wave_period": 65,
-          "wind": 0,
+          "wave_period": 85,
+          "wind": 20,
           "weather": 30,
           "daylight": 100
         },
-        "raw_quality_score": 29.2,
+        "raw_quality_score": 39.2,
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
@@ -610,6 +526,7 @@
         "available": true,
         "ranking_eligible": false,
         "reasons": [
+          "organized-wave-period",
           "stronger-wind",
           "wet-weather",
           "wind-advisory",
@@ -628,12 +545,12 @@
         "time": "2027-01-01T14:00:00-08:00",
         "components": {
           "wave_height": 0,
-          "wave_period": 65,
-          "wind": 0,
+          "wave_period": 85,
+          "wind": 20,
           "weather": 30,
           "daylight": 100
         },
-        "raw_quality_score": 29.2,
+        "raw_quality_score": 39.2,
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
@@ -643,6 +560,7 @@
         "available": true,
         "ranking_eligible": false,
         "reasons": [
+          "organized-wave-period",
           "stronger-wind",
           "wet-weather",
           "wind-advisory",
@@ -652,7 +570,7 @@
           "coastal-flood-advisory",
           "gale-warning",
           "marine-weather-statement",
-          "wind-cap-39",
+          "wind-cap-59",
           "wave-exposure-hard-stop",
           "forecast-thunder-cap"
         ]
@@ -661,12 +579,12 @@
         "time": "2027-01-01T15:00:00-08:00",
         "components": {
           "wave_height": 0,
-          "wave_period": 65,
+          "wave_period": 85,
           "wind": 20,
           "weather": 30,
           "daylight": 100
         },
-        "raw_quality_score": 34.2,
+        "raw_quality_score": 39.2,
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
@@ -676,6 +594,7 @@
         "available": true,
         "ranking_eligible": false,
         "reasons": [
+          "organized-wave-period",
           "stronger-wind",
           "wet-weather",
           "wind-advisory",
@@ -729,11 +648,11 @@
         "components": {
           "wave_height": 0,
           "wave_period": 85,
-          "wind": 20,
+          "wind": 45,
           "weather": 30,
           "daylight": 100
         },
-        "raw_quality_score": 39.2,
+        "raw_quality_score": 45.5,
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
@@ -754,7 +673,6 @@
           "coastal-flood-advisory",
           "gale-warning",
           "marine-weather-statement",
-          "wind-cap-59",
           "wave-exposure-hard-stop",
           "forecast-thunder-cap"
         ]
@@ -764,11 +682,11 @@
         "components": {
           "wave_height": 0,
           "wave_period": 85,
-          "wind": 20,
+          "wind": 45,
           "weather": 30,
           "daylight": 60
         },
-        "raw_quality_score": 35.2,
+        "raw_quality_score": 41.5,
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
@@ -789,7 +707,6 @@
           "coastal-flood-advisory",
           "gale-warning",
           "marine-weather-statement",
-          "wind-cap-59",
           "wave-exposure-hard-stop",
           "forecast-thunder-cap"
         ]
@@ -799,11 +716,11 @@
         "components": {
           "wave_height": 0,
           "wave_period": 85,
-          "wind": 20,
+          "wind": 45,
           "weather": 30,
           "daylight": 35
         },
-        "raw_quality_score": 32.8,
+        "raw_quality_score": 39.0,
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
@@ -858,7 +775,6 @@
           "coastal-flood-advisory",
           "gale-warning",
           "marine-weather-statement",
-          "wind-cap-59",
           "wave-exposure-hard-stop",
           "forecast-thunder-cap"
         ]
@@ -892,7 +808,6 @@
           "coastal-flood-advisory",
           "gale-warning",
           "marine-weather-statement",
-          "wind-cap-59",
           "wave-exposure-hard-stop",
           "forecast-thunder-cap"
         ]
@@ -901,12 +816,12 @@
         "time": "2027-01-01T22:00:00-08:00",
         "components": {
           "wave_height": 0,
-          "wave_period": 75,
+          "wave_period": 85,
           "wind": 20,
           "weather": 30,
           "daylight": 35
         },
-        "raw_quality_score": 30.2,
+        "raw_quality_score": 32.8,
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
@@ -916,6 +831,7 @@
         "available": true,
         "ranking_eligible": false,
         "reasons": [
+          "organized-wave-period",
           "stronger-wind",
           "wet-weather",
           "flood-watch",
@@ -925,7 +841,6 @@
           "coastal-flood-advisory",
           "gale-warning",
           "marine-weather-statement",
-          "wind-cap-59",
           "wave-exposure-hard-stop",
           "forecast-thunder-cap"
         ]
@@ -934,12 +849,12 @@
         "time": "2027-01-01T23:00:00-08:00",
         "components": {
           "wave_height": 0,
-          "wave_period": 75,
+          "wave_period": 85,
           "wind": 20,
           "weather": 30,
           "daylight": 35
         },
-        "raw_quality_score": 30.2,
+        "raw_quality_score": 32.8,
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
@@ -949,6 +864,7 @@
         "available": true,
         "ranking_eligible": false,
         "reasons": [
+          "organized-wave-period",
           "stronger-wind",
           "wet-weather",
           "flood-watch",
@@ -958,7 +874,6 @@
           "coastal-flood-advisory",
           "gale-warning",
           "marine-weather-statement",
-          "wind-cap-59",
           "wave-exposure-hard-stop",
           "forecast-thunder-cap"
         ]
