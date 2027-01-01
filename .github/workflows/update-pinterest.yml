@@ -28,6 +28,11 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
+      - name: Sync latest main before generation
+        run: |
+          git fetch origin main
+          git reset --hard origin/main
+
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
@@ -50,6 +55,7 @@ jobs:
           python src/test_pinterest_v2_rollout.py
           python src/test_pinterest_html_v3.py
           python src/test_pinterest_info_v4.py
+          python src/test_planner_pins.py
           python src/test_pinterest_workflow.py
 
       - name: Commit Pinterest release
