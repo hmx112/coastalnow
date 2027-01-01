@@ -2,22 +2,22 @@
   "schema_version": 1,
   "location": "newport-beach",
   "timezone": "America/Los_Angeles",
-  "generated_at_utc": "2027-01-01T21:22:02+00:00",
+  "generated_at_utc": "2027-01-01T23:53:18+00:00",
   "providers": {
     "alerts": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2027-01-01T21:22:02+00:00"
+      "fetched_at_utc": "2027-01-01T23:53:18+00:00"
     },
     "forecast": {
       "source": "NWS",
       "status": "ok",
-      "fetched_at_utc": "2027-01-01T21:22:02+00:00"
+      "fetched_at_utc": "2027-01-01T23:53:18+00:00"
     },
     "marine": {
       "source": "NWS forecastGridData",
       "status": "ok",
-      "fetched_at_utc": "2027-01-01T21:22:02+00:00"
+      "fetched_at_utc": "2027-01-01T23:53:18+00:00"
     },
     "tide": {
       "source": "NOAA/NOS/CO-OPS",
@@ -27,34 +27,10 @@
     "water_temperature": {
       "source": "NOAA/NOS/CO-OPS",
       "status": "unavailable",
-      "fetched_at_utc": "2027-01-01T21:22:02+00:00"
+      "fetched_at_utc": "2027-01-01T23:53:18+00:00"
     }
   },
   "hourly": [
-    {
-      "time": "2027-01-01T13:00:00-08:00",
-      "wind_mph": 25.0,
-      "gust_mph": 35.674,
-      "wind_direction_deg": 225.0,
-      "precip_probability_pct": 100.0,
-      "air_temperature_f": 64.0,
-      "wave_height_ft": 9.0,
-      "wave_period_s": 14.0,
-      "water_temperature_f": null,
-      "condition_text": "Showers And Thunderstorms"
-    },
-    {
-      "time": "2027-01-01T14:00:00-08:00",
-      "wind_mph": 25.0,
-      "gust_mph": 35.674,
-      "wind_direction_deg": 225.0,
-      "precip_probability_pct": 100.0,
-      "air_temperature_f": 62.0,
-      "wave_height_ft": 9.0,
-      "wave_period_s": 14.0,
-      "water_temperature_f": null,
-      "condition_text": "Showers And Thunderstorms"
-    },
     {
       "time": "2027-01-01T15:00:00-08:00",
       "wind_mph": 25.0,
@@ -1902,99 +1878,93 @@
       "wave_period_s": null,
       "water_temperature_f": null,
       "condition_text": "Mostly Clear"
+    },
+    {
+      "time": "2027-01-08T01:00:00-08:00",
+      "wind_mph": 5.0,
+      "gust_mph": 10.357,
+      "wind_direction_deg": 315.0,
+      "precip_probability_pct": 4.0,
+      "air_temperature_f": 58.0,
+      "wave_height_ft": 3.0,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Mostly Clear"
+    },
+    {
+      "time": "2027-01-08T02:00:00-08:00",
+      "wind_mph": 5.0,
+      "gust_mph": 10.357,
+      "wind_direction_deg": 315.0,
+      "precip_probability_pct": 4.0,
+      "air_temperature_f": 58.0,
+      "wave_height_ft": 3.0,
+      "wave_period_s": null,
+      "water_temperature_f": null,
+      "condition_text": "Mostly Clear"
     }
   ],
   "alerts": {
     "status": "ok",
     "items": [
       {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e6147425264c20d063e216672a5dcbd0a01a1929.001.1",
-        "event": "Special Marine Warning",
-        "severity": "Severe",
-        "certainty": "Likely",
-        "urgency": "Immediate",
-        "effective": "2027-01-01T12:44:00-08:00",
-        "onset": "2027-01-01T12:44:00-08:00",
-        "expires": "2027-01-01T14:45:00-08:00",
-        "ends": "2027-01-01T14:45:00-08:00",
-        "headline": "Special Marine Warning issued January 1 at 12:44PM PST until January 1 at 2:45PM PST by NWS Los Angeles/Oxnard CA",
-        "description": "SMWLOX\n\nThe National Weather Service in Los Angeles/Oxnard has issued a\n\n* Special Marine Warning for...\nInner waters from Point Mugu to San Mateo Pt. CA including Santa\nCatalina and Anacapa Islands...\nOuter waters from Santa Cruz Island to San Clemente Island to 60 NM\noffshore including San Nicolas and Santa Barbara Islands...\n\n* Until 245 PM PST.\n\n* At 1244 PM PST, Strong storms capable of producing thunder and\nwaterspouts was located 7 NM northeast of Avalon, moving north at\n25 knots.\n\nHAZARD...Wind gusts to 40 knots. Waterspouts possible.\n\nSOURCE...Radar indicated.\n\nIMPACT...Waterspouts can easily overturn boats and create locally\nhazardous seas. Small craft could be damaged in briefly\nhigher winds and suddenly higher waves.\n\n* Locations impacted include...\nAvalon, Catalina Island, Two Harbors, Los Angeles Harbor, Port of\nLos Angeles, Rancho Palos Verdes, Newport Harbor, North San\nClemente Island and Dana Point.",
-        "instruction": "Move to safe harbor until hazardous weather passes.\n\nMove to safe harbor immediately as gusty winds and high waves are\nexpected.",
-        "sender_name": "NWS Los Angeles/Oxnard CA"
-      },
-      {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7e385a8d12c9d07b64f5d3ce6fd74605c237ce9f.001.1",
-        "event": "Severe Thunderstorm Watch",
-        "severity": "Severe",
-        "certainty": "Possible",
-        "urgency": "Future",
-        "effective": "2027-01-01T09:12:00-08:00",
-        "onset": "2027-01-01T09:12:00-08:00",
-        "expires": "2027-01-01T15:00:00-08:00",
-        "ends": "2027-01-01T15:00:00-08:00",
-        "headline": "Severe Thunderstorm Watch issued January 1 at 9:12AM PST until January 1 at 3:00PM PST by NWS San Diego CA",
-        "description": "THE NATIONAL WEATHER SERVICE HAS ISSUED SEVERE THUNDERSTORM WATCH\nIN EFFECT UNTIL 3 PM PST THIS AFTERNOON FOR THE FOLLOWING AREAS:\n\nIN SOUTHWEST CALIFORNIA THIS WATCH INCLUDES 2 COUNTIES:\n\nORANGE                SAN DIEGO\n\nTHIS INCLUDES THE CITIES OF ANAHEIM, FULLERTON, GARDEN GROVE,\nHUNTINGTON BEACH, IRVINE, ORANGE, SANTA ANA, SAN DIEGO, OCEANSIDE,\nESCONDIDO, EL CAJON, CHULA VISTA, ENCINITAS, SAN MARCOS, SAN JUAN\nCAPISTRANO, AND SAN CLEMENTE.",
-        "instruction": "",
-        "sender_name": "NWS San Diego CA"
-      },
-      {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.73871a49aec103edcaab3c0b0538989b63b509d6.003.1",
-        "event": "Wind Advisory",
-        "severity": "Moderate",
-        "certainty": "Likely",
-        "urgency": "Expected",
-        "effective": "2027-01-01T02:23:00-08:00",
-        "onset": "2027-01-01T04:00:00-08:00",
-        "expires": "2027-01-01T14:15:00-08:00",
-        "ends": "2027-01-01T20:00:00-08:00",
-        "headline": "Wind Advisory issued January 1 at 2:23AM PST until January 1 at 8:00PM PST by NWS San Diego CA",
-        "description": "* WHAT...South winds 15 to 25 mph with gusts up to 45 mph expected.\n\n* WHERE...Orange County Coastal Areas, Orange County Inland Areas,\nand San Diego County Coastal Areas.\n\n* WHEN...Until 8 PM PST this evening.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.\n\n* ADDITIONAL DETAILS...Isolated gusts of 50-60 mph or more are\npossible in thunderstorms.",
-        "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.\n\nSecure outdoor objects.",
-        "sender_name": "NWS San Diego CA"
-      },
-      {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.750a5175f484d445cfe0766a1e30ff91e0165ae0.001.1",
-        "event": "Coastal Flood Advisory",
-        "severity": "Minor",
-        "certainty": "Likely",
-        "urgency": "Expected",
-        "effective": "2027-01-01T01:07:00-08:00",
-        "onset": "2027-01-01T01:07:00-08:00",
-        "expires": "2027-01-01T14:15:00-08:00",
-        "ends": "2027-01-02T10:00:00-08:00",
-        "headline": "Coastal Flood Advisory issued January 1 at 1:07AM PST until January 2 at 10:00AM PST by NWS San Diego CA",
-        "description": "* WHAT...For the High Surf Advisory, large breaking waves of 5-\n8 ft, with sets of 10 to 12 ft. Highest surf in Orange County\non Friday and San Diego County on Saturday. For the Coastal\nFlood Advisory, minor coastal flooding expected with morning\nhigh tides.\n\n* WHERE...San Diego County Coastal Areas and Orange County\nCoastal Areas.\n\n* WHEN...For the Coastal Flood Advisory, until 10 AM PST\nSaturday. For the High Surf Advisory, until 4 PM PST Saturday.\n\n* IMPACTS...Flooding of lots, parks, and roads with only\nisolated road closures expected. Dangerous swimming and\nsurfing conditions and localized beach erosion.\n\n* ADDITIONAL DETAILS...Large swells of 10 to 14 feet from the\nsouthwest and northwest will arrive Friday into Saturday, with\nthe potential to produce surf 10 to 12 ft and very strong rip\ncurrents. The combination of surf and astronomical high tides\ncould produce coastal flooding this morning and Saturday morning.",
-        "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.\n\nInexperienced swimmers should remain out of the water due to\ndangerous surf conditions.",
-        "sender_name": "NWS San Diego CA"
-      },
-      {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.750a5175f484d445cfe0766a1e30ff91e0165ae0.001.2",
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.346ac40c856b16da432dce60f78761be11aa952d.001.2",
         "event": "High Surf Advisory",
         "severity": "Minor",
         "certainty": "Likely",
         "urgency": "Expected",
-        "effective": "2027-01-01T01:07:00-08:00",
-        "onset": "2027-01-01T01:07:00-08:00",
-        "expires": "2027-01-01T14:15:00-08:00",
+        "effective": "2027-01-01T14:35:00-08:00",
+        "onset": "2027-01-01T14:35:00-08:00",
+        "expires": "2027-01-01T22:45:00-08:00",
         "ends": "2027-01-02T16:00:00-08:00",
-        "headline": "High Surf Advisory issued January 1 at 1:07AM PST until January 2 at 4:00PM PST by NWS San Diego CA",
-        "description": "* WHAT...For the High Surf Advisory, large breaking waves of 5-\n8 ft, with sets of 10 to 12 ft. Highest surf in Orange County\non Friday and San Diego County on Saturday. For the Coastal\nFlood Advisory, minor coastal flooding expected with morning\nhigh tides.\n\n* WHERE...San Diego County Coastal Areas and Orange County\nCoastal Areas.\n\n* WHEN...For the Coastal Flood Advisory, until 10 AM PST\nSaturday. For the High Surf Advisory, until 4 PM PST Saturday.\n\n* IMPACTS...Flooding of lots, parks, and roads with only\nisolated road closures expected. Dangerous swimming and\nsurfing conditions and localized beach erosion.\n\n* ADDITIONAL DETAILS...Large swells of 10 to 14 feet from the\nsouthwest and northwest will arrive Friday into Saturday, with\nthe potential to produce surf 10 to 12 ft and very strong rip\ncurrents. The combination of surf and astronomical high tides\ncould produce coastal flooding this morning and Saturday morning.",
+        "headline": "High Surf Advisory issued January 1 at 2:35PM PST until January 2 at 4:00PM PST by NWS San Diego CA",
+        "description": "* WHAT...For the High Surf Advisory, large breaking waves of 5- 8\nft, with sets of 10 to 12 ft. Highest surf in Orange County today\nand San Diego County on Saturday. For the Coastal Flood\nAdvisory, minor coastal flooding expected with morning high\ntides.\n\n* WHERE...San Diego County Coastal Areas and Orange County\nCoastal Areas.\n\n* WHEN...For the Coastal Flood Advisory, until 10 AM PST\nSaturday. For the High Surf Advisory, until 4 PM PST Saturday.\n\n* IMPACTS...Flooding of lots, parks, and roads with only\nisolated road closures expected. Dangerous swimming and\nsurfing conditions and localized beach erosion.\n\n* ADDITIONAL DETAILS...Large swells of 10 to 14 feet from the\nsouthwest and northwest will arrive Friday into Saturday, with\nthe potential to produce surf 10 to 12 ft and very strong rip\ncurrents. The combination of surf and astronomical high tides\ncould produce coastal flooding this morning and Saturday\nmorning.",
         "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.\n\nInexperienced swimmers should remain out of the water due to\ndangerous surf conditions.",
         "sender_name": "NWS San Diego CA"
       },
       {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b2885267b0466bdca1add03636c6b325cfed804b.002.1",
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.346ac40c856b16da432dce60f78761be11aa952d.001.1",
+        "event": "Coastal Flood Advisory",
+        "severity": "Minor",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "effective": "2027-01-01T14:35:00-08:00",
+        "onset": "2027-01-01T14:35:00-08:00",
+        "expires": "2027-01-01T22:45:00-08:00",
+        "ends": "2027-01-02T10:00:00-08:00",
+        "headline": "Coastal Flood Advisory issued January 1 at 2:35PM PST until January 2 at 10:00AM PST by NWS San Diego CA",
+        "description": "* WHAT...For the High Surf Advisory, large breaking waves of 5- 8\nft, with sets of 10 to 12 ft. Highest surf in Orange County today\nand San Diego County on Saturday. For the Coastal Flood\nAdvisory, minor coastal flooding expected with morning high\ntides.\n\n* WHERE...San Diego County Coastal Areas and Orange County\nCoastal Areas.\n\n* WHEN...For the Coastal Flood Advisory, until 10 AM PST\nSaturday. For the High Surf Advisory, until 4 PM PST Saturday.\n\n* IMPACTS...Flooding of lots, parks, and roads with only\nisolated road closures expected. Dangerous swimming and\nsurfing conditions and localized beach erosion.\n\n* ADDITIONAL DETAILS...Large swells of 10 to 14 feet from the\nsouthwest and northwest will arrive Friday into Saturday, with\nthe potential to produce surf 10 to 12 ft and very strong rip\ncurrents. The combination of surf and astronomical high tides\ncould produce coastal flooding this morning and Saturday\nmorning.",
+        "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.\n\nInexperienced swimmers should remain out of the water due to\ndangerous surf conditions.",
+        "sender_name": "NWS San Diego CA"
+      },
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2445a02941169509d4d736694d1f1f7ad3e40931.002.1",
         "event": "Flood Watch",
         "severity": "Severe",
         "certainty": "Possible",
         "urgency": "Future",
-        "effective": "2027-01-01T00:52:00-08:00",
-        "onset": "2027-01-01T00:52:00-08:00",
-        "expires": "2027-01-01T14:00:00-08:00",
+        "effective": "2027-01-01T14:33:00-08:00",
+        "onset": "2027-01-01T14:33:00-08:00",
+        "expires": "2027-01-01T22:45:00-08:00",
         "ends": "2027-01-02T08:00:00-08:00",
-        "headline": "Flood Watch issued January 1 at 12:52AM PST until January 2 at 8:00AM PST by NWS San Diego CA",
-        "description": "* WHAT...Flash flooding caused by excessive rainfall continues to be\npossible.\n\n* WHERE...A portion of Southwest California, including the following\nareas, Orange County Coastal Areas, Orange County Inland Areas, San\nBernardino County Mountains, San Bernardino and Riverside County\nValleys-The Inland Empire and Santa Ana Mountains and Foothills.\n\n* WHEN...Through Saturday morning.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nCreeks and streams may rise out of their banks. Extensive street\nflooding and flooding of creeks and rivers are possible. Area\ncreeks and streams are running high and could flood with more heavy\nrain.\n\n* ADDITIONAL DETAILS...\n- An Atmospheric River will bring widespread moderate to heavy rain\nto the region into tonight, tapering off Saturday morning.\nRainfall rates up to 1 inch per hour are possible, locally as\nhigh as 1.5-2 inches per hour in thunderstorms and along the\ncoastal slopes of the mountains. Additional rainfall of 2.5-4\ninches is expected in the lower elevations, and 5-8 inches in the\nmountains.\n\n- Https://www.weather.gov/safety/flood",
+        "headline": "Flood Watch issued January 1 at 2:33PM PST until January 2 at 8:00AM PST by NWS San Diego CA",
+        "description": "* WHAT...Flash flooding caused by excessive rainfall continues to be\npossible.\n\n* WHERE...A portion of Southwest California, including the following\nareas, Orange County Coastal Areas, Orange County Inland Areas, San\nBernardino County Mountains, San Bernardino and Riverside County\nValleys-The Inland Empire and Santa Ana Mountains and Foothills.\n\n* WHEN...Through Saturday morning.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nCreeks and streams may rise out of their banks. Extensive street\nflooding and flooding of creeks and rivers are possible. Area\ncreeks and streams are running high and could flood with more heavy\nrain.\n\n* ADDITIONAL DETAILS...\n- An Atmospheric River will bring widespread moderate rain to the\nregion into tonight, tapering off Saturday morning. Rainfall\nrates 0f 0.5 to 0.75 inches per hour are possible for the\nmountains westward. Additional rainfall of 1-3 inches is\nexpected.\n- https://www.weather.gov/safety/flood",
         "instruction": "You should monitor later forecasts and be prepared to take action\nshould Flash Flood Warnings be issued.",
+        "sender_name": "NWS San Diego CA"
+      },
+      {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a25b752f890311bc06366b179fb3e4b73f5493ce.001.1",
+        "event": "Wind Advisory",
+        "severity": "Moderate",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "effective": "2027-01-01T14:25:00-08:00",
+        "onset": "2027-01-01T14:25:00-08:00",
+        "expires": "2027-01-01T20:00:00-08:00",
+        "ends": "2027-01-01T20:00:00-08:00",
+        "headline": "Wind Advisory issued January 1 at 2:25PM PST until January 1 at 8:00PM PST by NWS San Diego CA",
+        "description": "* WHAT...South winds 20 to 30 mph with gusts up to 50 mph expected.\nIsolated gusts to 60 mph.\n\n* WHERE...Orange County Coastal Areas, Orange County Inland Areas,\nand San Diego County Coastal Areas.\n\n* WHEN...Until 8 PM PST this evening.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.",
+        "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.\n\nSecure outdoor objects.",
         "sender_name": "NWS San Diego CA"
       },
       {
@@ -2013,17 +1983,17 @@
         "sender_name": "NWS San Diego CA"
       },
       {
-        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1d5482cada0b8878d1e04d1710ec5e7c2ec2ac1c.006.1",
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9fe6b404febf9dc4445a4518d54db26cf1c8c529.006.1",
         "event": "Gale Warning",
         "severity": "Moderate",
         "certainty": "Likely",
         "urgency": "Expected",
-        "effective": "2027-01-01T08:27:00-08:00",
-        "onset": "2027-01-01T08:27:00-08:00",
-        "expires": "2027-01-01T16:30:00-08:00",
-        "ends": "2027-01-02T21:00:00-08:00",
-        "headline": "Gale Warning issued January 1 at 8:27AM PST until January 2 at 9:00PM PST by NWS Los Angeles/Oxnard CA",
-        "description": "* WHAT...West winds 25 to 35 kt with gusts up to 40 kt and\ncombined seas 8 to 13 ft when conditions are worst.\n\n* WHERE...Inner waters from Point Mugu to San Mateo Pt. CA\nincluding Santa Catalina and Anacapa Islands.\n\n* WHEN...Until 9 PM PST Saturday.\n\n* IMPACTS...Strong winds will create dangerous sea conditions\nwhich could capsize or damage small and large vessels.\n\n* ADDITIONAL DETAILS...See the Coastal Waters Forecast (CWFLOX)\nfor more.",
+        "effective": "2027-01-01T14:06:00-08:00",
+        "onset": "2027-01-01T14:06:00-08:00",
+        "expires": "2027-01-01T22:15:00-08:00",
+        "ends": "2027-01-02T15:00:00-08:00",
+        "headline": "Gale Warning issued January 1 at 2:06PM PST until January 2 at 3:00PM PST by NWS Los Angeles/Oxnard CA",
+        "description": "* WHAT...West winds 20 to 30 kt with gusts up to 35 kt and\ncombined seas 6 to 11 ft when conditions are worst.\n\n* WHERE...Inner waters from Point Mugu to San Mateo Pt. CA\nincluding Santa Catalina and Anacapa Islands.\n\n* WHEN...Until 3 PM PST Saturday.\n\n* IMPACTS...Strong winds will create dangerous sea conditions\nwhich could capsize or damage small and large vessels.\n\n* ADDITIONAL DETAILS...See the Coastal Waters Forecast (CWFLOX)\nfor more.",
         "instruction": "Mariners should alter plans to avoid these hazardous conditions.\nRemain in port, seek safe harbor, alter course, and/or secure the\nvessel for severe conditions.",
         "sender_name": "NWS Los Angeles/Oxnard CA"
       },
