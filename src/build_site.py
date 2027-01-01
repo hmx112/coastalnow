@@ -470,6 +470,22 @@ def main():
         path = king_path(loc)
         target.write_text(inject_king_link(target.read_text(encoding="utf-8"), path if path in kings else None), encoding="utf-8")
 
+    from planner_navigation import inject_navigation
+    generated = {**calendars, **pools, **shelling, **clamming, **kings}
+    home.write_text(inject_navigation(home.read_text(encoding="utf-8"), generated), encoding="utf-8")
+    for loc in LOCATIONS.values():
+        target = ROOT / loc["page_path"]
+        target.write_text(inject_navigation(target.read_text(encoding="utf-8"), generated, loc), encoding="utf-8")
+        prefix = loc["page_path"].removesuffix("index.html")
+        for path in generated:
+            if path.startswith(prefix):
+                target = ROOT / path
+                target.write_text(inject_navigation(target.read_text(encoding="utf-8"), generated, loc, current=path), encoding="utf-8")
+    for path in generated:
+        if path.count("/") == 1:
+            target = ROOT / path
+            target.write_text(inject_navigation(target.read_text(encoding="utf-8"), generated, current=path), encoding="utf-8")
+
     for page in ROOT.rglob("*.html"):
         original = page.read_text(encoding="utf-8")
         normalized = normalize_internal_page_links(original, page.relative_to(ROOT).as_posix(), ROOT)
