@@ -3,8 +3,8 @@
   "activity": "surfing",
   "location": "virginia-beach",
   "scorer_version": "surfing-v1",
-  "generated_at_utc": "2027-01-02T14:47:05+00:00",
-  "input_snapshot_generated_at_utc": "2027-01-02T14:47:05+00:00",
+  "generated_at_utc": "2027-01-02T16:37:34+00:00",
+  "input_snapshot_generated_at_utc": "2027-01-02T16:37:34+00:00",
   "freshness": {
     "alerts": "fresh",
     "forecast": "fresh",
@@ -13,20 +13,19 @@
     "marine": "fresh"
   },
   "today": {
-    "status": "normal",
-    "score": 83.4,
-    "rating": "Good",
+    "status": "NOT RECOMMENDED",
+    "score": null,
+    "rating": null,
     "confidence": "High",
-    "best_window": {
-      "start": "2027-01-02T10:00:00-05:00",
-      "end": "2027-01-02T13:00:00-05:00"
-    },
-    "ranking_eligible": true,
+    "best_window": null,
+    "ranking_eligible": false,
     "reasons": [
       "moderate-wave-height",
       "organized-wave-period",
       "stronger-wind",
-      "wet-weather"
+      "small-craft-advisory",
+      "wind-cap-59",
+      "wave-exposure-caution"
     ]
   },
   "tomorrow": {
@@ -46,56 +45,6 @@
   },
   "hourly": {
     "today": [
-      {
-        "time": "2027-01-02T09:00:00-05:00",
-        "components": {
-          "wave_height": 100,
-          "wave_period": 100,
-          "wind": 70,
-          "weather": 30,
-          "daylight": 100
-        },
-        "raw_quality_score": 85.5,
-        "final_score": 85.5,
-        "hard_stop": false,
-        "safety_status": "normal",
-        "safety_cap": 100.0,
-        "safety_penalty": 0,
-        "confidence": "High",
-        "available": true,
-        "ranking_eligible": true,
-        "reasons": [
-          "moderate-wave-height",
-          "organized-wave-period",
-          "lighter-wind",
-          "wet-weather"
-        ]
-      },
-      {
-        "time": "2027-01-02T10:00:00-05:00",
-        "components": {
-          "wave_height": 100,
-          "wave_period": 100,
-          "wind": 45,
-          "weather": 55,
-          "daylight": 100
-        },
-        "raw_quality_score": 81.8,
-        "final_score": 81.8,
-        "hard_stop": false,
-        "safety_status": "normal",
-        "safety_cap": 100.0,
-        "safety_penalty": 0,
-        "confidence": "High",
-        "available": true,
-        "ranking_eligible": true,
-        "reasons": [
-          "moderate-wave-height",
-          "organized-wave-period",
-          "stronger-wind",
-          "wet-weather"
-        ]
-      },
       {
         "time": "2027-01-02T11:00:00-05:00",
         "components": {
@@ -361,7 +310,7 @@
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
-        "safety_cap": 100.0,
+        "safety_cap": 59.0,
         "safety_penalty": 0,
         "confidence": "High",
         "available": true,
@@ -369,7 +318,8 @@
         "reasons": [
           "moderate-wave-height",
           "stronger-wind",
-          "small-craft-advisory"
+          "small-craft-advisory",
+          "wind-cap-59"
         ]
       },
       {
@@ -385,7 +335,7 @@
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",
-        "safety_cap": 100.0,
+        "safety_cap": 59.0,
         "safety_penalty": 0,
         "confidence": "High",
         "available": true,
@@ -393,7 +343,8 @@
         "reasons": [
           "moderate-wave-height",
           "stronger-wind",
-          "small-craft-advisory"
+          "small-craft-advisory",
+          "wind-cap-59"
         ]
       },
       {
@@ -921,11 +872,11 @@
         "components": {
           "wave_height": 85,
           "wave_period": 100,
-          "wind": 45,
+          "wind": 20,
           "weather": 100,
           "daylight": 35
         },
-        "raw_quality_score": 75.2,
+        "raw_quality_score": 69.0,
         "final_score": null,
         "hard_stop": true,
         "safety_status": "NOT RECOMMENDED",

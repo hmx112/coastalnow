@@ -3,8 +3,8 @@
   "activity": "fishing",
   "location": "kitty-hawk",
   "scorer_version": "fishing-v1",
-  "generated_at_utc": "2027-01-02T14:46:36+00:00",
-  "input_snapshot_generated_at_utc": "2027-01-02T14:46:36+00:00",
+  "generated_at_utc": "2027-01-02T16:27:44+00:00",
+  "input_snapshot_generated_at_utc": "2027-01-02T16:27:44+00:00",
   "freshness": {
     "alerts": "fresh",
     "forecast": "fresh",
@@ -12,20 +12,21 @@
     "high_medium_eligible": true
   },
   "today": {
-    "status": "normal",
-    "score": 53.5,
-    "rating": "Poor",
-    "confidence": "Medium",
-    "best_window": {
-      "start": "2027-01-02T09:00:00-05:00",
-      "end": "2027-01-02T12:00:00-05:00"
-    },
-    "ranking_eligible": true,
+    "status": "Unavailable",
+    "score": null,
+    "rating": null,
+    "confidence": "Unavailable",
+    "best_window": null,
+    "ranking_eligible": false,
     "reasons": [
       "light-wind",
       "manageable-sea-state",
+      "wet-weather",
       "wave-exposure-caution",
-      "wet-weather"
+      "favorable-tide-movement",
+      "small-craft-advisory",
+      "worsening-wind",
+      "wind-cap-59"
     ]
   },
   "tomorrow": {
@@ -49,59 +50,6 @@
   },
   "hourly": {
     "today": [
-      {
-        "time": "2027-01-02T09:00:00-05:00",
-        "components": {
-          "tide": 39.9,
-          "wind": 80,
-          "wave": 100,
-          "weather": 75,
-          "time_of_day": 85,
-          "solunar": 57.9,
-          "water_temperature": null
-        },
-        "raw_quality_score": 68.1,
-        "final_score": 60.1,
-        "hard_stop": false,
-        "safety_status": "normal",
-        "safety_cap": 100.0,
-        "safety_penalty": 8.0,
-        "confidence": "Medium",
-        "available": true,
-        "ranking_eligible": true,
-        "reasons": [
-          "light-wind",
-          "manageable-sea-state",
-          "wave-exposure-caution"
-        ]
-      },
-      {
-        "time": "2027-01-02T10:00:00-05:00",
-        "components": {
-          "tide": 8.3,
-          "wind": 80,
-          "wave": 100,
-          "weather": 50,
-          "time_of_day": 85,
-          "solunar": 57.9,
-          "water_temperature": null
-        },
-        "raw_quality_score": 54.9,
-        "final_score": 46.9,
-        "hard_stop": false,
-        "safety_status": "normal",
-        "safety_cap": 100.0,
-        "safety_penalty": 8.0,
-        "confidence": "Medium",
-        "available": true,
-        "ranking_eligible": true,
-        "reasons": [
-          "light-wind",
-          "manageable-sea-state",
-          "wet-weather",
-          "wave-exposure-caution"
-        ]
-      },
       {
         "time": "2027-01-02T11:00:00-05:00",
         "components": {
